@@ -1,0 +1,245 @@
+make,model,body_type
+Honda,Accord,Midsize car
+Honda,CR-V,Compact SUV
+Honda,CR-Z,Sport compact
+Honda,Civic,Compact car
+Honda,Crosstour,Midsize crossover
+Honda,Element,Compact SUV
+Honda,Fit,Subcompact car
+Honda,HR-V,Subcompact SUV
+Honda,Insight,Compact car
+Honda,Odyssey,Minivan
+Honda,Passport,Midsize SUV
+Honda,Pilot,Midsize 3-row SUV
+Honda,Prologue,Electric SUV
+Honda,Ridgeline,Midsize pickup
+Toyota,4Runner,Midsize SUV
+Toyota,86 / GR86,Sports car
+Toyota,Avalon,Large car
+Toyota,C-HR,Subcompact SUV
+Toyota,Camry,Midsize car
+Toyota,Camry Solara,Midsize coupe/convertible
+Toyota,Corolla,Compact car
+Toyota,Corolla Cross,Subcompact SUV
+Toyota,Crown,Large car
+Toyota,Crown Signia,Midsize SUV
+Toyota,FJ Cruiser,Midsize SUV
+Toyota,GR Corolla,Sport compact
+Toyota,GR Supra,Sports car
+Toyota,Grand Highlander,Midsize 3-row SUV
+Toyota,Highlander,Midsize 3-row SUV
+Toyota,Land Cruiser,Large SUV
+Toyota,Matrix,Compact hatchback
+Toyota,Mirai,Fuel-cell car
+Toyota,Prius,Compact car
+Toyota,Prius Plug-in Hybrid,Compact car
+Toyota,Prius c,Subcompact car
+Toyota,Prius v,Compact wagon
+Toyota,RAV4,Compact SUV
+Toyota,Sequoia,Large SUV
+Toyota,Sienna,Minivan
+Toyota,Tacoma,Midsize pickup
+Toyota,Tundra,Full-size pickup
+Toyota,Venza,Midsize SUV
+Toyota,Yaris,Subcompact car
+Toyota,bZ Woodland,Electric SUV
+Toyota,bZ4X / bZ,Electric SUV
+Lexus,CT,Compact hatchback
+Lexus,ES,Midsize luxury car
+Lexus,GS,Midsize luxury car
+Lexus,GX,Midsize luxury SUV
+Lexus,HS,Compact luxury car
+Lexus,IS,Compact luxury car
+Lexus,LC,Luxury coupe/convertible
+Lexus,LS,Large luxury car
+Lexus,LX,Large luxury SUV
+Lexus,NX,Compact luxury SUV
+Lexus,RC,Luxury coupe/convertible
+Lexus,RX,Midsize luxury SUV
+Lexus,RZ,Electric SUV
+Lexus,SC,Luxury convertible
+Lexus,TX,Midsize 3-row luxury SUV
+Lexus,UX,Subcompact luxury SUV
+Ford,Bronco,Midsize SUV
+Ford,Bronco Sport,Compact SUV
+Ford,C-Max,Compact hybrid wagon
+Ford,EcoSport,Subcompact SUV
+Ford,Edge,Midsize SUV
+Ford,Escape,Compact SUV
+Ford,Expedition,Large SUV
+Ford,Explorer,Midsize 3-row SUV
+Ford,Explorer Sport Trac,Midsize pickup
+Ford,F-150,Full-size pickup
+Ford,Fiesta,Subcompact car
+Ford,Five Hundred,Large car
+Ford,Flex,Midsize 3-row crossover
+Ford,Focus,Compact car
+Ford,Freestar,Minivan
+Ford,Freestyle / Taurus X,Midsize 3-row crossover
+Ford,Fusion,Midsize car
+Ford,Maverick,Compact pickup
+Ford,Mustang,Sports car
+Ford,Mustang Mach-E,Electric SUV
+Ford,Ranger,Midsize pickup
+Ford,Super Duty F-250,Heavy-duty pickup
+Ford,Taurus,Large car
+Ford,Transit Connect,Compact van
+Chevrolet,Avalanche,Full-size pickup
+Chevrolet,Aveo,Subcompact car
+Chevrolet,Blazer,Midsize SUV
+Chevrolet,Bolt EV,Electric hatchback
+Chevrolet,Camaro,Sports car
+Chevrolet,Cobalt,Compact car
+Chevrolet,Colorado,Midsize pickup
+Chevrolet,Corvette,Sports car
+Chevrolet,Cruze,Compact car
+Chevrolet,Equinox,Compact SUV
+Chevrolet,HHR,Compact wagon
+Chevrolet,Impala,Large car
+Chevrolet,Malibu,Midsize car
+Chevrolet,Monte Carlo,Large coupe
+Chevrolet,Silverado 1500,Full-size pickup
+Chevrolet,Silverado 2500HD,Heavy-duty pickup
+Chevrolet,Sonic,Subcompact car
+Chevrolet,Spark,Subcompact car
+Chevrolet,Suburban,Large SUV
+Chevrolet,Tahoe,Large SUV
+Chevrolet,TrailBlazer,Midsize SUV (2006-2009) / Subcompact SUV (2021-)
+Chevrolet,Traverse,Midsize 3-row SUV
+Chevrolet,Trax,Subcompact SUV
+Chevrolet,Uplander,Minivan
+Chevrolet,Volt,Plug-in hybrid compact car
+Buick,LaCrosse,Midsize car
+Buick,Lucerne,Large car
+Buick,Enclave,Midsize 3-row SUV
+Buick,Encore,Subcompact SUV
+Buick,Encore GX,Subcompact SUV
+Buick,Envision,Compact SUV
+Buick,Envista,Subcompact SUV
+Buick,Regal,Midsize car
+Buick,Verano,Compact car
+Buick,Cascada,Midsize coupe/convertible
+Buick,Rendezvous,Midsize crossover
+Buick,Rainier,Midsize SUV
+Buick,Terraza,Minivan
+Nissan,Altima,Midsize car
+Nissan,Sentra,Compact car
+Nissan,Maxima,Large car
+Nissan,Versa,Subcompact car
+Nissan,Versa Note,Subcompact car
+Nissan,Leaf,Electric hatchback
+Nissan,Ariya,Electric SUV
+Nissan,Juke,Subcompact SUV
+Nissan,Kicks,Subcompact SUV
+Nissan,Cube,Compact wagon
+Nissan,Rogue,Compact SUV
+Nissan,Rogue Sport,Subcompact SUV
+Nissan,Murano,Midsize SUV
+Nissan,Pathfinder,Midsize 3-row SUV
+Nissan,Xterra,Midsize SUV
+Nissan,Armada,Large SUV
+Nissan,Frontier,Midsize pickup
+Nissan,Titan,Full-size pickup
+Nissan,Titan XD,Heavy-duty pickup
+Nissan,Quest,Minivan
+Nissan,350Z,Sports car
+Nissan,370Z,Sports car
+Dodge,Charger,Large car
+Dodge,Challenger,Midsize coupe/convertible
+Dodge,Durango,Midsize 3-row SUV
+Dodge,Journey,Midsize 3-row crossover
+Dodge,Grand Caravan,Minivan
+Dodge,Avenger,Midsize car
+Dodge,Caliber,Compact hatchback
+Dodge,Nitro,Midsize SUV
+Dodge,Dart,Compact car
+Dodge,Hornet,Compact SUV
+Dodge,Magnum,Large car
+Dodge,Dakota,Midsize pickup
+Ram,1500,Full-size pickup
+Ram,1500 Classic,Full-size pickup
+Ram,2500,Heavy-duty pickup
+Ram,ProMaster City,Compact van
+Hyundai,Elantra,Compact car
+Hyundai,Sonata,Midsize car
+Hyundai,Tucson,Compact SUV
+Hyundai,Santa Fe,Midsize SUV
+Hyundai,Accent,Subcompact car
+Hyundai,Veloster,Compact hatchback
+Hyundai,Kona,Subcompact SUV
+Hyundai,Venue,Subcompact SUV
+Hyundai,Palisade,Midsize 3-row SUV
+Hyundai,Santa Cruz,Compact pickup
+Hyundai,Azera,Large car
+Hyundai,Genesis,Midsize luxury car
+Hyundai,Genesis Coupe,Sports car
+Hyundai,Veracruz,Midsize 3-row SUV
+Hyundai,Ioniq,Compact hatchback
+Hyundai,Ioniq 5,Electric SUV
+Hyundai,Ioniq 6,Midsize car
+Kia,Optima / K5,Midsize car
+Kia,Sorento,Midsize SUV
+Kia,Sportage,Compact SUV
+Kia,Soul,Compact wagon
+Kia,Forte,Compact car
+Kia,Rio,Subcompact car
+Kia,Telluride,Midsize 3-row SUV
+Kia,Sedona / Carnival,Minivan
+Kia,Niro,Compact hybrid wagon
+Kia,Seltos,Subcompact SUV
+Kia,EV6,Electric SUV
+Kia,EV9,Electric SUV
+Kia,Cadenza,Large car
+Kia,Stinger,Midsize car
+Kia,Spectra,Compact car
+Kia,Rondo,Compact wagon
+Kia,Borrego,Midsize SUV
+Jeep,Wrangler,Midsize SUV
+Jeep,Grand Cherokee,Midsize SUV
+Jeep,Liberty,Compact SUV
+Jeep,Cherokee,Compact SUV
+Jeep,Compass,Compact SUV
+Jeep,Patriot,Compact SUV
+Jeep,Gladiator,Midsize pickup
+Jeep,Wagoneer,Large SUV
+Jeep,Renegade,Subcompact SUV
+Jeep,Commander,Midsize 3-row SUV
+Subaru,Outback,Midsize SUV
+Subaru,Forester,Compact SUV
+Subaru,Impreza,Compact car
+Subaru,Legacy,Midsize car
+Subaru,Crosstrek,Subcompact SUV
+Subaru,Ascent,Midsize 3-row SUV
+Subaru,WRX,Sport compact
+Subaru,BRZ,Sports car
+Subaru,Tribeca,Midsize 3-row SUV
+Subaru,Solterra,Electric SUV
+Mazda,Mazda3,Compact car
+Mazda,Mazda6,Midsize car
+Mazda,CX-5,Compact SUV
+Mazda,CX-9,Midsize 3-row SUV
+Mazda,CX-90,Midsize 3-row SUV
+Mazda,CX-30,Subcompact SUV
+Mazda,CX-50,Compact SUV
+Mazda,CX-3,Subcompact SUV
+Mazda,MX-5 Miata,Sports car
+Mazda,CX-7,Midsize SUV
+Mazda,Tribute,Compact SUV
+GMC,Sierra 1500,Full-size pickup
+GMC,Sierra 2500HD,Heavy-duty pickup
+GMC,Acadia,Midsize 3-row SUV
+GMC,Terrain,Compact SUV
+GMC,Yukon,Large SUV
+GMC,Canyon,Midsize pickup
+Volkswagen,Jetta,Compact car
+Volkswagen,Passat,Midsize car
+Volkswagen,Tiguan,Compact SUV
+Volkswagen,Atlas,Midsize 3-row SUV
+Volkswagen,Taos,Subcompact SUV
+Volkswagen,ID.4,Electric SUV
+Volkswagen,Rabbit / Golf,Compact hatchback
+Volkswagen,GTI,Sport compact
+Volkswagen,Beetle,Compact hatchback
+Volkswagen,CC,Midsize car
+Volkswagen,Touareg,Midsize SUV
+Volkswagen,Routan,Minivan

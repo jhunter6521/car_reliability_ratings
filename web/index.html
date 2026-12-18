@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>J.D. Power Reliability Ratings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>J.D. Power Reliability Ratings</h1>
+    <p class="sub">Quality &amp; Reliability and overall scores (out of 100) by model year. Higher is better.</p>
+  </header>
+
+  <div id="errors" class="banner" hidden></div>
+
+  <section class="controls" aria-label="Filters">
+    <div class="year-picker">
+      <label for="year">Model year</label>
+      <button type="button" id="prev" aria-label="Previous year">&#9664;</button>
+      <select id="year"></select>
+      <button type="button" id="next" aria-label="Next year">&#9654;</button>
+    </div>
+    <fieldset id="makes" class="chips">
+      <legend>Make</legend>
+    </fieldset>
+    <div class="search">
+      <label for="search">Model</label>
+      <input type="search" id="search" placeholder="Filter by model name">
+    </div>
+    <label class="toggle"><input type="checkbox" id="show-unscored" checked> Show models with no score</label>
+  </section>
+
+  <section id="brands" class="tiles" aria-label="Brand summary"></section>
+
+  <section class="table-wrap">
+    <div class="table-head">
+      <h2 id="table-title">Ratings</h2>
+      <div class="legend" aria-label="Score colour key">
+        <span>Q&amp;R:</span>
+        <span class="sw s1">&lt;65</span><span class="sw s2">65-69</span><span class="sw s3">70-75</span>
+        <span class="sw s4">76-80</span><span class="sw s5">81-85</span><span class="sw s6">86-90</span><span class="sw s7">91+</span>
+      </div>
+    </div>
+    <table id="ratings">
+      <thead>
+        <tr>
+          <th data-key="make">Make</th>
+          <th data-key="model">Model</th>
+          <th data-key="body_type">Body type</th>
+          <th data-key="first_model_year">Generation</th>
+          <th data-key="years_in_gen" class="num">Year in gen</th>
+          <th data-key="overall" class="num">Overall</th>
+          <th data-key="qr" class="num">Q&amp;R</th>
+          <th data-key="label">Q&amp;R label</th>
+          <th data-key="note">Notes</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" class="muted" hidden>No models match these filters.</p>
+  </section>
+
+  <dialog id="history">
+    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+    <h2 id="history-title"></h2>
+    <p id="history-gens" class="muted"></p>
+    <table>
+      <thead><tr><th>Year</th><th>Generation</th><th class="num">Overall</th><th class="num">Q&amp;R</th><th>Label</th><th>Notes</th><th>Source</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </dialog>
+
+  <footer class="muted">
+    Scores from J.D. Power consumer pages (jdpower.com), read via search-engine copies; check each Source link.
+    Labels: Best 91+, Great 81-90, Average 70-80, Fair below 70. Generation data is US-market, not from J.D. Power.
+    Data lives in the CSV files in <code>data/</code>.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

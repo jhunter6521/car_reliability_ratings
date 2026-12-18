@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Generated from data/*.csv (py build_db.py / py build_spreadsheet.py)
+ratings.db
+ratings.db.tmp*
+jdpower_reliability_ratings.xlsx
+~$*.xlsx

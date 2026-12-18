@@ -1,0 +1,1793 @@
+make,model,model_year,overall,quality_reliability,qr_status,note,source_url
+Honda,Accord,2007,,88,rated,,https://www.jdpower.com/cars/2007/honda/accord
+Honda,Accord,2008,,80,rated,,https://www.jdpower.com/cars/2008/honda/accord
+Honda,Accord,2009,,81,rated,,https://www.jdpower.com/cars/2009/honda/accord
+Honda,Accord,2010,,85,rated,,https://www.jdpower.com/cars/2010/honda/accord
+Honda,Accord,2011,,86,rated,,https://www.jdpower.com/cars/2011/honda/accord
+Honda,Accord,2012,,86,rated,,https://www.jdpower.com/cars/2012/honda/accord
+Honda,Accord,2013,,82,rated,,https://www.jdpower.com/cars/2013/honda/accord
+Honda,Accord,2014,81,82,rated,,https://www.jdpower.com/cars/2014/honda/accord
+Honda,Accord,2015,,83,rated,,https://www.jdpower.com/cars/2015/honda/accord
+Honda,Accord,2016,,84,rated,,https://www.jdpower.com/cars/2016/honda/accord
+Honda,Accord,2017,84,82,rated,,https://www.jdpower.com/cars/2017/honda/accord
+Honda,Accord,2018,,76,rated,,https://www.jdpower.com/cars/2018/honda/accord
+Honda,Accord,2019,,75,rated,,https://www.jdpower.com/cars/2019/honda/accord
+Honda,Accord,2020,83,80,rated,,https://www.jdpower.com/cars/2020/honda/accord
+Honda,Accord,2021,82,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/honda/accord
+Honda,Accord,2022,79,77,rated,,https://www.jdpower.com/cars/2022/honda/accord
+Honda,Accord,2023,,,not_rated,,https://www.jdpower.com/cars/2023/honda/accord
+Honda,Accord,2024,80,79,rated,,https://www.jdpower.com/cars/2024/honda/accord
+Honda,Accord,2025,81,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/honda/accord
+Honda,Accord,2026,,82,rated,#2 midsize car,https://www.jdpower.com/cars/2026/honda/accord
+Honda,CR-V,2006,82,,not_found,,https://www.jdpower.com/cars/2006/honda/cr-v
+Honda,CR-V,2007,84,87,rated,J.D. Power Quality Award,https://www.jdpower.com/cars/2007/honda/cr-v
+Honda,CR-V,2008,84,90,rated,,https://www.jdpower.com/cars/2008/honda/cr-v
+Honda,CR-V,2009,83,85,rated,J.D. Power Quality Award,https://www.jdpower.com/cars/2009/honda/cr-v
+Honda,CR-V,2010,83,87,rated,,https://www.jdpower.com/cars/2010/honda/cr-v
+Honda,CR-V,2011,85,90,rated,Dependability Award,https://www.jdpower.com/cars/2011/honda/cr-v
+Honda,CR-V,2012,82,83,rated,J.D. Power Quality Award,https://www.jdpower.com/cars/2012/honda/cr-v
+Honda,CR-V,2013,,86,rated,,https://www.jdpower.com/cars/2013/honda/cr-v
+Honda,CR-V,2014,81,85,rated,,https://www.jdpower.com/cars/2014/honda/cr-v
+Honda,CR-V,2015,80,80,rated,,https://www.jdpower.com/cars/2015/honda/cr-v
+Honda,CR-V,2016,81,83,rated,,https://www.jdpower.com/cars/2016/honda/cr-v
+Honda,CR-V,2017,80,76,rated,,https://www.jdpower.com/cars/2017/honda/cr-v
+Honda,CR-V,2018,,80,rated,,https://www.jdpower.com/cars/2018/honda/cr-v
+Honda,CR-V,2019,78,77,rated,,https://www.jdpower.com/cars/2019/honda/cr-v
+Honda,CR-V,2020,83,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/honda/cr-v
+Honda,CR-V,2021,82,82,rated,J.D. Power: prior-year data used; J.D. Power: prior-year data used; a used-car listing page shows 79,https://www.jdpower.com/cars/2021/honda/cr-v
+Honda,CR-V,2022,80,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/honda/cr-v
+Honda,CR-V,2023,81,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/honda/cr-v
+Honda,CR-V,2024,,84,rated,,https://www.jdpower.com/cars/2024/honda/cr-v
+Honda,CR-V,2025,83,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/honda/cr-v
+Honda,CR-V,2026,83,83,rated,#3 compact SUV,https://www.jdpower.com/cars/2026/honda/cr-v
+Honda,CR-Z,2011,,82,rated,,https://www.jdpower.com/cars/2011/honda/cr-z
+Honda,CR-Z,2012,84,,not_found,,https://www.jdpower.com/cars/2012/honda/cr-z
+Honda,CR-Z,2013,80,,not_found,,https://www.jdpower.com/cars/2013/honda/cr-z
+Honda,CR-Z,2014,88,,not_found,,https://www.jdpower.com/cars/2014/honda/cr-z
+Honda,Civic,2007,82,82,rated,,https://www.jdpower.com/cars/2007/honda/civic
+Honda,Civic,2008,,80,rated,,https://www.jdpower.com/cars/2008/honda/civic
+Honda,Civic,2009,,83,rated,,https://www.jdpower.com/cars/2009/honda/civic
+Honda,Civic,2010,,83,rated,,https://www.jdpower.com/cars/2010/honda/civic
+Honda,Civic,2011,,86,rated,J.D. Power Quality Award,https://www.jdpower.com/cars/2011/honda/civic
+Honda,Civic,2012,,86,rated,,https://www.jdpower.com/cars/2012/honda/civic
+Honda,Civic,2013,84,86,rated,,https://www.jdpower.com/cars/2013/honda/civic
+Honda,Civic,2014,,86,rated,From civic-sedan page,https://www.jdpower.com/cars/2014/honda/civic
+Honda,Civic,2015,81,83,rated,,https://www.jdpower.com/cars/2015/honda/civic
+Honda,Civic,2016,,74,rated,,https://www.jdpower.com/cars/2016/honda/civic
+Honda,Civic,2017,,77,rated,,https://www.jdpower.com/cars/2017/honda/civic
+Honda,Civic,2018,,76,rated,,https://www.jdpower.com/cars/2018/honda/civic
+Honda,Civic,2019,,80,rated,,https://www.jdpower.com/cars/2019/honda/civic
+Honda,Civic,2020,84,81,rated,From J.D. Power civic-coupe page; J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/honda/civic
+Honda,Civic,2021,,86,rated,,https://www.jdpower.com/cars/2021/honda/civic
+Honda,Civic,2022,81,81,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/honda/civic
+Honda,Civic,2023,81,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/honda/civic
+Honda,Civic,2024,,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/honda/civic
+Honda,Civic,2025,,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/honda/civic
+Honda,Civic,2026,83,81,rated,Q&R from J.D. Power page via search snippet; 2025 Civic Q&R was 84,https://www.jdpower.com/cars/2026/honda/civic
+Honda,Crosstour,2010,86,87,rated,Accord Crosstour,https://www.jdpower.com/cars/2010/honda/accord-crosstour
+Honda,Crosstour,2011,84,86,rated,Accord Crosstour,https://www.jdpower.com/cars/2011/honda/accord-crosstour
+Honda,Crosstour,2012,,84,rated,,https://www.jdpower.com/cars/2012/honda/crosstour
+Honda,Crosstour,2013,,83,rated,,https://www.jdpower.com/cars/2013/honda/crosstour
+Honda,Crosstour,2014,87,,not_rated,,https://www.jdpower.com/cars/2014/honda/crosstour
+Honda,Crosstour,2015,82,,not_rated,,https://www.jdpower.com/cars/2015/honda/crosstour
+Honda,Element,2006,84,,not_found,From EX 4WD trim page,https://www.jdpower.com/cars/2006/honda/element
+Honda,Element,2007,,80,rated,,https://www.jdpower.com/cars/2007/honda/element
+Honda,Element,2008,,84,rated,,https://www.jdpower.com/cars/2008/honda/element
+Honda,Element,2011,,81,rated,,https://www.jdpower.com/cars/2011/honda/element
+Honda,Fit,2007,82,83,rated,,https://www.jdpower.com/cars/2007/honda/fit
+Honda,Fit,2008,83,,not_found,,https://www.jdpower.com/cars/2008/honda/fit
+Honda,Fit,2009,82,83,rated,,https://www.jdpower.com/cars/2009/honda/fit
+Honda,Fit,2010,79,77,rated,,https://www.jdpower.com/cars/2010/honda/fit
+Honda,Fit,2011,81,,not_found,Dependability Award,https://www.jdpower.com/cars/2011/honda/fit
+Honda,Fit,2012,,85,rated,,https://www.jdpower.com/cars/2012/honda/fit
+Honda,Fit,2013,,85,rated,Dependability Award,https://www.jdpower.com/cars/2013/honda/fit
+Honda,Fit,2015,74,74,rated,,https://www.jdpower.com/cars/2015/honda/fit
+Honda,Fit,2016,77,80,rated,,https://www.jdpower.com/cars/2016/honda/fit
+Honda,Fit,2017,81,85,rated,,https://www.jdpower.com/cars/2017/honda/fit
+Honda,Fit,2018,76,77,rated,,https://www.jdpower.com/cars/2018/honda/fit
+Honda,Fit,2019,79,84,rated,,https://www.jdpower.com/cars/2019/honda/fit
+Honda,Fit,2020,72,,not_rated,,https://www.jdpower.com/cars/2020/honda/fit
+Honda,HR-V,2016,78,76,rated,,https://www.jdpower.com/cars/2016/honda/hr-v
+Honda,HR-V,2017,,79,rated,,https://www.jdpower.com/cars/2017/honda/hr-v
+Honda,HR-V,2018,,78,rated,,https://www.jdpower.com/cars/2018/honda/hr-v
+Honda,HR-V,2019,,80,rated,,https://www.jdpower.com/cars/2019/honda/hr-v
+Honda,HR-V,2020,,76,rated,,https://www.jdpower.com/cars/2020/honda/hr-v
+Honda,HR-V,2021,,83,rated,,https://www.jdpower.com/cars/2021/honda/hr-v
+Honda,HR-V,2022,,84,rated,,https://www.jdpower.com/cars/2022/honda/hr-v
+Honda,HR-V,2023,83,82,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2023/honda/hr-v
+Honda,HR-V,2024,,82,rated,,https://www.jdpower.com/cars/2024/honda/hr-v
+Honda,HR-V,2025,,83,rated,,https://www.jdpower.com/cars/2025/honda/hr-v
+Honda,HR-V,2026,,81,rated,,https://www.jdpower.com/cars/2026/honda/hr-v
+Honda,Insight,2019,81,77,rated,,https://www.jdpower.com/cars/2019/honda/insight
+Honda,Insight,2020,77,74,rated,,https://www.jdpower.com/cars/2020/honda/insight
+Honda,Insight,2021,79,81,rated,,https://www.jdpower.com/cars/2021/honda/insight
+Honda,Insight,2022,79,79,rated,,https://www.jdpower.com/cars/2022/honda/insight
+Honda,Odyssey,2007,,76,rated,,https://www.jdpower.com/cars/2007/honda/odyssey
+Honda,Odyssey,2008,78,75,rated,,https://www.jdpower.com/cars/2008/honda/odyssey
+Honda,Odyssey,2009,79,76,rated,,https://www.jdpower.com/cars/2009/honda/odyssey
+Honda,Odyssey,2010,79,76,rated,,https://www.jdpower.com/cars/2010/honda/odyssey
+Honda,Odyssey,2011,79,76,rated,Q&R from J.D. Power 2011 minivan resale ratings page,https://www.jdpower.com/cars/2011/honda/odyssey
+Honda,Odyssey,2012,82,81,rated,,https://www.jdpower.com/cars/2012/honda/odyssey
+Honda,Odyssey,2013,,78,rated,,https://www.jdpower.com/cars/2013/honda/odyssey
+Honda,Odyssey,2014,75,72,rated,,https://www.jdpower.com/cars/2014/honda/odyssey
+Honda,Odyssey,2015,82,82,rated,,https://www.jdpower.com/cars/2015/honda/odyssey
+Honda,Odyssey,2016,,78,rated,,https://www.jdpower.com/cars/2016/honda/odyssey
+Honda,Odyssey,2018,,64,rated,,https://www.jdpower.com/cars/2018/honda/odyssey
+Honda,Odyssey,2019,,61,rated,,https://www.jdpower.com/cars/2019/honda/odyssey
+Honda,Odyssey,2020,,70,rated,,https://www.jdpower.com/cars/2020/honda/odyssey
+Honda,Odyssey,2021,,74,rated,,https://www.jdpower.com/cars/2021/honda/odyssey
+Honda,Odyssey,2022,,73,rated,,https://www.jdpower.com/cars/2022/honda/odyssey
+Honda,Odyssey,2023,78,73,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/honda/odyssey
+Honda,Odyssey,2024,78,77,rated,,https://www.jdpower.com/cars/2024/honda/odyssey
+Honda,Odyssey,2025,80,80,rated,,https://www.jdpower.com/cars/2025/honda/odyssey
+Honda,Odyssey,2026,79,77,rated,Ranked highest minivan in 2025 IQS; #1 minivan overall,https://www.jdpower.com/cars/2026/honda/odyssey
+Honda,Passport,2019,82,,not_rated,,https://www.jdpower.com/cars/2019/honda/passport
+Honda,Passport,2020,78,75,rated,,https://www.jdpower.com/cars/2020/honda/passport
+Honda,Passport,2021,,73,rated,,https://www.jdpower.com/cars/2021/honda/passport
+Honda,Passport,2022,83,80,rated,,https://www.jdpower.com/cars/2022/honda/passport
+Honda,Passport,2023,82,83,rated,,https://www.jdpower.com/cars/2023/honda/passport
+Honda,Passport,2024,80,80,rated,,https://www.jdpower.com/cars/2024/honda/passport
+Honda,Passport,2025,81,82,rated,,https://www.jdpower.com/cars/2025/honda/passport
+Honda,Passport,2026,80,76,rated,Redesigned for 2026,https://www.jdpower.com/cars/2026/honda/passport
+Honda,Pilot,2007,81,83,rated,,https://www.jdpower.com/cars/2007/honda/pilot
+Honda,Pilot,2008,82,85,rated,,https://www.jdpower.com/cars/2008/honda/pilot
+Honda,Pilot,2009,78,74,rated,,https://www.jdpower.com/cars/2009/honda/pilot
+Honda,Pilot,2010,,80,rated,,https://www.jdpower.com/cars/2010/honda/pilot
+Honda,Pilot,2011,,75,rated,,https://www.jdpower.com/cars/2011/honda/pilot
+Honda,Pilot,2013,,79,rated,,https://www.jdpower.com/cars/2013/honda/pilot
+Honda,Pilot,2014,,84,rated,,https://www.jdpower.com/cars/2014/honda/pilot
+Honda,Pilot,2015,79,79,rated,,https://www.jdpower.com/cars/2015/honda/pilot
+Honda,Pilot,2016,77,74,rated,,https://www.jdpower.com/cars/2016/honda/pilot
+Honda,Pilot,2017,,74,rated,,https://www.jdpower.com/cars/2017/honda/pilot
+Honda,Pilot,2018,,82,rated,,https://www.jdpower.com/cars/2018/honda/pilot
+Honda,Pilot,2019,,73,rated,A 2019 Touring AWD trim page shows 82,https://www.jdpower.com/cars/2019/honda/pilot
+Honda,Pilot,2020,,71,rated,,https://www.jdpower.com/cars/2020/honda/pilot
+Honda,Pilot,2021,79,74,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/honda/pilot
+Honda,Pilot,2022,,78,rated,,https://www.jdpower.com/cars/2022/honda/pilot
+Honda,Pilot,2023,,70,rated,,https://www.jdpower.com/cars/2023/honda/pilot
+Honda,Pilot,2024,,80,rated,,https://www.jdpower.com/cars/2024/honda/pilot
+Honda,Pilot,2025,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/honda/pilot
+Honda,Pilot,2026,83,81,rated,,https://www.jdpower.com/cars/2026/honda/pilot
+Honda,Prologue,2026,,,not_found,No numeric score found; below segment avg in 2026 EVX Ownership Study,https://www.jdpower.com/cars/2026/honda/prologue
+Honda,Ridgeline,2007,,87,rated,,https://www.jdpower.com/cars/2007/honda/ridgeline
+Honda,Ridgeline,2008,,83,rated,,https://www.jdpower.com/cars/2008/honda/ridgeline
+Honda,Ridgeline,2009,84,,not_found,,https://www.jdpower.com/cars/2009/honda/ridgeline
+Honda,Ridgeline,2010,,83,rated,,https://www.jdpower.com/cars/2010/honda/ridgeline
+Honda,Ridgeline,2011,,86,rated,,https://www.jdpower.com/cars/2011/honda/ridgeline
+Honda,Ridgeline,2012,,87,rated,,https://www.jdpower.com/cars/2012/honda/ridgeline
+Honda,Ridgeline,2013,,86,rated,,https://www.jdpower.com/cars/2013/honda/ridgeline
+Honda,Ridgeline,2014,,89,rated,,https://www.jdpower.com/cars/2014/honda/ridgeline
+Honda,Ridgeline,2017,83,81,rated,,https://www.jdpower.com/cars/2017/honda/ridgeline
+Honda,Ridgeline,2018,85,80,rated,,https://www.jdpower.com/cars/2018/honda/ridgeline
+Honda,Ridgeline,2019,,79,rated,,https://www.jdpower.com/cars/2019/honda/ridgeline
+Honda,Ridgeline,2020,,78,rated,,https://www.jdpower.com/cars/2020/honda/ridgeline
+Honda,Ridgeline,2021,82,,not_rated,,https://www.jdpower.com/cars/2021/honda/ridgeline
+Honda,Ridgeline,2022,,77,rated,,https://www.jdpower.com/cars/2022/honda/ridgeline
+Honda,Ridgeline,2023,,79,rated,,https://www.jdpower.com/cars/2023/honda/ridgeline
+Honda,Ridgeline,2024,,84,rated,,https://www.jdpower.com/cars/2024/honda/ridgeline
+Honda,Ridgeline,2025,,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/honda/ridgeline
+Honda,Ridgeline,2026,82,86,rated,Highest Q&R in this list,https://www.jdpower.com/cars/2026/honda/ridgeline
+Toyota,4Runner,2007,85,86,rated,,https://www.jdpower.com/cars/2007/toyota/4runner
+Toyota,4Runner,2008,86,87,rated,,https://www.jdpower.com/cars/2008/toyota/4runner
+Toyota,4Runner,2009,84,,not_rated,,https://www.jdpower.com/cars/2009/toyota/4runner
+Toyota,4Runner,2010,,85,rated,,https://www.jdpower.com/cars/2010/toyota/4runner
+Toyota,4Runner,2011,85,86,rated,,https://www.jdpower.com/cars/2011/toyota/4runner
+Toyota,4Runner,2012,,83,rated,,https://www.jdpower.com/cars/2012/toyota/4runner
+Toyota,4Runner,2013,83,83,rated,,https://www.jdpower.com/cars/2013/toyota/4runner
+Toyota,4Runner,2014,,79,rated,,https://www.jdpower.com/cars/2014/toyota/4runner
+Toyota,4Runner,2015,,78,rated,,https://www.jdpower.com/cars/2015/toyota/4runner
+Toyota,4Runner,2016,,80,rated,,https://www.jdpower.com/cars/2016/toyota/4runner
+Toyota,4Runner,2017,81,88,rated,,https://www.jdpower.com/cars/2017/toyota/4runner
+Toyota,4Runner,2018,,78,rated,,https://www.jdpower.com/cars/2018/toyota/4runner
+Toyota,4Runner,2019,,83,rated,,https://www.jdpower.com/cars/2019/toyota/4runner
+Toyota,4Runner,2020,,85,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/4runner
+Toyota,4Runner,2021,85,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/toyota/4runner
+Toyota,4Runner,2022,,84,rated,,https://www.jdpower.com/cars/2022/toyota/4runner
+Toyota,4Runner,2023,82,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/toyota/4runner
+Toyota,4Runner,2024,82,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/toyota/4runner
+Toyota,4Runner,2026,80,79,rated,2026 VDS segment winner; 2026 VDS segment winner (5th gen surveyed),https://www.jdpower.com/cars/2026/toyota/4runner
+Toyota,86 / GR86,2017,84,,not_rated,Toyota 86,https://www.jdpower.com/cars/2017/toyota/86
+Toyota,86 / GR86,2022,79,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/toyota/gr86
+Toyota,86 / GR86,2023,78,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/toyota/gr86
+Toyota,86 / GR86,2025,79,79,rated,,https://www.jdpower.com/cars/2025/toyota/gr86
+Toyota,86 / GR86,2026,80,81,rated,"Driving 68, Resale 91",https://www.jdpower.com/cars/2026/toyota/gr86
+Toyota,Avalon,2007,86,88,rated,,https://www.jdpower.com/cars/2007/toyota/avalon
+Toyota,Avalon,2008,85,85,rated,,https://www.jdpower.com/cars/2008/toyota/avalon
+Toyota,Avalon,2010,87,89,rated,,https://www.jdpower.com/cars/2010/toyota/avalon
+Toyota,Avalon,2011,,89,rated,,https://www.jdpower.com/cars/2011/toyota/avalon
+Toyota,Avalon,2012,,86,rated,,https://www.jdpower.com/cars/2012/toyota/avalon
+Toyota,Avalon,2013,,82,rated,,https://www.jdpower.com/cars/2013/toyota/avalon
+Toyota,Avalon,2014,83,,not_found,,https://www.jdpower.com/cars/2014/toyota/avalon
+Toyota,Avalon,2015,82,83,rated,,https://www.jdpower.com/cars/2015/toyota/avalon
+Toyota,Avalon,2016,80,85,rated,,https://www.jdpower.com/cars/2016/toyota/avalon
+Toyota,Avalon,2017,81,87,rated,,https://www.jdpower.com/cars/2017/toyota/avalon
+Toyota,Avalon,2018,82,89,rated,,https://www.jdpower.com/cars/2018/toyota/avalon
+Toyota,Avalon,2019,,86,rated,,https://www.jdpower.com/cars/2019/toyota/avalon
+Toyota,Avalon,2020,,87,rated,,https://www.jdpower.com/cars/2020/toyota/avalon
+Toyota,Avalon,2021,,92,rated,,https://www.jdpower.com/cars/2021/toyota/avalon
+Toyota,Avalon,2022,,91,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/toyota/avalon
+Toyota,C-HR,2018,81,79,rated,,https://www.jdpower.com/cars/2018/toyota/c-hr
+Toyota,C-HR,2019,85,84,rated,,https://www.jdpower.com/cars/2019/toyota/c-hr
+Toyota,C-HR,2020,89,91,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/c-hr
+Toyota,C-HR,2021,88,90,rated,2020 C-HR tied most dependable model in 2023 VDS (111 PP100),https://www.jdpower.com/cars/2021/toyota/c-hr
+Toyota,C-HR,2026,,,not_found,"New EV model, no score found",https://www.jdpower.com/cars/2026/toyota/c-hr
+Toyota,Camry,2007,83,83,rated,,https://www.jdpower.com/cars/2007/toyota/camry
+Toyota,Camry,2008,,85,rated,,https://www.jdpower.com/cars/2008/toyota/camry
+Toyota,Camry,2009,84,85,rated,,https://www.jdpower.com/cars/2009/toyota/camry
+Toyota,Camry,2011,,87,rated,,https://www.jdpower.com/cars/2011/toyota/camry
+Toyota,Camry,2012,,86,rated,,https://www.jdpower.com/cars/2012/toyota/camry
+Toyota,Camry,2013,,84,rated,J.D. Power Quality Award,https://www.jdpower.com/cars/2013/toyota/camry
+Toyota,Camry,2014,88,92,rated,Dependability Award,https://www.jdpower.com/cars/2014/toyota/camry
+Toyota,Camry,2015,85,90,rated,,https://www.jdpower.com/cars/2015/toyota/camry
+Toyota,Camry,2016,,89,rated,,https://www.jdpower.com/cars/2016/toyota/camry
+Toyota,Camry,2017,85,86,rated,,https://www.jdpower.com/cars/2017/toyota/camry
+Toyota,Camry,2018,,85,rated,,https://www.jdpower.com/cars/2018/toyota/camry
+Toyota,Camry,2019,,83,rated,,https://www.jdpower.com/cars/2019/toyota/camry
+Toyota,Camry,2020,,82,rated,,https://www.jdpower.com/cars/2020/toyota/camry
+Toyota,Camry,2021,85,85,rated,,https://www.jdpower.com/cars/2021/toyota/camry
+Toyota,Camry,2022,,87,rated,,https://www.jdpower.com/cars/2022/toyota/camry
+Toyota,Camry,2023,84,89,rated,,https://www.jdpower.com/cars/2023/toyota/camry
+Toyota,Camry,2024,83,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/toyota/camry
+Toyota,Camry,2025,82,80,rated,,https://www.jdpower.com/cars/2025/toyota/camry
+Toyota,Camry,2026,82,81,rated,2026 VDS segment winner; 2026 VDS segment winner (Midsize Car; 8th gen surveyed),https://www.jdpower.com/cars/2026/toyota/camry
+Toyota,Camry Solara,2007,83,82,rated,,https://www.jdpower.com/cars/2007/toyota/camry-solara
+Toyota,Camry Solara,2008,82,82,rated,,https://www.jdpower.com/cars/2008/toyota/camry-solara
+Toyota,Corolla,2007,85,88,rated,,https://www.jdpower.com/cars/2007/toyota/corolla
+Toyota,Corolla,2008,,83,rated,,https://www.jdpower.com/cars/2008/toyota/corolla
+Toyota,Corolla,2009,,87,rated,,https://www.jdpower.com/cars/2009/toyota/corolla
+Toyota,Corolla,2010,,82,rated,,https://www.jdpower.com/cars/2010/toyota/corolla
+Toyota,Corolla,2011,85,87,rated,,https://www.jdpower.com/cars/2011/toyota/corolla
+Toyota,Corolla,2012,,88,rated,,https://www.jdpower.com/cars/2012/toyota/corolla
+Toyota,Corolla,2013,,89,rated,,https://www.jdpower.com/cars/2013/toyota/corolla
+Toyota,Corolla,2014,82,84,rated,,https://www.jdpower.com/cars/2014/toyota/corolla
+Toyota,Corolla,2015,,84,rated,,https://www.jdpower.com/cars/2015/toyota/corolla
+Toyota,Corolla,2016,,88,rated,,https://www.jdpower.com/cars/2016/toyota/corolla
+Toyota,Corolla,2017,85,87,rated,,https://www.jdpower.com/cars/2017/toyota/corolla
+Toyota,Corolla,2018,,86,rated,,https://www.jdpower.com/cars/2018/toyota/corolla
+Toyota,Corolla,2019,,92,rated,,https://www.jdpower.com/cars/2019/toyota/corolla
+Toyota,Corolla,2020,84,85,rated,,https://www.jdpower.com/cars/2020/toyota/corolla
+Toyota,Corolla,2021,,88,rated,From Corolla Hatchback page,https://www.jdpower.com/cars/2021/toyota/corolla
+Toyota,Corolla,2022,83,87,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/toyota/corolla
+Toyota,Corolla,2023,,85,rated,,https://www.jdpower.com/cars/2023/toyota/corolla
+Toyota,Corolla,2024,,79,rated,,https://www.jdpower.com/cars/2024/toyota/corolla
+Toyota,Corolla,2025,,81,rated,From Corolla Hatchback page; J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/toyota/corolla
+Toyota,Corolla,2026,,83,rated,2026 VDS segment winner; 2026 VDS segment winner (Compact Car),https://www.jdpower.com/cars/2026/toyota/corolla
+Toyota,Corolla Cross,2022,,86,rated,,https://www.jdpower.com/cars/2022/toyota/corolla-cross
+Toyota,Corolla Cross,2023,,83,rated,,https://www.jdpower.com/cars/2023/toyota/corolla-cross
+Toyota,Corolla Cross,2025,,82,rated,,https://www.jdpower.com/cars/2025/toyota/corolla-cross
+Toyota,Corolla Cross,2026,80,82,rated,,https://www.jdpower.com/cars/2026/toyota/corolla-cross
+Toyota,Crown,2024,,81,rated,,https://www.jdpower.com/cars/2024/toyota/crown
+Toyota,Crown,2026,79,81,rated,,https://www.jdpower.com/cars/2026/toyota/crown
+Toyota,Crown Signia,2025,80,82,rated,,https://www.jdpower.com/cars/2025/toyota/crown-signia
+Toyota,Crown Signia,2026,80,82,rated,"Driving 81, Resale 80, Dealer 77",https://www.jdpower.com/cars/2026/toyota/crown-signia
+Toyota,FJ Cruiser,2007,84,84,rated,,https://www.jdpower.com/cars/2007/toyota/fj-cruiser
+Toyota,FJ Cruiser,2010,86,86,rated,,https://www.jdpower.com/cars/2010/toyota/fj-cruiser
+Toyota,FJ Cruiser,2011,85,87,rated,,https://www.jdpower.com/cars/2011/toyota/fj-cruiser
+Toyota,FJ Cruiser,2012,85,87,rated,,https://www.jdpower.com/cars/2012/toyota/fj-cruiser
+Toyota,FJ Cruiser,2013,85,88,rated,,https://www.jdpower.com/cars/2013/toyota/fj-cruiser
+Toyota,FJ Cruiser,2014,86,90,rated,,https://www.jdpower.com/cars/2014/toyota/fj-cruiser
+Toyota,GR Corolla,2026,,,not_found,No score found,https://www.jdpower.com/cars/2026/toyota/gr-corolla
+Toyota,GR Supra,2020,85,,not_found,,https://www.jdpower.com/cars/2020/toyota/gr-supra
+Toyota,GR Supra,2021,75,78,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/toyota/gr-supra
+Toyota,GR Supra,2022,69,,not_found,,https://www.jdpower.com/cars/2022/toyota/gr-supra
+Toyota,GR Supra,2025,,,not_rated,,https://www.jdpower.com/cars/2025/toyota/gr-supra
+Toyota,GR Supra,2026,76,,not_found,No score found,https://www.jdpower.com/cars/2026/toyota/gr-supra
+Toyota,Grand Highlander,2024,,76,rated,,https://www.jdpower.com/cars/2024/toyota/grand-highlander
+Toyota,Grand Highlander,2025,82,82,rated,J.D. Power page at grand-highlander URL is titled 'Highlander'; may be the Highlander score,https://www.jdpower.com/cars/2025/toyota/grand-highlander
+Toyota,Grand Highlander,2026,,,not_found,No 2026 Q&R found,https://www.jdpower.com/cars/2026/toyota/grand-highlander
+Toyota,Highlander,2006,86,,not_found,From Limited 2WD trim page,https://www.jdpower.com/cars/2006/toyota/highlander
+Toyota,Highlander,2007,84,88,rated,,https://www.jdpower.com/cars/2007/toyota/highlander
+Toyota,Highlander,2008,86,86,rated,,https://www.jdpower.com/cars/2008/toyota/highlander
+Toyota,Highlander,2009,85,84,rated,,https://www.jdpower.com/cars/2009/toyota/highlander
+Toyota,Highlander,2010,84,84,rated,,https://www.jdpower.com/cars/2010/toyota/highlander
+Toyota,Highlander,2011,,81,rated,,https://www.jdpower.com/cars/2011/toyota/highlander
+Toyota,Highlander,2012,,85,rated,,https://www.jdpower.com/cars/2012/toyota/highlander
+Toyota,Highlander,2013,81,81,rated,,https://www.jdpower.com/cars/2013/toyota/highlander
+Toyota,Highlander,2014,81,78,rated,,https://www.jdpower.com/cars/2014/toyota/highlander
+Toyota,Highlander,2015,,80,rated,,https://www.jdpower.com/cars/2015/toyota/highlander
+Toyota,Highlander,2016,,82,rated,,https://www.jdpower.com/cars/2016/toyota/highlander
+Toyota,Highlander,2017,81,84,rated,,https://www.jdpower.com/cars/2017/toyota/highlander
+Toyota,Highlander,2018,82,86,rated,,https://www.jdpower.com/cars/2018/toyota/highlander
+Toyota,Highlander,2019,,80,rated,,https://www.jdpower.com/cars/2019/toyota/highlander
+Toyota,Highlander,2020,84,86,rated,Redesign year: J.D. Power applied prior model year's rating; Dependability Award,https://www.jdpower.com/cars/2020/toyota/highlander
+Toyota,Highlander,2022,81,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/toyota/highlander
+Toyota,Highlander,2023,,78,rated,,https://www.jdpower.com/cars/2023/toyota/highlander
+Toyota,Highlander,2025,,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/toyota/highlander
+Toyota,Highlander,2026,82,82,rated,,https://www.jdpower.com/cars/2026/toyota/highlander
+Toyota,Land Cruiser,2021,75,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/toyota/land-cruiser
+Toyota,Land Cruiser,2025,,73,rated,,https://www.jdpower.com/cars/2025/toyota/land-cruiser
+Toyota,Land Cruiser,2026,75,70,rated,Lowest Q&R in this list; Resale 87,https://www.jdpower.com/cars/2026/toyota/land-cruiser
+Toyota,Matrix,2006,84,,not_found,,https://www.jdpower.com/cars/2006/toyota/matrix
+Toyota,Matrix,2007,81,83,rated,,https://www.jdpower.com/cars/2007/toyota/matrix
+Toyota,Matrix,2008,82,,not_found,,https://www.jdpower.com/cars/2008/toyota/matrix
+Toyota,Matrix,2009,82,83,rated,,https://www.jdpower.com/cars/2009/toyota/matrix
+Toyota,Matrix,2010,81,83,rated,,https://www.jdpower.com/cars/2010/toyota/matrix
+Toyota,Mirai,2017,73,,not_rated,,https://www.jdpower.com/cars/2017/toyota/mirai
+Toyota,Mirai,2026,,,not_found,No score found,https://www.jdpower.com/cars/2026/toyota/mirai
+Toyota,Prius,2007,85,88,rated,,https://www.jdpower.com/cars/2007/toyota/prius
+Toyota,Prius,2008,87,88,rated,,https://www.jdpower.com/cars/2008/toyota/prius
+Toyota,Prius,2009,87,89,rated,,https://www.jdpower.com/cars/2009/toyota/prius
+Toyota,Prius,2010,86,87,rated,,https://www.jdpower.com/cars/2010/toyota/prius
+Toyota,Prius,2011,84,86,rated,,https://www.jdpower.com/cars/2011/toyota/prius
+Toyota,Prius,2012,,86,rated,,https://www.jdpower.com/cars/2012/toyota/prius
+Toyota,Prius,2013,84,87,rated,,https://www.jdpower.com/cars/2013/toyota/prius
+Toyota,Prius,2014,82,87,rated,,https://www.jdpower.com/cars/2014/toyota/prius
+Toyota,Prius,2015,82,88,rated,,https://www.jdpower.com/cars/2015/toyota/prius
+Toyota,Prius,2016,84,83,rated,,https://www.jdpower.com/cars/2016/toyota/prius
+Toyota,Prius,2017,,85,rated,,https://www.jdpower.com/cars/2017/toyota/prius
+Toyota,Prius,2018,,86,rated,,https://www.jdpower.com/cars/2018/toyota/prius
+Toyota,Prius,2019,,,not_rated,,https://www.jdpower.com/cars/2019/toyota/prius
+Toyota,Prius,2020,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/prius
+Toyota,Prius,2021,,85,rated,,https://www.jdpower.com/cars/2021/toyota/prius
+Toyota,Prius,2022,,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/toyota/prius
+Toyota,Prius,2024,,75,rated,,https://www.jdpower.com/cars/2024/toyota/prius
+Toyota,Prius,2026,77,74,rated,,https://www.jdpower.com/cars/2026/toyota/prius
+Toyota,Prius Plug-in Hybrid,2026,,,not_rated,J.D. Power lists as Not Rated,https://www.jdpower.com/cars/2026/toyota/prius-plug-in-hybrid
+Toyota,Prius c,2013,82,,not_rated,,https://www.jdpower.com/cars/2013/toyota/prius-c
+Toyota,Prius c,2014,75,,not_rated,,https://www.jdpower.com/cars/2014/toyota/prius-c
+Toyota,Prius c,2015,74,,not_rated,,https://www.jdpower.com/cars/2015/toyota/prius-c
+Toyota,Prius c,2018,78,85,rated,,https://www.jdpower.com/cars/2018/toyota/prius-c
+Toyota,Prius c,2019,76,76,rated,,https://www.jdpower.com/cars/2019/toyota/prius-c
+Toyota,Prius v,2012,83,81,rated,,https://www.jdpower.com/cars/2012/toyota/prius-v
+Toyota,Prius v,2013,,83,rated,,https://www.jdpower.com/cars/2013/toyota/prius-v
+Toyota,Prius v,2014,80,85,rated,,https://www.jdpower.com/cars/2014/toyota/prius-v
+Toyota,Prius v,2015,80,,not_rated,,https://www.jdpower.com/cars/2015/toyota/prius-v
+Toyota,Prius v,2016,82,86,rated,,https://www.jdpower.com/cars/2016/toyota/prius-v
+Toyota,Prius v,2017,84,87,rated,,https://www.jdpower.com/cars/2017/toyota/prius-v
+Toyota,RAV4,2007,,81,rated,,https://www.jdpower.com/cars/2007/toyota/rav4
+Toyota,RAV4,2008,85,86,rated,,https://www.jdpower.com/cars/2008/toyota/rav4
+Toyota,RAV4,2009,,83,rated,,https://www.jdpower.com/cars/2009/toyota/rav4
+Toyota,RAV4,2010,,88,rated,,https://www.jdpower.com/cars/2010/toyota/rav4
+Toyota,RAV4,2011,,84,rated,,https://www.jdpower.com/cars/2011/toyota/rav4
+Toyota,RAV4,2012,83,86,rated,,https://www.jdpower.com/cars/2012/toyota/rav4
+Toyota,RAV4,2013,85,86,rated,,https://www.jdpower.com/cars/2013/toyota/rav4
+Toyota,RAV4,2014,,79,rated,,https://www.jdpower.com/cars/2014/toyota/rav4
+Toyota,RAV4,2015,,82,rated,,https://www.jdpower.com/cars/2015/toyota/rav4
+Toyota,RAV4,2016,85,86,rated,A 2016 AWD LE trim page shows overall 82,https://www.jdpower.com/cars/2016/toyota/rav4
+Toyota,RAV4,2017,83,87,rated,,https://www.jdpower.com/cars/2017/toyota/rav4
+Toyota,RAV4,2018,85,88,rated,,https://www.jdpower.com/cars/2018/toyota/rav4
+Toyota,RAV4,2019,80,76,rated,,https://www.jdpower.com/cars/2019/toyota/rav4
+Toyota,RAV4,2020,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/rav4
+Toyota,RAV4,2021,,74,rated,"Q&R from a J.D. Power dealer listing (XLE), not the model page; RAV4 Prime page shows 87",https://www.jdpower.com/cars/2021/toyota/rav4
+Toyota,RAV4,2022,83,87,rated,,https://www.jdpower.com/cars/2022/toyota/rav4
+Toyota,RAV4,2023,,79,rated,,https://www.jdpower.com/cars/2023/toyota/rav4
+Toyota,RAV4,2024,79,80,rated,,https://www.jdpower.com/cars/2024/toyota/rav4
+Toyota,RAV4,2025,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/toyota/rav4
+Toyota,RAV4,2026,85,81,rated,All-new; a second J.D. Power page shows overall 79; All-new 2026; score may carry over 5th-gen data. A second J.D. Power page shows overall 79,https://www.jdpower.com/cars/2026/toyota/rav4
+Toyota,Sequoia,2006,,82,rated,From 2006 J.D. Power quality award page,https://www.jdpower.com/cars/2006/toyota/sequoia
+Toyota,Sequoia,2007,82,79,rated,,https://www.jdpower.com/cars/2007/toyota/sequoia
+Toyota,Sequoia,2008,83,79,rated,,https://www.jdpower.com/cars/2008/toyota/sequoia
+Toyota,Sequoia,2010,,80,rated,,https://www.jdpower.com/cars/2010/toyota/sequoia
+Toyota,Sequoia,2011,,81,rated,,https://www.jdpower.com/cars/2011/toyota/sequoia
+Toyota,Sequoia,2012,,78,rated,,https://www.jdpower.com/cars/2012/toyota/sequoia
+Toyota,Sequoia,2013,84,,not_found,,https://www.jdpower.com/cars/2013/toyota/sequoia
+Toyota,Sequoia,2014,76,,not_rated,,https://www.jdpower.com/cars/2014/toyota/sequoia
+Toyota,Sequoia,2015,80,,not_found,J.D. Power Quality Award,https://www.jdpower.com/cars/2015/toyota/sequoia
+Toyota,Sequoia,2016,79,,not_rated,,https://www.jdpower.com/cars/2016/toyota/sequoia
+Toyota,Sequoia,2017,74,,not_rated,,https://www.jdpower.com/cars/2017/toyota/sequoia
+Toyota,Sequoia,2018,76,,not_found,,https://www.jdpower.com/cars/2018/toyota/sequoia
+Toyota,Sequoia,2019,77,,not_rated,,https://www.jdpower.com/cars/2019/toyota/sequoia
+Toyota,Sequoia,2020,76,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/sequoia
+Toyota,Sequoia,2021,78,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/toyota/sequoia
+Toyota,Sequoia,2023,78,75,rated,,https://www.jdpower.com/cars/2023/toyota/sequoia
+Toyota,Sequoia,2024,79,77,rated,,https://www.jdpower.com/cars/2024/toyota/sequoia
+Toyota,Sequoia,2025,80,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/toyota/sequoia
+Toyota,Sequoia,2026,80,79,rated,#3 large SUV,https://www.jdpower.com/cars/2026/toyota/sequoia
+Toyota,Sienna,2007,,83,rated,,https://www.jdpower.com/cars/2007/toyota/sienna
+Toyota,Sienna,2008,,81,rated,Dependability Award,https://www.jdpower.com/cars/2008/toyota/sienna
+Toyota,Sienna,2009,,82,rated,Dependability Award,https://www.jdpower.com/cars/2009/toyota/sienna
+Toyota,Sienna,2010,80,78,rated,,https://www.jdpower.com/cars/2010/toyota/sienna
+Toyota,Sienna,2011,82,79,rated,Dependability Award,https://www.jdpower.com/cars/2011/toyota/sienna
+Toyota,Sienna,2012,85,84,rated,,https://www.jdpower.com/cars/2012/toyota/sienna
+Toyota,Sienna,2013,,80,rated,,https://www.jdpower.com/cars/2013/toyota/sienna
+Toyota,Sienna,2014,79,81,rated,,https://www.jdpower.com/cars/2014/toyota/sienna
+Toyota,Sienna,2015,76,73,rated,,https://www.jdpower.com/cars/2015/toyota/sienna
+Toyota,Sienna,2016,79,79,rated,,https://www.jdpower.com/cars/2016/toyota/sienna
+Toyota,Sienna,2017,78,80,rated,,https://www.jdpower.com/cars/2017/toyota/sienna
+Toyota,Sienna,2018,77,77,rated,,https://www.jdpower.com/cars/2018/toyota/sienna
+Toyota,Sienna,2019,78,78,rated,,https://www.jdpower.com/cars/2019/toyota/sienna
+Toyota,Sienna,2020,80,81,rated,,https://www.jdpower.com/cars/2020/toyota/sienna
+Toyota,Sienna,2021,79,76,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/toyota/sienna
+Toyota,Sienna,2022,79,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/toyota/sienna
+Toyota,Sienna,2023,76,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/toyota/sienna
+Toyota,Sienna,2024,,76,rated,,https://www.jdpower.com/cars/2024/toyota/sienna
+Toyota,Sienna,2025,77,71,rated,,https://www.jdpower.com/cars/2025/toyota/sienna
+Toyota,Sienna,2026,79,76,rated,2026 VDS segment winner; 2026 VDS segment winner (Minivan),https://www.jdpower.com/cars/2026/toyota/sienna
+Toyota,Tacoma,2007,,83,rated,,https://www.jdpower.com/cars/2007/toyota/tacoma
+Toyota,Tacoma,2008,,87,rated,,https://www.jdpower.com/cars/2008/toyota/tacoma
+Toyota,Tacoma,2009,,81,rated,,https://www.jdpower.com/cars/2009/toyota/tacoma
+Toyota,Tacoma,2010,,77,rated,From 4-cyl page,https://www.jdpower.com/cars/2010/toyota/tacoma
+Toyota,Tacoma,2011,,79,rated,,https://www.jdpower.com/cars/2011/toyota/tacoma
+Toyota,Tacoma,2012,,84,rated,,https://www.jdpower.com/cars/2012/toyota/tacoma
+Toyota,Tacoma,2013,,86,rated,,https://www.jdpower.com/cars/2013/toyota/tacoma
+Toyota,Tacoma,2014,,80,rated,,https://www.jdpower.com/cars/2014/toyota/tacoma
+Toyota,Tacoma,2015,,85,rated,,https://www.jdpower.com/cars/2015/toyota/tacoma
+Toyota,Tacoma,2016,79,76,rated,,https://www.jdpower.com/cars/2016/toyota/tacoma
+Toyota,Tacoma,2017,79,79,rated,,https://www.jdpower.com/cars/2017/toyota/tacoma
+Toyota,Tacoma,2018,80,75,rated,,https://www.jdpower.com/cars/2018/toyota/tacoma
+Toyota,Tacoma,2019,82,80,rated,,https://www.jdpower.com/cars/2019/toyota/tacoma
+Toyota,Tacoma,2020,84,86,rated,,https://www.jdpower.com/cars/2020/toyota/tacoma
+Toyota,Tacoma,2021,85,87,rated,,https://www.jdpower.com/cars/2021/toyota/tacoma
+Toyota,Tacoma,2022,83,86,rated,,https://www.jdpower.com/cars/2022/toyota/tacoma
+Toyota,Tacoma,2023,83,87,rated,,https://www.jdpower.com/cars/2023/toyota/tacoma
+Toyota,Tacoma,2024,82,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/toyota/tacoma
+Toyota,Tacoma,2025,81,80,rated,,https://www.jdpower.com/cars/2025/toyota/tacoma
+Toyota,Tacoma,2026,84,85,rated,2026 VDS segment winner; 2026 VDS segment winner (3rd gen surveyed); 2025 Q&R was 80,https://www.jdpower.com/cars/2026/toyota/tacoma
+Toyota,Tundra,2008,86,85,rated,,https://www.jdpower.com/cars/2008/toyota/tundra
+Toyota,Tundra,2009,84,85,rated,,https://www.jdpower.com/cars/2009/toyota/tundra
+Toyota,Tundra,2010,83,83,rated,,https://www.jdpower.com/cars/2010/toyota/tundra
+Toyota,Tundra,2011,82,,not_found,,https://www.jdpower.com/cars/2011/toyota/tundra
+Toyota,Tundra,2012,82,83,rated,,https://www.jdpower.com/cars/2012/toyota/tundra
+Toyota,Tundra,2013,85,88,rated,,https://www.jdpower.com/cars/2013/toyota/tundra
+Toyota,Tundra,2014,80,80,rated,,https://www.jdpower.com/cars/2014/toyota/tundra
+Toyota,Tundra,2015,80,81,rated,,https://www.jdpower.com/cars/2015/toyota/tundra
+Toyota,Tundra,2016,83,88,rated,,https://www.jdpower.com/cars/2016/toyota/tundra
+Toyota,Tundra,2017,81,84,rated,,https://www.jdpower.com/cars/2017/toyota/tundra
+Toyota,Tundra,2018,81,,not_found,,https://www.jdpower.com/cars/2018/toyota/tundra
+Toyota,Tundra,2019,83,88,rated,,https://www.jdpower.com/cars/2019/toyota/tundra
+Toyota,Tundra,2020,82,84,rated,From tundra-4wd page,https://www.jdpower.com/cars/2020/toyota/tundra
+Toyota,Tundra,2021,80,84,rated,,https://www.jdpower.com/cars/2021/toyota/tundra
+Toyota,Tundra,2022,,62,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/toyota/tundra
+Toyota,Tundra,2023,80,78,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/toyota/tundra
+Toyota,Tundra,2024,81,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/toyota/tundra
+Toyota,Tundra,2025,82,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/toyota/tundra
+Toyota,Tundra,2026,82,82,rated,#3 large light-duty pickup,https://www.jdpower.com/cars/2026/toyota/tundra
+Toyota,Venza,2009,86,84,rated,,https://www.jdpower.com/cars/2009/toyota/venza
+Toyota,Venza,2011,84,84,rated,,https://www.jdpower.com/cars/2011/toyota/venza
+Toyota,Venza,2012,84,,not_found,,https://www.jdpower.com/cars/2012/toyota/venza
+Toyota,Venza,2013,85,87,rated,,https://www.jdpower.com/cars/2013/toyota/venza
+Toyota,Venza,2014,87,87,rated,,https://www.jdpower.com/cars/2014/toyota/venza
+Toyota,Venza,2015,83,85,rated,,https://www.jdpower.com/cars/2015/toyota/venza
+Toyota,Venza,2021,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/toyota/venza
+Toyota,Venza,2022,,82,rated,,https://www.jdpower.com/cars/2022/toyota/venza
+Toyota,Venza,2023,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/toyota/venza
+Toyota,Yaris,2007,84,,not_found,,https://www.jdpower.com/cars/2007/toyota/yaris
+Toyota,Yaris,2008,85,83,rated,,https://www.jdpower.com/cars/2008/toyota/yaris
+Toyota,Yaris,2009,86,86,rated,,https://www.jdpower.com/cars/2009/toyota/yaris
+Toyota,Yaris,2010,83,82,rated,,https://www.jdpower.com/cars/2010/toyota/yaris
+Toyota,Yaris,2012,,87,rated,,https://www.jdpower.com/cars/2012/toyota/yaris
+Toyota,Yaris,2014,74,,not_rated,,https://www.jdpower.com/cars/2014/toyota/yaris
+Toyota,Yaris,2018,75,,not_rated,,https://www.jdpower.com/cars/2018/toyota/yaris
+Toyota,Yaris,2019,79,,not_found,,https://www.jdpower.com/cars/2019/toyota/yaris
+Toyota,Yaris,2020,74,,not_found,From yaris-hatchback page; J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/toyota/yaris
+Toyota,bZ Woodland,2026,,,not_found,"New model, no score found",https://www.jdpower.com/cars/2026/toyota/bz-woodland
+Toyota,bZ4X / bZ,2023,,64,rated,bZ4X,https://www.jdpower.com/cars/2023/toyota/bz4x
+Toyota,bZ4X / bZ,2026,75,72,rated,Renamed bZ; Resale 77,https://www.jdpower.com/cars/2026/toyota/bz
+Lexus,CT,2012,82,87,rated,,https://www.jdpower.com/cars/2012/lexus/ct-200h
+Lexus,CT,2013,78,80,rated,Another J.D. Power ratings page shows overall 77,https://www.jdpower.com/cars/2013/lexus/ct-200h
+Lexus,CT,2015,83,88,rated,,https://www.jdpower.com/cars/2015/lexus/ct-200h
+Lexus,CT,2016,77,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2016/lexus/ct-200h
+Lexus,CT,2017,76,,not_rated,,https://www.jdpower.com/cars/2017/lexus/ct
+Lexus,ES,2007,85,88,rated,,https://www.jdpower.com/cars/2007/lexus/es-v6
+Lexus,ES,2008,,87,rated,,https://www.jdpower.com/cars/2008/lexus/es
+Lexus,ES,2010,89,93,rated,,https://www.jdpower.com/cars/2010/lexus/es-350
+Lexus,ES,2011,88,92,rated,,https://www.jdpower.com/cars/2011/lexus/es
+Lexus,ES,2012,87,,not_found,,https://www.jdpower.com/cars/2012/lexus/es-v6
+Lexus,ES,2013,88,,not_found,,https://www.jdpower.com/cars/2013/lexus/es
+Lexus,ES,2015,,89,rated,,https://www.jdpower.com/cars/2015/lexus/es
+Lexus,ES,2016,86,90,rated,,https://www.jdpower.com/cars/2016/lexus/es
+Lexus,ES,2017,88,96,rated,,https://www.jdpower.com/cars/2017/lexus/es
+Lexus,ES,2018,85,90,rated,,https://www.jdpower.com/cars/2018/lexus/es
+Lexus,ES,2019,83,84,rated,,https://www.jdpower.com/cars/2019/lexus/es
+Lexus,ES,2020,,84,rated,,https://www.jdpower.com/cars/2020/lexus/es
+Lexus,ES,2021,83,87,rated,,https://www.jdpower.com/cars/2021/lexus/es
+Lexus,ES,2022,84,,not_found,,https://www.jdpower.com/cars/2022/lexus/es
+Lexus,ES,2023,82,85,rated,,https://www.jdpower.com/cars/2023/lexus/es
+Lexus,ES,2024,,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/lexus/es
+Lexus,ES,2025,83,89,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/lexus/es
+Lexus,GS,2006,84,,not_found,From GS 300 AWD specs page,https://www.jdpower.com/cars/2006/lexus/gs-300/sedan-4d-gs300-awd/specs
+Lexus,GS,2007,82,81,rated,,https://www.jdpower.com/cars/2007/lexus/gs-v6
+Lexus,GS,2008,84,84,rated,,https://www.jdpower.com/cars/2008/lexus/gs-350
+Lexus,GS,2010,85,87,rated,,https://www.jdpower.com/cars/2010/lexus/gs
+Lexus,GS,2011,87,90,rated,,https://www.jdpower.com/cars/2011/lexus/gs
+Lexus,GS,2014,83,89,rated,,https://www.jdpower.com/cars/2014/lexus/gs-350
+Lexus,GS,2015,86,,not_found,,https://www.jdpower.com/cars/2015/lexus/gs
+Lexus,GS,2016,82,,not_found,,https://www.jdpower.com/cars/2016/lexus/gs-350
+Lexus,GS,2017,76,,not_rated,,https://www.jdpower.com/cars/2017/lexus/gs
+Lexus,GS,2018,79,,not_found,,https://www.jdpower.com/cars/2018/lexus/gs
+Lexus,GS,2019,78,,not_found,,https://www.jdpower.com/cars/2019/lexus/gs
+Lexus,GX,2007,85,89,rated,,https://www.jdpower.com/cars/2007/lexus/gx
+Lexus,GX,2008,,87,rated,,https://www.jdpower.com/cars/2008/lexus/gx-470
+Lexus,GX,2009,83,,not_rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2009/lexus/gx
+Lexus,GX,2010,,83,rated,,https://www.jdpower.com/cars/2010/lexus/gx
+Lexus,GX,2013,84,88,rated,,https://www.jdpower.com/cars/2013/lexus/gx
+Lexus,GX,2014,80,85,rated,,https://www.jdpower.com/cars/2014/lexus/gx
+Lexus,GX,2015,82,86,rated,,https://www.jdpower.com/cars/2015/lexus/gx-460
+Lexus,GX,2016,81,,not_found,,https://www.jdpower.com/cars/2016/lexus/gx
+Lexus,GX,2017,77,,not_found,77 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/lexus/gx
+Lexus,GX,2018,80,91,rated,,https://www.jdpower.com/cars/2018/lexus/gx
+Lexus,GX,2019,72,77,rated,,https://www.jdpower.com/cars/2019/lexus/gx
+Lexus,GX,2020,,87,rated,,https://www.jdpower.com/cars/2020/lexus/gx
+Lexus,GX,2021,,85,rated,,https://www.jdpower.com/cars/2021/lexus/gx
+Lexus,GX,2022,84,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/lexus/gx
+Lexus,GX,2023,,89,rated,,https://www.jdpower.com/cars/2023/lexus/gx
+Lexus,GX,2026,77,75,rated,,https://www.jdpower.com/cars/2026/lexus/gx
+Lexus,HS,2010,83,86,rated,,https://www.jdpower.com/cars/2010/lexus/hs-250h
+Lexus,IS,2007,83,80,rated,,https://www.jdpower.com/cars/2007/lexus/is
+Lexus,IS,2008,84,82,rated,,https://www.jdpower.com/cars/2008/lexus/is
+Lexus,IS,2009,,87,rated,,https://www.jdpower.com/cars/2009/lexus/is
+Lexus,IS,2010,85,85,rated,,https://www.jdpower.com/cars/2010/lexus/is
+Lexus,IS,2011,88,90,rated,,https://www.jdpower.com/cars/2011/lexus/is
+Lexus,IS,2012,85,86,rated,,https://www.jdpower.com/cars/2012/lexus/is
+Lexus,IS,2013,82,,not_rated,,https://www.jdpower.com/cars/2013/lexus/is
+Lexus,IS,2014,,83,rated,,https://www.jdpower.com/cars/2014/lexus/is
+Lexus,IS,2015,,84,rated,,https://www.jdpower.com/cars/2015/lexus/is
+Lexus,IS,2016,82,78,rated,,https://www.jdpower.com/cars/2016/lexus/is-350
+Lexus,IS,2017,84,89,rated,,https://www.jdpower.com/cars/2017/lexus/is
+Lexus,IS,2018,81,,not_found,,https://www.jdpower.com/cars/2018/lexus/is
+Lexus,IS,2019,81,,not_found,,https://www.jdpower.com/cars/2019/lexus/is
+Lexus,IS,2021,87,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/lexus/is
+Lexus,IS,2022,86,,not_rated,,https://www.jdpower.com/cars/2022/lexus/is
+Lexus,IS,2024,,88,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2024/lexus/is
+Lexus,IS,2025,86,91,rated,,https://www.jdpower.com/cars/2025/lexus/is
+Lexus,IS,2026,86,91,rated,,https://www.jdpower.com/cars/2026/lexus/is
+Lexus,LC,2021,81,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/lexus/lc
+Lexus,LC,2024,85,92,rated,,https://www.jdpower.com/cars/2024/lexus/lc
+Lexus,LC,2026,,,not_rated,Overall rating also Not Rated,https://www.jdpower.com/cars/2026/lexus/lc
+Lexus,LS,2007,88,,not_found,,https://www.jdpower.com/cars/2007/lexus/ls
+Lexus,LS,2008,87,88,rated,,https://www.jdpower.com/cars/2008/lexus/ls
+Lexus,LS,2009,88,90,rated,,https://www.jdpower.com/cars/2009/lexus/ls-460
+Lexus,LS,2010,88,91,rated,,https://www.jdpower.com/cars/2010/lexus/ls
+Lexus,LS,2011,89,93,rated,,https://www.jdpower.com/cars/2011/lexus/ls
+Lexus,LS,2012,83,,not_found,,https://www.jdpower.com/cars/2012/lexus/ls
+Lexus,LS,2013,86,85,rated,,https://www.jdpower.com/cars/2013/lexus/ls
+Lexus,LS,2014,80,,not_found,,https://www.jdpower.com/cars/2014/lexus/ls-460
+Lexus,LS,2015,81,,not_found,,https://www.jdpower.com/cars/2015/lexus/ls-460
+Lexus,LS,2016,79,,not_found,,https://www.jdpower.com/cars/2016/lexus/ls
+Lexus,LS,2017,78,,not_rated,,https://www.jdpower.com/cars/2017/lexus/ls
+Lexus,LX,2006,79,,not_found,From a J.D. Power used-car listing; won 2006 quality trophy (Large Premium SUV),https://www.jdpower.com/cars/ratings/lexus/2006
+Lexus,LX,2009,84,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2009/lexus/lx
+Lexus,LX,2016,75,,not_rated,One J.D. Power page shows 74,https://www.jdpower.com/cars/2016/lexus/lx-570
+Lexus,LX,2021,80,,not_rated,,https://www.jdpower.com/cars/2021/lexus/lx
+Lexus,NX,2015,81,82,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/lexus/nx
+Lexus,NX,2016,81,84,rated,,https://www.jdpower.com/cars/2016/lexus/nx
+Lexus,NX,2017,80,,not_found,,https://www.jdpower.com/cars/2017/lexus/nx
+Lexus,NX,2018,83,,not_found,,https://www.jdpower.com/cars/2018/lexus/nx
+Lexus,NX,2019,82,,not_found,Dependability Award,https://www.jdpower.com/cars/2019/lexus/nx
+Lexus,NX,2020,84,87,rated,Dependability Award,https://www.jdpower.com/cars/2020/lexus/nx
+Lexus,NX,2021,85,88,rated,Dependability Award,https://www.jdpower.com/cars/2021/lexus/nx
+Lexus,NX,2022,76,75,rated,,https://www.jdpower.com/cars/2022/lexus/nx
+Lexus,NX,2023,81,81,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/lexus/nx
+Lexus,NX,2024,81,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/lexus/nx
+Lexus,NX,2025,83,,not_found,,https://www.jdpower.com/cars/2025/lexus/nx
+Lexus,NX,2026,83,85,rated,,https://www.jdpower.com/cars/2026/lexus/nx
+Lexus,RC,2015,84,82,rated,,https://www.jdpower.com/cars/2015/lexus/rc
+Lexus,RC,2016,87,,not_found,,https://www.jdpower.com/cars/2016/lexus/rc
+Lexus,RC,2017,79,,not_found,,https://www.jdpower.com/cars/2017/lexus/rc
+Lexus,RC,2021,82,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/lexus/rc
+Lexus,RX,2007,85,88,rated,,https://www.jdpower.com/cars/2007/lexus/rx
+Lexus,RX,2008,86,,not_found,,https://www.jdpower.com/cars/2008/lexus/rx
+Lexus,RX,2009,86,,not_found,,https://www.jdpower.com/cars/2009/lexus/rx
+Lexus,RX,2010,88,93,rated,,https://www.jdpower.com/cars/2010/lexus/rx
+Lexus,RX,2011,87,92,rated,,https://www.jdpower.com/cars/2011/lexus/rx
+Lexus,RX,2012,,89,rated,,https://www.jdpower.com/cars/2012/lexus/rx
+Lexus,RX,2013,,87,rated,,https://www.jdpower.com/cars/2013/lexus/rx-350
+Lexus,RX,2015,82,90,rated,,https://www.jdpower.com/cars/2015/lexus/rx
+Lexus,RX,2016,83,84,rated,,https://www.jdpower.com/cars/2016/lexus/rx
+Lexus,RX,2017,80,83,rated,,https://www.jdpower.com/cars/2017/lexus/rx
+Lexus,RX,2018,82,,not_found,,https://www.jdpower.com/cars/2018/lexus/rx
+Lexus,RX,2019,81,,not_found,,https://www.jdpower.com/cars/2019/lexus/rx450h
+Lexus,RX,2020,,91,rated,J.D. Power: prior model year's rating applied,https://www.jdpower.com/cars/2020/lexus/rx
+Lexus,RX,2021,84,87,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/lexus/rx
+Lexus,RX,2022,83,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/lexus/rx
+Lexus,RX,2023,81,81,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2023/lexus/rx
+Lexus,RX,2024,84,85,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/lexus/rx
+Lexus,RX,2025,81,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/lexus/rx
+Lexus,RX,2026,83,86,rated,,https://www.jdpower.com/cars/2026/lexus/rx
+Lexus,RZ,2026,79,,not_found,,https://www.jdpower.com/cars/2026/lexus/rz
+Lexus,SC,2007,,,not_rated,,https://www.jdpower.com/cars/2007/lexus/sc-v8
+Lexus,TX,2024,80,81,rated,,https://www.jdpower.com/cars/2024/lexus/tx
+Lexus,TX,2025,,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/lexus/tx
+Lexus,TX,2026,81,82,rated,,https://www.jdpower.com/cars/2026/lexus/tx
+Lexus,UX,2019,83,88,rated,,https://www.jdpower.com/cars/2019/lexus/ux
+Lexus,UX,2020,78,,not_found,,https://www.jdpower.com/cars/2020/lexus/ux200
+Lexus,UX,2021,82,,not_rated,,https://www.jdpower.com/cars/2021/lexus/ux
+Lexus,UX,2022,84,87,rated,,https://www.jdpower.com/cars/2022/lexus/ux
+Lexus,UX,2023,84,89,rated,,https://www.jdpower.com/cars/2023/lexus/ux
+Lexus,UX,2024,81,85,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/lexus/ux
+Lexus,UX,2025,79,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/lexus/ux
+Lexus,UX,2026,79,,not_found,From UX 300h AWD specs page,https://www.jdpower.com/cars/2026/lexus/ux/ux-300h-awd/specs
+Ford,Bronco,2022,,79,rated,,https://www.jdpower.com/cars/2022/ford/bronco
+Ford,Bronco,2023,78,74,rated,,https://www.jdpower.com/cars/2023/ford/bronco
+Ford,Bronco,2024,78,77,rated,,https://www.jdpower.com/cars/2024/ford/bronco
+Ford,Bronco Sport,2021,81,81,rated,,https://www.jdpower.com/cars/2021/ford/bronco-sport
+Ford,Bronco Sport,2022,81,79,rated,,https://www.jdpower.com/cars/2022/ford/bronco-sport
+Ford,Bronco Sport,2023,83,87,rated,,https://www.jdpower.com/cars/2023/ford/bronco-sport
+Ford,Bronco Sport,2024,84,,not_found,J.D. Power award winner,https://www.jdpower.com/cars/2024/ford/bronco-sport
+Ford,Bronco Sport,2025,85,88,rated,,https://www.jdpower.com/cars/2025/ford/bronco-sport
+Ford,C-Max,2015,,78,rated,C-Max Energi page,https://www.jdpower.com/cars/2015/ford/c-max
+Ford,C-Max,2016,,77,rated,C-Max Energi page,https://www.jdpower.com/cars/2016/ford/c-max
+Ford,C-Max,2017,81,,not_rated,C-Max Energi page,https://www.jdpower.com/cars/2017/ford/c-max-energi
+Ford,EcoSport,2018,76,,not_found,,https://www.jdpower.com/cars/2018/ford/ecosport
+Ford,EcoSport,2020,78,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/ford/ecosport
+Ford,Edge,2008,,87,rated,,https://www.jdpower.com/cars/2008/ford/edge
+Ford,Edge,2009,83,,not_found,,https://www.jdpower.com/cars/2009/ford/edge
+Ford,Edge,2010,83,,not_found,,https://www.jdpower.com/cars/2010/ford/edge
+Ford,Edge,2011,80,,not_found,,https://www.jdpower.com/cars/2011/ford/edge
+Ford,Edge,2012,,76,rated,,https://www.jdpower.com/cars/2012/ford/edge
+Ford,Edge,2013,81,80,rated,,https://www.jdpower.com/cars/2013/ford/edge-4-cyl
+Ford,Edge,2014,82,84,rated,,https://www.jdpower.com/cars/2014/ford/edge
+Ford,Edge,2016,80,,not_found,,https://www.jdpower.com/cars/2016/ford/edge
+Ford,Edge,2017,82,83,rated,,https://www.jdpower.com/cars/2017/ford/edge
+Ford,Edge,2018,78,,not_found,,https://www.jdpower.com/cars/2018/ford/edge
+Ford,Edge,2019,,79,rated,,https://www.jdpower.com/cars/2019/ford/edge
+Ford,Edge,2020,79,85,rated,,https://www.jdpower.com/cars/2020/ford/edge
+Ford,Edge,2022,79,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/ford/edge
+Ford,Edge,2023,80,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/ford/edge
+Ford,Edge,2024,,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/ford/edge
+Ford,Escape,2006,79,,not_found,From 4dr 3.0L XLT Sport trim page,https://www.jdpower.com/cars/2006/ford/escape/4dr-3-0l-xlt-sport
+Ford,Escape,2007,79,82,rated,,https://www.jdpower.com/cars/2007/ford/escape
+Ford,Escape,2008,81,81,rated,,https://www.jdpower.com/cars/2008/ford/escape-v6
+Ford,Escape,2009,81,80,rated,,https://www.jdpower.com/cars/2009/ford/escape-v6
+Ford,Escape,2010,80,76,rated,,https://www.jdpower.com/cars/2010/ford/escape
+Ford,Escape,2011,,81,rated,,https://www.jdpower.com/cars/2011/ford/escape
+Ford,Escape,2012,78,75,rated,,https://www.jdpower.com/cars/2012/ford/escape
+Ford,Escape,2013,74,68,rated,,https://www.jdpower.com/cars/2013/ford/escape
+Ford,Escape,2014,79,77,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/ford/escape
+Ford,Escape,2015,82,83,rated,,https://www.jdpower.com/cars/2015/ford/escape
+Ford,Escape,2017,85,,not_found,,https://www.jdpower.com/cars/2017/ford/escape
+Ford,Escape,2019,84,,not_found,,https://www.jdpower.com/cars/2019/ford/escape
+Ford,Escape,2020,81,76,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/ford/escape
+Ford,Escape,2022,,82,rated,,https://www.jdpower.com/cars/2022/ford/escape
+Ford,Escape,2024,83,85,rated,,https://www.jdpower.com/cars/2024/ford/escape
+Ford,Escape,2025,84,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/ford/escape
+Ford,Escape,2026,82,87,rated,,https://www.jdpower.com/cars/2026/ford/escape
+Ford,Expedition,2008,79,,not_found,,https://www.jdpower.com/cars/2008/ford/expedition
+Ford,Expedition,2010,77,70,rated,,https://www.jdpower.com/cars/2010/ford/expedition
+Ford,Expedition,2011,79,76,rated,,https://www.jdpower.com/cars/2011/ford/expedition
+Ford,Expedition,2013,75,71,rated,,https://www.jdpower.com/cars/2013/ford/expedition
+Ford,Expedition,2014,80,77,rated,,https://www.jdpower.com/cars/2014/ford/expedition
+Ford,Expedition,2019,78,73,rated,,https://www.jdpower.com/cars/2019/ford/expedition
+Ford,Expedition,2020,78,,not_found,,https://www.jdpower.com/cars/2020/ford/expedition
+Ford,Expedition,2022,78,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/ford/expedition
+Ford,Expedition,2024,79,75,rated,,https://www.jdpower.com/cars/2024/ford/expedition
+Ford,Expedition,2025,77,,not_found,From Active 4x2 specs page; prior-year data used,https://www.jdpower.com/cars/2025/ford/expedition/active-4x2/specs
+Ford,Explorer,2007,82,85,rated,,https://www.jdpower.com/cars/2007/ford/explorer
+Ford,Explorer,2008,79,79,rated,,https://www.jdpower.com/cars/2008/ford/explorer
+Ford,Explorer,2009,83,,not_found,Dependability Award,https://www.jdpower.com/cars/2009/ford/explorer-v6
+Ford,Explorer,2010,81,81,rated,,https://www.jdpower.com/cars/2010/ford/explorer
+Ford,Explorer,2011,77,68,rated,,https://www.jdpower.com/cars/2011/ford/explorer
+Ford,Explorer,2012,80,,not_found,,https://www.jdpower.com/cars/2012/ford/explorer
+Ford,Explorer,2013,75,,not_found,,https://www.jdpower.com/cars/2013/ford/explorer
+Ford,Explorer,2014,79,77,rated,,https://www.jdpower.com/cars/2014/ford/explorer
+Ford,Explorer,2015,77,75,rated,,https://www.jdpower.com/cars/2015/ford/explorer
+Ford,Explorer,2016,74,,not_found,,https://www.jdpower.com/cars/2016/ford/explorer
+Ford,Explorer,2018,78,,not_found,,https://www.jdpower.com/cars/2018/ford/explorer
+Ford,Explorer,2019,,78,rated,,https://www.jdpower.com/cars/2019/ford/explorer
+Ford,Explorer,2021,76,71,rated,,https://www.jdpower.com/cars/2021/ford/explorer
+Ford,Explorer,2022,83,82,rated,,https://www.jdpower.com/cars/2022/ford/explorer
+Ford,Explorer,2023,78,74,rated,,https://www.jdpower.com/cars/2023/ford/explorer
+Ford,Explorer,2024,85,87,rated,,https://www.jdpower.com/cars/2024/ford/explorer
+Ford,Explorer,2025,80,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/ford/explorer
+Ford,Explorer,2026,83,85,rated,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2026/ford/explorer
+Ford,Explorer Sport Trac,2007,,83,rated,,https://www.jdpower.com/cars/2007/ford/explorer-sport-trac
+Ford,Explorer Sport Trac,2008,81,,not_found,,https://www.jdpower.com/cars/2008/ford/explorer-sport-trac
+Ford,Explorer Sport Trac,2009,73,,not_rated,,https://www.jdpower.com/cars/2009/ford/explorer-sport-trac
+Ford,Explorer Sport Trac,2010,,82,rated,,https://www.jdpower.com/cars/2010/ford/explorer-sport-trac
+Ford,F-150,2006,82,,not_found,From a regular-cab trim page,https://www.jdpower.com/cars/2006/ford/f-150
+Ford,F-150,2007,81,83,rated,,https://www.jdpower.com/cars/2007/ford/f150-supercrew-pickup-1-2-ton-v8
+Ford,F-150,2008,83,85,rated,,https://www.jdpower.com/cars/2008/ford/f-150
+Ford,F-150,2009,84,81,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2009/ford/f-150
+Ford,F-150,2010,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/ford/f150-pickup-v8
+Ford,F-150,2011,,80,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2011/ford/f-150
+Ford,F-150,2012,,76,rated,,https://www.jdpower.com/cars/2012/ford/f-150
+Ford,F-150,2013,82,,not_found,,https://www.jdpower.com/cars/2013/ford/f-150
+Ford,F-150,2015,86,82,rated,,https://www.jdpower.com/cars/2015/ford/f-150
+Ford,F-150,2016,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/ford/f-150
+Ford,F-150,2017,,84,rated,,https://www.jdpower.com/cars/2017/ford/f-150
+Ford,F-150,2018,78,74,rated,,https://www.jdpower.com/cars/2018/ford/f-150
+Ford,F-150,2019,81,,not_found,,https://www.jdpower.com/cars/2019/ford/f-150
+Ford,F-150,2020,80,78,rated,,https://www.jdpower.com/cars/2020/ford/f-150
+Ford,F-150,2021,,71,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/ford/f-150
+Ford,F-150,2022,82,79,rated,,https://www.jdpower.com/cars/2022/ford/f-150
+Ford,F-150,2023,79,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/ford/f-150
+Ford,F-150,2026,,87,rated,,https://www.jdpower.com/cars/2026/ford/f-150
+Ford,Fiesta,2011,,70,rated,,https://www.jdpower.com/cars/2011/ford/fiesta
+Ford,Fiesta,2012,,67,rated,,https://www.jdpower.com/cars/2012/ford/fiesta
+Ford,Fiesta,2013,,53,rated,,https://www.jdpower.com/cars/2013/ford/fiesta
+Ford,Fiesta,2014,,64,rated,,https://www.jdpower.com/cars/2014/ford/fiesta
+Ford,Fiesta,2015,,65,rated,,https://www.jdpower.com/cars/2015/ford/fiesta
+Ford,Fiesta,2016,,73,rated,,https://www.jdpower.com/cars/2016/ford/fiesta
+Ford,Fiesta,2019,72,,not_found,,https://www.jdpower.com/cars/2019/ford/fiesta
+Ford,Five Hundred,2006,,86,rated,From J.D. Power 2006 large car quality ranking,https://www.jdpower.com/cars/ratings/quality/2006/large-car
+Ford,Five Hundred,2007,,89,rated,,https://www.jdpower.com/cars/2007/ford/five-hundred
+Ford,Flex,2009,81,74,rated,,https://www.jdpower.com/cars/2009/ford/flex
+Ford,Flex,2010,78,69,rated,,https://www.jdpower.com/cars/2010/ford/flex
+Ford,Flex,2011,,70,rated,,https://www.jdpower.com/cars/2011/ford/flex
+Ford,Flex,2012,83,81,rated,,https://www.jdpower.com/cars/2012/ford/flex
+Ford,Flex,2013,,76,rated,,https://www.jdpower.com/cars/2013/ford/flex
+Ford,Flex,2014,80,80,rated,,https://www.jdpower.com/cars/2014/ford/flex
+Ford,Flex,2018,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/ford/flex
+Ford,Flex,2019,80,82,rated,J.D. Power pages disagree: another shows Q&R 87,https://www.jdpower.com/cars/2019/ford/flex
+Ford,Focus,2007,77,82,rated,,https://www.jdpower.com/cars/2007/ford/focus
+Ford,Focus,2008,,80,rated,,https://www.jdpower.com/cars/2008/ford/focus
+Ford,Focus,2010,81,85,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2010/ford/focus
+Ford,Focus,2012,68,58,rated,,https://www.jdpower.com/cars/2012/ford/focus
+Ford,Focus,2013,70,66,rated,,https://www.jdpower.com/cars/2013/ford/focus
+Ford,Focus,2014,72,62,rated,,https://www.jdpower.com/cars/2014/ford/focus
+Ford,Focus,2015,76,,not_rated,,https://www.jdpower.com/cars/2015/ford/focus
+Ford,Focus,2016,73,71,rated,,https://www.jdpower.com/cars/2016/ford/focus
+Ford,Focus,2017,74,68,rated,,https://www.jdpower.com/cars/2017/ford/focus
+Ford,Focus,2018,79,76,rated,,https://www.jdpower.com/cars/2018/ford/focus
+Ford,Freestar,2007,78,83,rated,,https://www.jdpower.com/cars/2007/ford/freestar
+Ford,Freestyle / Taurus X,2007,81,86,rated,Ford Freestyle,https://www.jdpower.com/cars/2007/ford/freestyle
+Ford,Freestyle / Taurus X,2008,79,,not_found,Ford Taurus X,https://www.jdpower.com/cars/2008/ford/taurus-x
+Ford,Freestyle / Taurus X,2009,78,81,rated,Ford Taurus X,https://www.jdpower.com/cars/2009/ford/taurus-x-v6
+Ford,Fusion,2007,,84,rated,,https://www.jdpower.com/cars/2007/ford/fusion
+Ford,Fusion,2008,82,89,rated,,https://www.jdpower.com/cars/2008/ford/fusion
+Ford,Fusion,2009,82,87,rated,,https://www.jdpower.com/cars/2009/ford/fusion
+Ford,Fusion,2010,,87,rated,,https://www.jdpower.com/cars/2010/ford/fusion
+Ford,Fusion,2011,,83,rated,,https://www.jdpower.com/cars/2011/ford/fusion
+Ford,Fusion,2012,,78,rated,,https://www.jdpower.com/cars/2012/ford/fusion
+Ford,Fusion,2013,,72,rated,,https://www.jdpower.com/cars/2013/ford/fusion
+Ford,Fusion,2014,,79,rated,,https://www.jdpower.com/cars/2014/ford/fusion
+Ford,Fusion,2015,78,80,rated,,https://www.jdpower.com/cars/2015/ford/fusion
+Ford,Fusion,2016,80,82,rated,,https://www.jdpower.com/cars/2016/ford/fusion
+Ford,Fusion,2017,84,84,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/ford/fusion
+Ford,Fusion,2018,,85,rated,,https://www.jdpower.com/cars/2018/ford/fusion
+Ford,Fusion,2019,84,,not_found,,https://www.jdpower.com/cars/2019/ford/fusion
+Ford,Fusion,2020,83,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/ford/fusion
+Ford,Maverick,2022,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2022/ford/maverick
+Ford,Maverick,2023,80,81,rated,,https://www.jdpower.com/cars/2023/ford/maverick
+Ford,Maverick,2024,80,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/ford/maverick
+Ford,Maverick,2025,82,85,rated,,https://www.jdpower.com/cars/2025/ford/maverick
+Ford,Maverick,2026,82,86,rated,J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2026/ford/maverick
+Ford,Mustang,2007,82,81,rated,,https://www.jdpower.com/cars/2007/ford/mustang
+Ford,Mustang,2008,84,87,rated,,https://www.jdpower.com/cars/2008/ford/mustang
+Ford,Mustang,2009,,85,rated,,https://www.jdpower.com/cars/2009/ford/mustang
+Ford,Mustang,2011,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/ford/mustang
+Ford,Mustang,2012,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/ford/mustang
+Ford,Mustang,2013,81,80,rated,,https://www.jdpower.com/cars/2013/ford/mustang
+Ford,Mustang,2014,81,82,rated,,https://www.jdpower.com/cars/2014/ford/mustang
+Ford,Mustang,2015,82,76,rated,,https://www.jdpower.com/cars/2015/ford/mustang
+Ford,Mustang,2016,83,80,rated,,https://www.jdpower.com/cars/2016/ford/mustang
+Ford,Mustang,2017,,83,rated,,https://www.jdpower.com/cars/2017/ford/mustang
+Ford,Mustang,2019,,87,rated,Dependability Award,https://www.jdpower.com/cars/2019/ford/mustang
+Ford,Mustang,2020,85,,not_found,J.D. Power Quality Award winner; prior-year data used,https://www.jdpower.com/cars/2020/ford/mustang
+Ford,Mustang,2023,83,84,rated,,https://www.jdpower.com/cars/2023/ford/mustang
+Ford,Mustang,2024,82,79,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2024/ford/mustang
+Ford,Mustang,2025,85,85,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2025/ford/mustang
+Ford,Mustang Mach-E,2021,78,65,rated,,https://www.jdpower.com/cars/2021/ford/mustang-mach-e
+Ford,Mustang Mach-E,2023,79,71,rated,,https://www.jdpower.com/cars/2023/ford/mustang-mach-e
+Ford,Ranger,2007,79,85,rated,,https://www.jdpower.com/cars/2007/ford/ranger
+Ford,Ranger,2008,78,82,rated,,https://www.jdpower.com/cars/2008/ford/ranger
+Ford,Ranger,2009,80,86,rated,,https://www.jdpower.com/cars/2009/ford/ranger
+Ford,Ranger,2010,81,,not_found,,https://www.jdpower.com/cars/2010/ford/ranger
+Ford,Ranger,2019,87,84,rated,,https://www.jdpower.com/cars/2019/ford/ranger
+Ford,Ranger,2020,86,,not_rated,,https://www.jdpower.com/cars/2020/ford/ranger
+Ford,Ranger,2021,84,87,rated,,https://www.jdpower.com/cars/2021/ford/ranger
+Ford,Ranger,2023,82,83,rated,,https://www.jdpower.com/cars/2023/ford/ranger
+Ford,Super Duty F-250,2007,79,80,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2007/ford/super-duty-f-250
+Ford,Super Duty F-250,2008,78,,not_found,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/ford/f250-super-duty-pickup-3-4-ton-v8
+Ford,Super Duty F-250,2009,79,79,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2010,78,77,rated,,https://www.jdpower.com/cars/2010/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2011,79,74,rated,,https://www.jdpower.com/cars/2011/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2015,80,81,rated,J.D. Power Quality and Dependability Awards,https://www.jdpower.com/cars/2015/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2019,77,,not_found,77 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2020,77,73,rated,J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2022,79,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/ford/super-duty-f-250-srw
+Ford,Super Duty F-250,2024,82,83,rated,,https://www.jdpower.com/cars/2024/ford/super-duty-f-250-srw
+Ford,Taurus,2008,82,89,rated,,https://www.jdpower.com/cars/2008/ford/taurus
+Ford,Taurus,2010,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/ford/taurus
+Ford,Taurus,2011,83,85,rated,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/ford/taurus
+Ford,Taurus,2012,81,84,rated,,https://www.jdpower.com/cars/2012/ford/taurus
+Ford,Taurus,2013,77,77,rated,,https://www.jdpower.com/cars/2013/ford/taurus-v6
+Ford,Taurus,2014,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/ford/taurus
+Ford,Taurus,2015,79,85,rated,,https://www.jdpower.com/cars/2015/ford/taurus
+Ford,Taurus,2018,78,,not_rated,,https://www.jdpower.com/cars/2018/ford/taurus
+Ford,Taurus,2019,77,,not_found,,https://www.jdpower.com/cars/2019/ford/taurus
+Ford,Transit Connect,2010,68,60,rated,,https://www.jdpower.com/cars/2010/ford/transit-connect
+Ford,Transit Connect,2015,70,,not_found,,https://www.jdpower.com/cars/2015/ford/transit-connect
+Ford,Transit Connect,2017,73,,not_rated,One trim page shows overall 71,https://www.jdpower.com/cars/2017/ford/transit-connect
+Chevrolet,Avalanche,2008,81,74,rated,,https://www.jdpower.com/cars/2008/chevrolet/avalanche
+Chevrolet,Avalanche,2012,86,85,rated,,https://www.jdpower.com/cars/2012/chevrolet/avalanche
+Chevrolet,Aveo,2007,,76,rated,,https://www.jdpower.com/cars/2007/chevrolet/aveo
+Chevrolet,Aveo,2008,,73,rated,,https://www.jdpower.com/cars/2008/chevrolet/aveo
+Chevrolet,Aveo,2009,,68,rated,,https://www.jdpower.com/cars/2009/chevrolet/aveo
+Chevrolet,Aveo,2011,,72,rated,,https://www.jdpower.com/cars/2011/chevrolet/aveo
+Chevrolet,Blazer,2021,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2021/chevrolet/blazer
+Chevrolet,Blazer,2023,85,,not_found,,https://www.jdpower.com/cars/2023/chevrolet/blazer
+Chevrolet,Blazer,2024,85,,not_found,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2024/chevrolet/blazer
+Chevrolet,Blazer,2026,82,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2026/chevrolet/blazer
+Chevrolet,Bolt EV,2017,83,82,rated,A J.D. Power trim page shows overall 72,https://www.jdpower.com/cars/2017/chevrolet/bolt
+Chevrolet,Bolt EV,2019,73,72,rated,,https://www.jdpower.com/cars/2019/chevrolet/bolt-ev
+Chevrolet,Bolt EV,2020,74,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/chevrolet/bolt-ev
+Chevrolet,Bolt EV,2023,80,77,rated,,https://www.jdpower.com/cars/2023/chevrolet/bolt-ev
+Chevrolet,Camaro,2010,87,,not_found,,https://www.jdpower.com/cars/2010/chevrolet/camaro
+Chevrolet,Camaro,2011,85,,not_found,85 is J.D. Power's segment ranking score,http://www.jdpower.com/cars/Chevrolet/Camaro/2011/specifications
+Chevrolet,Camaro,2012,84,86,rated,,https://www.jdpower.com/cars/2012/chevrolet/camaro
+Chevrolet,Camaro,2014,83,83,rated,,https://www.jdpower.com/cars/2014/chevrolet/camaro
+Chevrolet,Camaro,2015,83,82,rated,,https://www.jdpower.com/cars/2015/chevrolet/camaro
+Chevrolet,Camaro,2016,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/chevrolet/camaro
+Chevrolet,Camaro,2017,82,78,rated,,https://www.jdpower.com/cars/2017/chevrolet/camaro
+Chevrolet,Camaro,2018,84,85,rated,,https://www.jdpower.com/cars/2018/chevrolet/camaro
+Chevrolet,Camaro,2020,86,88,rated,86 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2020/chevrolet/camaro
+Chevrolet,Camaro,2021,83,84,rated,,https://www.jdpower.com/cars/2021/chevrolet/camaro
+Chevrolet,Cobalt,2007,77,,not_found,,https://www.jdpower.com/cars/2007/chevrolet/cobalt
+Chevrolet,Cobalt,2008,76,,not_found,,https://www.jdpower.com/cars/2008/chevrolet/cobalt
+Chevrolet,Cobalt,2009,75,76,rated,,https://www.jdpower.com/cars/2009/chevrolet/cobalt
+Chevrolet,Cobalt,2010,79,,not_found,,https://www.jdpower.com/cars/2010/chevrolet/cobalt
+Chevrolet,Colorado,2007,75,,not_found,,https://www.jdpower.com/cars/2007/chevrolet/colorado-pickup-1-2-ton-5-cyl
+Chevrolet,Colorado,2008,74,72,rated,,https://www.jdpower.com/cars/2008/chevrolet/colorado
+Chevrolet,Colorado,2009,78,,not_found,,https://www.jdpower.com/cars/2009/chevrolet/colorado
+Chevrolet,Colorado,2016,81,80,rated,,https://www.jdpower.com/cars/2016/chevrolet/colorado
+Chevrolet,Colorado,2017,76,71,rated,,https://www.jdpower.com/cars/2017/chevrolet/colorado
+Chevrolet,Colorado,2019,79,78,rated,,https://www.jdpower.com/cars/2019/chevrolet/colorado
+Chevrolet,Colorado,2020,80,81,rated,,https://www.jdpower.com/cars/2020/chevrolet/colorado
+Chevrolet,Colorado,2021,83,87,rated,,https://www.jdpower.com/cars/2021/chevrolet/colorado
+Chevrolet,Colorado,2022,82,84,rated,,https://www.jdpower.com/cars/2022/chevrolet/colorado
+Chevrolet,Colorado,2025,84,83,rated,,https://www.jdpower.com/cars/2025/chevrolet/colorado
+Chevrolet,Corvette,2007,82,,not_found,,https://www.jdpower.com/cars/2007/chevrolet/corvette
+Chevrolet,Corvette,2008,83,84,rated,,https://www.jdpower.com/cars/2008/chevrolet/corvette
+Chevrolet,Corvette,2012,81,81,rated,,https://www.jdpower.com/cars/2012/chevrolet/corvette
+Chevrolet,Corvette,2013,80,80,rated,,https://www.jdpower.com/cars/2013/chevrolet/corvette
+Chevrolet,Corvette,2016,86,,not_found,,https://www.jdpower.com/cars/2016/chevrolet/corvette
+Chevrolet,Corvette,2018,85,,not_found,,https://www.jdpower.com/cars/2018/chevrolet/corvette
+Chevrolet,Corvette,2021,87,91,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/chevrolet/corvette
+Chevrolet,Corvette,2022,86,,not_found,Dependability Award,https://www.jdpower.com/cars/2022/chevrolet/corvette
+Chevrolet,Corvette,2023,85,,not_found,J.D. Power Quality Award winner; prior-year data used,https://www.jdpower.com/cars/2023/chevrolet/corvette
+Chevrolet,Corvette,2025,83,89,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/corvette
+Chevrolet,Cruze,2011,79,77,rated,,https://www.jdpower.com/cars/2011/chevrolet/cruze
+Chevrolet,Cruze,2012,80,81,rated,,https://www.jdpower.com/cars/2012/chevrolet/cruze
+Chevrolet,Cruze,2014,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/chevrolet/cruze
+Chevrolet,Cruze,2015,81,84,rated,,https://www.jdpower.com/cars/2015/chevrolet/cruze
+Chevrolet,Cruze,2016,82,88,rated,,https://www.jdpower.com/cars/2016/chevrolet/cruze
+Chevrolet,Cruze,2018,87,,not_found,,https://www.jdpower.com/cars/2018/chevrolet/cruze
+Chevrolet,Cruze,2019,86,87,rated,,https://www.jdpower.com/cars/2019/chevrolet/cruze
+Chevrolet,Equinox,2006,78,,not_found,From LS 2WD specs page,https://www.jdpower.com/cars/2006/chevrolet/equinox/utility-4d-ls-2wd/specs
+Chevrolet,Equinox,2007,79,77,rated,,https://www.jdpower.com/cars/2007/chevrolet/equinox
+Chevrolet,Equinox,2008,,78,rated,,https://www.jdpower.com/cars/2008/chevrolet/equinox
+Chevrolet,Equinox,2009,85,87,rated,Dependability Award,https://www.jdpower.com/cars/2009/chevrolet/equinox
+Chevrolet,Equinox,2010,81,75,rated,,https://www.jdpower.com/cars/2010/chevrolet/equinox
+Chevrolet,Equinox,2011,82,79,rated,,https://www.jdpower.com/cars/2011/chevrolet/equinox
+Chevrolet,Equinox,2013,87,,not_found,,https://www.jdpower.com/cars/2013/chevrolet/equinox
+Chevrolet,Equinox,2014,84,89,rated,,https://www.jdpower.com/cars/2014/chevrolet/equinox
+Chevrolet,Equinox,2015,84,88,rated,Dependability Award,https://www.jdpower.com/cars/2015/chevrolet/equinox
+Chevrolet,Equinox,2016,,90,rated,,https://www.jdpower.com/cars/2016/chevrolet/equinox
+Chevrolet,Equinox,2017,85,89,rated,Dependability Award,https://www.jdpower.com/cars/2017/chevrolet/equinox
+Chevrolet,Equinox,2018,,82,rated,,https://www.jdpower.com/cars/2018/chevrolet/equinox
+Chevrolet,Equinox,2019,,86,rated,,https://www.jdpower.com/cars/2019/chevrolet/equinox
+Chevrolet,Equinox,2021,,92,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/chevrolet/equinox
+Chevrolet,Equinox,2022,83,85,rated,J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/chevrolet/equinox
+Chevrolet,Equinox,2023,85,,not_found,,https://www.jdpower.com/cars/2023/chevrolet/equinox
+Chevrolet,Equinox,2024,84,88,rated,J.D. Power award winner,https://www.jdpower.com/cars/2024/chevrolet/equinox
+Chevrolet,Equinox,2025,80,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/equinox
+Chevrolet,Equinox,2026,82,80,rated,,https://www.jdpower.com/cars/2026/chevrolet/equinox
+Chevrolet,HHR,2007,,78,rated,,https://www.jdpower.com/cars/2007/chevrolet/hhr
+Chevrolet,HHR,2008,78,72,rated,,https://www.jdpower.com/cars/2008/chevrolet/hhr
+Chevrolet,HHR,2009,82,80,rated,,https://www.jdpower.com/cars/2009/chevrolet/hhr
+Chevrolet,Impala,2008,81,,not_found,,https://www.jdpower.com/cars/2008/chevrolet/impala
+Chevrolet,Impala,2009,80,,not_found,,https://www.jdpower.com/cars/2009/chevrolet/impala
+Chevrolet,Impala,2010,79,86,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/chevrolet/impala
+Chevrolet,Impala,2012,78,83,rated,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/chevrolet/impala
+Chevrolet,Impala,2013,75,79,rated,75 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/chevrolet/impala
+Chevrolet,Impala,2016,84,87,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/chevrolet/impala
+Chevrolet,Impala,2017,82,84,rated,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/chevrolet/impala
+Chevrolet,Impala,2018,84,88,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/chevrolet/impala
+Chevrolet,Impala,2019,87,91,rated,87 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/chevrolet/impala
+Chevrolet,Impala,2020,76,,not_found,76 is J.D. Power's segment ranking score; prior-year data used,https://www.jdpower.com/cars/2020/chevrolet/impala
+Chevrolet,Malibu,2007,78,81,rated,,https://www.jdpower.com/cars/2007/chevrolet/malibu
+Chevrolet,Malibu,2008,79,76,rated,,https://www.jdpower.com/cars/2008/chevrolet/malibu
+Chevrolet,Malibu,2009,80,82,rated,,https://www.jdpower.com/cars/2009/chevrolet/malibu
+Chevrolet,Malibu,2010,81,83,rated,,https://www.jdpower.com/cars/2010/chevrolet/malibu
+Chevrolet,Malibu,2011,82,86,rated,,https://www.jdpower.com/cars/2011/chevrolet/malibu
+Chevrolet,Malibu,2012,83,89,rated,,https://www.jdpower.com/cars/2012/chevrolet/malibu-4-cyl
+Chevrolet,Malibu,2013,,84,rated,,https://www.jdpower.com/cars/2013/chevrolet/malibu-4-cyl
+Chevrolet,Malibu,2014,,85,rated,,https://www.jdpower.com/cars/2014/chevrolet/malibu
+Chevrolet,Malibu,2015,84,92,rated,,https://www.jdpower.com/cars/2015/chevrolet/malibu
+Chevrolet,Malibu,2017,,77,rated,,https://www.jdpower.com/cars/2017/chevrolet/malibu
+Chevrolet,Malibu,2019,,87,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2019/chevrolet/malibu
+Chevrolet,Malibu,2020,81,,not_found,,https://www.jdpower.com/cars/2020/chevrolet/malibu
+Chevrolet,Malibu,2021,80,82,rated,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2021/chevrolet/malibu
+Chevrolet,Malibu,2023,79,81,rated,79 is J.D. Power's segment ranking score; prior-year data used,https://www.jdpower.com/cars/2023/chevrolet/malibu
+Chevrolet,Malibu,2024,,84,rated,,https://www.jdpower.com/cars/2024/chevrolet/malibu
+Chevrolet,Malibu,2025,,86,rated,,https://www.jdpower.com/cars/2025/chevrolet/malibu
+Chevrolet,Monte Carlo,2007,,84,rated,Dependability Award,https://www.jdpower.com/cars/2007/chevrolet/monte-carlo
+Chevrolet,Silverado 1500,2008,83,81,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2008/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2014,80,,not_found,,https://www.jdpower.com/cars/2014/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2015,83,,not_found,,https://www.jdpower.com/cars/2015/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2016,84,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2016/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2017,81,79,rated,,https://www.jdpower.com/cars/2017/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2021,82,80,rated,,https://www.jdpower.com/cars/2021/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2022,85,87,rated,Silverado 1500 Limited page; prior-year data used,https://www.jdpower.com/cars/2022/chevrolet/silverado-1500-limited
+Chevrolet,Silverado 1500,2023,81,78,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2025,83,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/silverado-1500
+Chevrolet,Silverado 1500,2026,82,84,rated,,https://www.jdpower.com/cars/2026/chevrolet/silverado-1500
+Chevrolet,Silverado 2500HD,2009,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2010,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/chevrolet/silverado-2500-hd-v8
+Chevrolet,Silverado 2500HD,2011,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2018,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2020,78,81,rated,,https://www.jdpower.com/cars/2020/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2021,77,79,rated,,https://www.jdpower.com/cars/2021/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2022,79,82,rated,,https://www.jdpower.com/cars/2022/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2023,81,86,rated,J.D. Power applied prior model year's rating; another page shows 82 / Q&R 88,https://www.jdpower.com/cars/2023/chevrolet/silverado-2500hd
+Chevrolet,Silverado 2500HD,2025,82,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/silverado-2500hd
+Chevrolet,Sonic,2012,76,71,rated,,https://www.jdpower.com/cars/2012/chevrolet/sonic
+Chevrolet,Sonic,2013,81,,not_found,,https://www.jdpower.com/cars/2013/chevrolet/sonic
+Chevrolet,Sonic,2014,79,,not_found,,https://www.jdpower.com/cars/2014/chevrolet/sonic
+Chevrolet,Sonic,2015,78,81,rated,,https://www.jdpower.com/cars/2015/chevrolet/sonic
+Chevrolet,Sonic,2016,80,84,rated,,https://www.jdpower.com/cars/2016/chevrolet/sonic
+Chevrolet,Sonic,2017,82,82,rated,,https://www.jdpower.com/cars/2017/chevrolet/sonic
+Chevrolet,Sonic,2019,77,,not_rated,,https://www.jdpower.com/cars/2019/chevrolet/sonic
+Chevrolet,Sonic,2020,78,,not_found,Best model in J.D. Power 2020 Initial Quality Study (103 PP100),https://www.jdpower.com/cars/2020/chevrolet/sonic
+Chevrolet,Spark,2013,73,67,rated,,https://www.jdpower.com/cars/2013/chevrolet/spark
+Chevrolet,Spark,2014,78,74,rated,,https://www.jdpower.com/cars/2014/chevrolet/spark
+Chevrolet,Spark,2015,70,,not_found,,https://www.jdpower.com/cars/2015/chevrolet/spark
+Chevrolet,Spark,2017,82,86,rated,,https://www.jdpower.com/cars/2017/chevrolet/spark
+Chevrolet,Spark,2019,80,82,rated,,https://www.jdpower.com/cars/2019/chevrolet/spark
+Chevrolet,Spark,2020,77,,not_found,,https://www.jdpower.com/cars/2020/chevrolet/spark/hatchback-5d-activ/specs
+Chevrolet,Spark,2021,77,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/chevrolet/spark
+Chevrolet,Spark,2022,76,,not_found,,https://www.jdpower.com/cars/2022/chevrolet/spark
+Chevrolet,Suburban,2007,78,70,rated,,https://www.jdpower.com/cars/2007/chevrolet/suburban
+Chevrolet,Suburban,2008,80,,not_found,,https://www.jdpower.com/cars/2008/chevrolet/suburban-1-2-3-4-ton-v8
+Chevrolet,Suburban,2010,81,,not_found,,https://www.jdpower.com/cars/2010/chevrolet/suburban
+Chevrolet,Suburban,2011,81,,not_found,,https://www.jdpower.com/cars/2011/chevrolet/suburban
+Chevrolet,Suburban,2012,82,81,rated,,https://www.jdpower.com/cars/2012/chevrolet/suburban
+Chevrolet,Suburban,2013,81,,not_found,,https://www.jdpower.com/cars/2013/chevrolet/suburban-v8
+Chevrolet,Suburban,2014,76,72,rated,,https://www.jdpower.com/cars/2014/chevrolet/suburban
+Chevrolet,Suburban,2015,,69,rated,,https://www.jdpower.com/cars/2015/chevrolet/suburban
+Chevrolet,Suburban,2016,,74,rated,,https://www.jdpower.com/cars/2016/chevrolet/suburban
+Chevrolet,Suburban,2019,79,,not_found,,https://www.jdpower.com/cars/2019/chevrolet/suburban
+Chevrolet,Suburban,2020,78,77,rated,,https://www.jdpower.com/cars/2020/chevrolet/suburban
+Chevrolet,Suburban,2021,78,71,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/chevrolet/suburban
+Chevrolet,Suburban,2022,82,,not_rated,,https://www.jdpower.com/cars/2022/chevrolet/suburban
+Chevrolet,Suburban,2023,,78,rated,,https://www.jdpower.com/cars/2023/chevrolet/suburban
+Chevrolet,Suburban,2025,81,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/suburban
+Chevrolet,Suburban,2026,81,75,rated,,https://www.jdpower.com/cars/2026/chevrolet/suburban
+Chevrolet,Tahoe,2007,,72,rated,From Tahoe Special Service Vehicle page,https://www.jdpower.com/cars/2007/chevrolet/tahoe-special-service-veh
+Chevrolet,Tahoe,2008,83,,not_found,,https://www.jdpower.com/cars/2008/chevrolet/tahoe
+Chevrolet,Tahoe,2009,83,,not_found,,https://www.jdpower.com/cars/2009/chevrolet/tahoe
+Chevrolet,Tahoe,2013,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/chevrolet/tahoe-v8
+Chevrolet,Tahoe,2014,81,,not_found,,https://www.jdpower.com/cars/2014/chevrolet/tahoe
+Chevrolet,Tahoe,2015,,71,rated,,https://www.jdpower.com/cars/2015/chevrolet/tahoe
+Chevrolet,Tahoe,2016,80,75,rated,,https://www.jdpower.com/cars/2016/chevrolet/tahoe
+Chevrolet,Tahoe,2017,,80,rated,,https://www.jdpower.com/cars/2017/chevrolet/tahoe
+Chevrolet,Tahoe,2018,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/chevrolet/tahoe
+Chevrolet,Tahoe,2019,78,78,rated,,https://www.jdpower.com/cars/2019/chevrolet/tahoe
+Chevrolet,Tahoe,2021,79,76,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/chevrolet/tahoe
+Chevrolet,Tahoe,2022,81,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/chevrolet/tahoe
+Chevrolet,Tahoe,2023,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/chevrolet/tahoe
+Chevrolet,Tahoe,2024,84,82,rated,,https://www.jdpower.com/cars/2024/chevrolet/tahoe
+Chevrolet,Tahoe,2025,83,81,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2025/chevrolet/tahoe
+Chevrolet,TrailBlazer,2007,,78,rated,,https://www.jdpower.com/cars/2007/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2008,,85,rated,,https://www.jdpower.com/cars/2008/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2009,,80,rated,J.D. Power award winner,https://www.jdpower.com/cars/2009/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2021,85,,not_found,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2021/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2022,83,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2023,84,84,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2024,85,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2025,86,88,rated,,https://www.jdpower.com/cars/2025/chevrolet/trailblazer
+Chevrolet,TrailBlazer,2026,84,85,rated,,https://www.jdpower.com/cars/2026/chevrolet/trailblazer
+Chevrolet,Traverse,2009,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/chevrolet/traverse
+Chevrolet,Traverse,2010,81,,not_found,,https://www.jdpower.com/cars/2010/chevrolet/traverse
+Chevrolet,Traverse,2011,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/chevrolet/traverse
+Chevrolet,Traverse,2013,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/chevrolet/traverse-v6
+Chevrolet,Traverse,2015,85,88,rated,,https://www.jdpower.com/cars/2015/chevrolet/traverse
+Chevrolet,Traverse,2017,78,,not_found,,https://www.jdpower.com/cars/2017/chevrolet/traverse
+Chevrolet,Traverse,2019,79,,not_found,,https://www.jdpower.com/cars/2019/chevrolet/traverse
+Chevrolet,Traverse,2020,79,81,rated,,https://www.jdpower.com/cars/2020/chevrolet/traverse
+Chevrolet,Traverse,2021,83,87,rated,,https://www.jdpower.com/cars/2021/chevrolet/traverse
+Chevrolet,Traverse,2022,80,77,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/chevrolet/traverse
+Chevrolet,Traverse,2023,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/chevrolet/traverse
+Chevrolet,Traverse,2024,85,,not_found,,https://www.jdpower.com/cars/2024/chevrolet/traverse
+Chevrolet,Traverse,2025,84,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/chevrolet/traverse
+Chevrolet,Trax,2015,,85,rated,,https://www.jdpower.com/cars/2015/chevrolet/trax
+Chevrolet,Trax,2016,78,79,rated,,https://www.jdpower.com/cars/2016/chevrolet/trax
+Chevrolet,Trax,2017,,80,rated,,https://www.jdpower.com/cars/2017/chevrolet/trax
+Chevrolet,Trax,2018,81,82,rated,,https://www.jdpower.com/cars/2018/chevrolet/trax
+Chevrolet,Trax,2019,79,81,rated,,https://www.jdpower.com/cars/2019/chevrolet/trax
+Chevrolet,Trax,2020,83,87,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/chevrolet/trax
+Chevrolet,Trax,2021,82,89,rated,,https://www.jdpower.com/cars/2021/chevrolet/trax
+Chevrolet,Trax,2022,77,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/chevrolet/trax
+Chevrolet,Trax,2024,83,,not_found,,https://www.jdpower.com/cars/2024/chevrolet/trax
+Chevrolet,Trax,2025,84,84,rated,,https://www.jdpower.com/cars/2025/chevrolet/trax
+Chevrolet,Trax,2026,82,83,rated,,https://www.jdpower.com/cars/2026/chevrolet/trax
+Chevrolet,Uplander,2008,,74,rated,,https://www.jdpower.com/cars/2008/chevrolet/uplander
+Chevrolet,Volt,2012,85,84,rated,,https://www.jdpower.com/cars/2012/chevrolet/volt
+Chevrolet,Volt,2016,79,78,rated,,https://www.jdpower.com/cars/2016/chevrolet/volt
+Chevrolet,Volt,2018,78,,not_found,,https://www.jdpower.com/cars/2018/chevrolet/volt
+Chevrolet,Volt,2019,81,80,rated,,https://www.jdpower.com/cars/2019/chevrolet/volt
+Buick,LaCrosse,2007,84,91,rated,,https://www.jdpower.com/cars/2007/buick/lacrosse
+Buick,LaCrosse,2008,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/buick/lacrosse
+Buick,LaCrosse,2009,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/buick/lacrosse
+Buick,LaCrosse,2010,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/buick/lacrosse
+Buick,LaCrosse,2013,81,85,rated,,https://www.jdpower.com/cars/2013/buick/lacrosse
+Buick,LaCrosse,2014,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/buick/lacrosse
+Buick,LaCrosse,2015,83,88,rated,,https://www.jdpower.com/cars/2015/buick/lacrosse
+Buick,LaCrosse,2016,83,90,rated,,https://www.jdpower.com/cars/2016/buick/lacrosse
+Buick,LaCrosse,2017,82,86,rated,,https://www.jdpower.com/cars/2017/buick/lacrosse
+Buick,LaCrosse,2019,84,90,rated,,https://www.jdpower.com/cars/2019/buick/lacrosse
+Buick,Lucerne,2006,86,,not_found,,https://www.jdpower.com/cars/2006/buick/lucerne-v6/sedan-4d-cxl/print
+Buick,Lucerne,2007,84,89,rated,,https://www.jdpower.com/cars/2007/buick/lucerne
+Buick,Lucerne,2008,83,90,rated,,https://www.jdpower.com/cars/2008/buick/lucerne-v8
+Buick,Lucerne,2009,83,88,rated,,https://www.jdpower.com/cars/2009/buick/lucerne-v6
+Buick,Lucerne,2010,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/buick/lucerne
+Buick,Lucerne,2011,83,91,rated,,https://www.jdpower.com/cars/2011/buick/lucerne
+Buick,Enclave,2008,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/buick/enclave
+Buick,Enclave,2011,82,,not_found,,https://www.jdpower.com/cars/2011/buick/enclave
+Buick,Enclave,2013,,82,rated,,https://www.jdpower.com/cars/2013/buick/enclave
+Buick,Enclave,2014,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/buick/enclave
+Buick,Enclave,2015,,85,rated,,https://www.jdpower.com/cars/2015/buick/enclave
+Buick,Enclave,2017,83,,not_found,,https://www.jdpower.com/cars/2017/buick/enclave
+Buick,Enclave,2020,,76,rated,,https://www.jdpower.com/cars/2020/buick/enclave
+Buick,Enclave,2021,83,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/buick/enclave
+Buick,Enclave,2022,,84,rated,,https://www.jdpower.com/cars/2022/buick/enclave
+Buick,Enclave,2023,,86,rated,,https://www.jdpower.com/cars/2023/buick/enclave
+Buick,Enclave,2024,,83,rated,,https://www.jdpower.com/cars/2024/buick/enclave
+Buick,Encore,2013,,86,rated,,https://www.jdpower.com/cars/2013/buick/encore
+Buick,Encore,2014,,84,rated,,https://www.jdpower.com/cars/2014/buick/encore
+Buick,Encore,2015,,78,rated,,https://www.jdpower.com/cars/2015/buick/encore
+Buick,Encore,2016,82,,not_found,,https://www.jdpower.com/cars/2016/buick/encore
+Buick,Encore,2017,,87,rated,,https://www.jdpower.com/cars/2017/buick/encore
+Buick,Encore,2019,,88,rated,,https://www.jdpower.com/cars/2019/buick/encore
+Buick,Encore,2020,,90,rated,,https://www.jdpower.com/cars/2020/buick/encore
+Buick,Encore GX,2021,82,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/buick/encore-gx
+Buick,Encore GX,2022,85,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/buick/encore-gx
+Buick,Encore GX,2023,83,84,rated,,https://www.jdpower.com/cars/2023/buick/encore-gx
+Buick,Encore GX,2024,84,85,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2024/buick/encore-gx
+Buick,Encore GX,2025,86,90,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/buick/encore-gx
+Buick,Encore GX,2026,84,87,rated,,https://www.jdpower.com/cars/2026/buick/encore-gx
+Buick,Envision,2017,85,,not_found,,https://www.jdpower.com/cars/2017/buick/envision
+Buick,Envision,2018,,90,rated,,https://www.jdpower.com/cars/2018/buick/envision
+Buick,Envision,2019,86,,not_found,,https://www.jdpower.com/cars/2019/buick/envision
+Buick,Envision,2020,,88,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/buick/envision
+Buick,Envision,2021,88,,not_found,,https://www.jdpower.com/cars/2021/buick/envision
+Buick,Envision,2022,,85,rated,,https://www.jdpower.com/cars/2022/buick/envision
+Buick,Envision,2023,,87,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/buick/envision
+Buick,Envision,2025,,84,rated,,https://www.jdpower.com/cars/2025/buick/envision
+Buick,Regal,2011,,74,rated,,https://www.jdpower.com/cars/2011/buick/regal
+Buick,Regal,2012,,81,rated,,https://www.jdpower.com/cars/2012/buick/regal
+Buick,Regal,2013,,83,rated,,https://www.jdpower.com/cars/2013/buick/regal
+Buick,Regal,2014,,84,rated,,https://www.jdpower.com/cars/2014/buick/regal
+Buick,Regal,2015,,89,rated,,https://www.jdpower.com/cars/2015/buick/regal
+Buick,Regal,2016,,86,rated,,https://www.jdpower.com/cars/2016/buick/regal
+Buick,Regal,2017,86,91,rated,,https://www.jdpower.com/cars/2017/buick/regal
+Buick,Verano,2012,83,86,rated,,https://www.jdpower.com/cars/2012/buick/verano
+Buick,Verano,2013,86,91,rated,,https://www.jdpower.com/cars/2013/buick/verano
+Buick,Verano,2014,82,,not_found,,https://www.jdpower.com/cars/2014/buick/verano
+Buick,Verano,2015,,88,rated,,https://www.jdpower.com/cars/2015/buick/verano
+Buick,Verano,2016,84,89,rated,,https://www.jdpower.com/cars/2016/buick/verano
+Buick,Cascada,2016,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/buick/cascada
+Buick,Envista,2024,86,85,rated,,https://www.jdpower.com/cars/2024/buick/envista
+Buick,Envista,2025,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/buick/envista
+Buick,Envista,2026,84,83,rated,,https://www.jdpower.com/cars/2026/buick/envista
+Buick,Rendezvous,2006,82,83,rated,Q&R from J.D. Power's 2006 Rendezvous CXL trim page,https://www.jdpower.com/cars/2006/buick/rendezvous
+Buick,Rendezvous,2007,80,81,rated,,https://www.jdpower.com/cars/2007/buick/rendezvous
+Buick,Rainier,2006,84,,not_found,,https://www.jdpower.com/cars/2006/buick/rainier-i6/utility-4d-cxl-awd/specs
+Buick,Rainier,2007,83,85,rated,,https://www.jdpower.com/cars/2007/buick/rainier
+Buick,Terraza,2006,76,,not_found,Another J.D. Power page shows 74,https://www.jdpower.com/cars/2006/buick/terraza
+Buick,Terraza,2007,77,76,rated,,https://www.jdpower.com/cars/2007/buick/terraza
+Nissan,Altima,2007,,79,rated,,https://www.jdpower.com/cars/2007/nissan/altima
+Nissan,Altima,2008,79,76,rated,,https://www.jdpower.com/cars/2008/nissan/altima-v6
+Nissan,Altima,2009,81,80,rated,,https://www.jdpower.com/cars/2009/nissan/altima
+Nissan,Altima,2010,82,,not_found,,https://www.jdpower.com/cars/2010/nissan/altima-v6
+Nissan,Altima,2011,,82,rated,,https://www.jdpower.com/cars/2011/nissan/altima
+Nissan,Altima,2012,,86,rated,,https://www.jdpower.com/cars/2012/nissan/altima
+Nissan,Altima,2013,,76,rated,,https://www.jdpower.com/cars/2013/nissan/altima
+Nissan,Altima,2014,,81,rated,,https://www.jdpower.com/cars/2014/nissan/altima
+Nissan,Altima,2015,,83,rated,,https://www.jdpower.com/cars/2015/nissan/altima
+Nissan,Altima,2016,83,84,rated,,https://www.jdpower.com/cars/2016/nissan/altima
+Nissan,Altima,2017,84,,not_found,,https://www.jdpower.com/cars/2017/nissan/altima
+Nissan,Altima,2021,,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/nissan/altima
+Nissan,Rogue,2008,78,76,rated,,https://www.jdpower.com/cars/2008/nissan/rogue
+Nissan,Rogue,2010,80,82,rated,,https://www.jdpower.com/cars/2010/nissan/rogue
+Nissan,Rogue,2012,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/nissan/rogue
+Nissan,Rogue,2014,77,74,rated,,https://www.jdpower.com/cars/2014/nissan/rogue
+Nissan,Rogue,2015,81,82,rated,,https://www.jdpower.com/cars/2015/nissan/rogue
+Nissan,Rogue,2016,79,,not_found,,https://www.jdpower.com/cars/2016/nissan/rogue
+Nissan,Rogue,2017,,86,rated,,https://www.jdpower.com/cars/2017/nissan/rogue
+Nissan,Rogue,2018,,80,rated,,https://www.jdpower.com/cars/2018/nissan/rogue
+Nissan,Rogue,2019,80,,not_found,,https://www.jdpower.com/cars/2019/nissan/rogue
+Nissan,Rogue,2021,82,78,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/nissan/rogue
+Nissan,Rogue,2023,84,83,rated,,https://www.jdpower.com/cars/2023/nissan/rogue
+Nissan,Rogue,2025,,84,rated,,https://www.jdpower.com/cars/2025/nissan/rogue
+Nissan,Rogue,2026,,87,rated,,https://www.jdpower.com/cars/2026/nissan/rogue
+Nissan,Sentra,2007,77,74,rated,,https://www.jdpower.com/cars/2007/nissan/sentra
+Nissan,Sentra,2012,,78,rated,,https://www.jdpower.com/cars/2012/nissan/sentra
+Nissan,Sentra,2013,79,,not_found,,https://www.jdpower.com/cars/2013/nissan/sentra
+Nissan,Sentra,2014,,84,rated,,https://www.jdpower.com/cars/2014/nissan/sentra
+Nissan,Sentra,2017,,75,rated,,https://www.jdpower.com/cars/2017/nissan/sentra
+Nissan,Sentra,2018,,71,rated,,https://www.jdpower.com/cars/2018/nissan/sentra
+Nissan,Sentra,2019,,80,rated,,https://www.jdpower.com/cars/2019/nissan/sentra
+Nissan,Sentra,2020,87,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/nissan/sentra
+Nissan,Sentra,2021,87,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/nissan/sentra
+Nissan,Sentra,2022,82,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/nissan/sentra
+Nissan,Maxima,2010,82,80,rated,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/nissan/maxima
+Nissan,Maxima,2011,81,79,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/nissan/maxima
+Nissan,Maxima,2013,,82,rated,,https://www.jdpower.com/cars/2013/nissan/maxima
+Nissan,Maxima,2014,84,85,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/nissan/maxima
+Nissan,Maxima,2016,81,81,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/nissan/maxima
+Nissan,Maxima,2017,83,,not_found,,https://www.jdpower.com/cars/2017/nissan/maxima
+Nissan,Maxima,2018,82,,not_found,,https://www.jdpower.com/cars/2018/nissan/maxima
+Nissan,Maxima,2019,88,,not_found,,https://www.jdpower.com/cars/2019/nissan/maxima
+Nissan,Maxima,2020,84,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/nissan/maxima
+Nissan,Murano,2007,81,,not_found,,https://www.jdpower.com/cars/2007/nissan/murano
+Nissan,Murano,2009,83,85,rated,,https://www.jdpower.com/cars/2009/nissan/murano
+Nissan,Murano,2010,83,84,rated,,https://www.jdpower.com/cars/2010/nissan/murano
+Nissan,Murano,2011,84,86,rated,,https://www.jdpower.com/cars/2011/nissan/murano
+Nissan,Murano,2012,84,87,rated,,https://www.jdpower.com/cars/2012/nissan/murano
+Nissan,Murano,2015,82,79,rated,,https://www.jdpower.com/cars/2015/nissan/murano
+Nissan,Murano,2016,81,,not_found,,https://www.jdpower.com/cars/2016/nissan/murano
+Nissan,Murano,2017,81,80,rated,,https://www.jdpower.com/cars/2017/nissan/murano
+Nissan,Murano,2018,80,81,rated,,https://www.jdpower.com/cars/2018/nissan/murano
+Nissan,Murano,2023,86,90,rated,,https://www.jdpower.com/cars/2023/nissan/murano
+Nissan,Pathfinder,2007,,77,rated,,https://www.jdpower.com/cars/2007/nissan/pathfinder
+Nissan,Pathfinder,2012,,82,rated,,https://www.jdpower.com/cars/2012/nissan/pathfinder
+Nissan,Pathfinder,2013,,63,rated,,https://www.jdpower.com/cars/2013/nissan/pathfinder
+Nissan,Pathfinder,2016,73,,not_found,,https://www.jdpower.com/cars/2016/nissan/pathfinder
+Nissan,Pathfinder,2017,,73,rated,,https://www.jdpower.com/cars/2017/nissan/pathfinder
+Nissan,Pathfinder,2019,,72,rated,,https://www.jdpower.com/cars/2019/nissan/pathfinder
+Nissan,Pathfinder,2020,,76,rated,,https://www.jdpower.com/cars/2020/nissan/pathfinder
+Nissan,Pathfinder,2022,,68,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/nissan/pathfinder
+Nissan,Pathfinder,2023,,78,rated,,https://www.jdpower.com/cars/2023/nissan/pathfinder
+Nissan,Pathfinder,2024,82,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/nissan/pathfinder
+Nissan,Frontier,2008,78,80,rated,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/nissan/frontier
+Nissan,Frontier,2014,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/nissan/frontier
+Nissan,Frontier,2015,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/nissan/frontier-crew-cab-v6
+Nissan,Frontier,2016,78,,not_found,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/nissan/frontier
+Nissan,Frontier,2018,,83,rated,,https://www.jdpower.com/cars/2018/nissan/frontier
+Nissan,Frontier,2019,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/nissan/frontier
+Nissan,Frontier,2022,82,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/nissan/frontier
+Nissan,Frontier,2023,,81,rated,,https://www.jdpower.com/cars/2023/nissan/frontier
+Nissan,Frontier,2024,81,,not_found,81 is J.D. Power's Best Trucks ranking score,https://www.jdpower.com/cars/2024/nissan/frontier
+Nissan,Titan,2007,79,,not_found,,https://www.jdpower.com/cars/2007/nissan/titan
+Nissan,Titan,2008,,69,rated,,https://www.jdpower.com/cars/2008/nissan/titan
+Nissan,Titan,2009,,73,rated,,https://www.jdpower.com/cars/2009/nissan/titan
+Nissan,Titan,2011,77,,not_found,77 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/nissan/titan
+Nissan,Titan,2014,78,,not_rated,,https://www.jdpower.com/cars/2014/nissan/titan
+Nissan,Titan,2017,79,,not_found,,https://www.jdpower.com/cars/2017/nissan/titan
+Nissan,Titan,2019,80,,not_found,,https://www.jdpower.com/cars/2019/nissan/titan
+Nissan,Titan,2021,,79,rated,,https://www.jdpower.com/cars/2021/nissan/titan
+Nissan,Titan,2022,,75,rated,,https://www.jdpower.com/cars/2022/nissan/titan
+Nissan,Titan,2023,,88,rated,,https://www.jdpower.com/cars/2023/nissan/titan
+Nissan,Titan,2024,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/nissan/titan
+Nissan,Titan XD,2016,90,,not_found,,https://www.jdpower.com/cars/2016/nissan/titan-xd
+Nissan,Armada,2007,76,,not_found,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2007/nissan/armada
+Nissan,Armada,2008,76,70,rated,,https://www.jdpower.com/cars/2008/nissan/armada-v8-4wd
+Nissan,Armada,2009,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/nissan/armada
+Nissan,Armada,2010,72,62,rated,,https://www.jdpower.com/cars/2010/nissan/armada
+Nissan,Armada,2012,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/nissan/armada
+Nissan,Armada,2014,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/nissan/armada
+Nissan,Armada,2015,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/nissan/armada
+Nissan,Armada,2017,78,79,rated,,https://www.jdpower.com/cars/2017/nissan/armada
+Nissan,Armada,2018,75,73,rated,,https://www.jdpower.com/cars/2018/nissan/armada
+Nissan,Armada,2022,80,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/nissan/armada
+Nissan,Versa,2011,76,,not_found,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/nissan/versa
+Nissan,Versa,2014,73,75,rated,,https://www.jdpower.com/cars/2014/nissan/versa
+Nissan,Versa,2015,75,80,rated,,https://www.jdpower.com/cars/2015/nissan/versa
+Nissan,Versa,2016,77,,not_found,,https://www.jdpower.com/cars/2016/nissan/versa
+Nissan,Versa,2017,79,79,rated,,https://www.jdpower.com/cars/2017/nissan/versa
+Nissan,Versa,2019,76,,not_found,,https://www.jdpower.com/cars/2019/nissan/versa
+Nissan,Versa,2020,82,83,rated,,https://www.jdpower.com/cars/2020/nissan/versa
+Nissan,Versa,2021,78,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/nissan/versa
+Nissan,Versa,2022,75,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/nissan/versa
+Nissan,Versa Note,2018,72,,not_found,,https://www.jdpower.com/cars/2018/nissan/versa-note/s-cvt/ratings
+Nissan,Xterra,2007,,81,rated,,https://www.jdpower.com/cars/2007/nissan/xterra
+Nissan,Xterra,2008,,76,rated,,https://www.jdpower.com/cars/2008/nissan/xterra
+Nissan,Xterra,2009,,73,rated,,https://www.jdpower.com/cars/2009/nissan/xterra
+Nissan,Xterra,2011,,83,rated,,https://www.jdpower.com/cars/2011/nissan/xterra
+Nissan,Xterra,2014,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/nissan/xterra
+Nissan,Xterra,2015,,79,rated,,https://www.jdpower.com/cars/2015/nissan/xterra
+Nissan,Quest,2007,,62,rated,,https://www.jdpower.com/cars/2007/nissan/quest
+Nissan,Quest,2008,,69,rated,,https://www.jdpower.com/cars/2008/nissan/quest
+Nissan,Quest,2012,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/nissan/quest
+Nissan,Quest,2015,85,,not_found,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/nissan/quest
+Nissan,Juke,2011,,72,rated,,https://www.jdpower.com/cars/2011/nissan/juke-4-cyl
+Nissan,Juke,2012,,75,rated,,https://www.jdpower.com/cars/2012/nissan/juke
+Nissan,Juke,2013,,79,rated,,https://www.jdpower.com/cars/2013/nissan/juke
+Nissan,Juke,2015,80,,not_found,,https://www.jdpower.com/cars/2015/nissan/juke
+Nissan,Juke,2016,77,,not_found,,https://www.jdpower.com/cars/2016/nissan/juke
+Nissan,Juke,2017,79,,not_rated,,https://www.jdpower.com/cars/2017/nissan/juke
+Nissan,Cube,2010,83,,not_found,,https://www.jdpower.com/cars/2010/nissan/cube
+Nissan,Cube,2011,80,,not_found,,https://www.jdpower.com/cars/2011/nissan/cube-4-cyl
+Nissan,Kicks,2019,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/nissan/kicks
+Nissan,Kicks,2020,80,,not_found,,https://www.jdpower.com/cars/2020/nissan/kicks
+Nissan,Kicks,2022,86,88,rated,,https://www.jdpower.com/cars/2022/nissan/kicks
+Nissan,Kicks,2023,82,,not_found,,https://www.jdpower.com/cars/2023/nissan/kicks
+Nissan,Kicks,2025,83,82,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2025/nissan/kicks
+Nissan,Kicks,2026,83,81,rated,,https://www.jdpower.com/cars/2026/nissan/kicks
+Nissan,Rogue Sport,2019,78,,not_rated,,https://www.jdpower.com/cars/2019/nissan/rogue-sport
+Nissan,Rogue Sport,2020,83,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/nissan/rogue-sport
+Nissan,Leaf,2012,,87,rated,,https://www.jdpower.com/cars/2012/nissan/leaf
+Nissan,Leaf,2014,85,,not_found,,https://www.jdpower.com/cars/2014/nissan/leaf
+Nissan,Leaf,2016,71,,not_found,,https://www.jdpower.com/cars/2016/nissan/leaf
+Nissan,Leaf,2017,,90,rated,,https://www.jdpower.com/cars/2017/nissan/leaf
+Nissan,Leaf,2018,82,,not_found,,https://www.jdpower.com/cars/2018/nissan/leaf
+Nissan,Leaf,2019,,81,rated,,https://www.jdpower.com/cars/2019/nissan/leaf
+Nissan,Leaf,2022,,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/nissan/leaf
+Nissan,Leaf,2023,,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/nissan/leaf
+Nissan,Leaf,2025,72,,not_found,,https://www.jdpower.com/cars/2025/nissan/leaf
+Nissan,Ariya,2023,84,,not_found,,https://www.jdpower.com/cars/2023/nissan/ariya
+Nissan,350Z,2008,81,82,rated,,https://www.jdpower.com/cars/2008/nissan/350z
+Nissan,370Z,2009,85,,not_rated,,https://www.jdpower.com/cars/2009/nissan/370z
+Nissan,370Z,2010,86,84,rated,,https://www.jdpower.com/cars/2010/nissan/370z
+Nissan,370Z,2011,80,,not_found,,https://www.jdpower.com/cars/2011/nissan/370z
+Nissan,370Z,2013,79,,not_found,,https://www.jdpower.com/cars/2013/nissan/370z
+Nissan,370Z,2015,75,,not_found,,https://www.jdpower.com/cars/2015/nissan/370z
+Nissan,370Z,2016,71,,not_found,,https://www.jdpower.com/cars/2016/nissan/370z
+Nissan,Rogue Sport,2021,84,85,rated,Scores from a J.D. Power 2021 Rogue Sport SL listing page,https://www.jdpower.com/detail/2021/nissan/rogue-sport/fremont-ca/jn1bj1cw9mw422625
+Dodge,Charger,2007,,77,rated,,https://www.jdpower.com/cars/2007/dodge/charger
+Dodge,Charger,2009,,84,rated,,https://www.jdpower.com/cars/2009/dodge/charger
+Dodge,Charger,2010,,72,rated,,https://www.jdpower.com/cars/2010/dodge/charger
+Dodge,Charger,2011,91,,not_found,,https://www.jdpower.com/cars/2011/dodge/charger
+Dodge,Charger,2013,,73,rated,,https://www.jdpower.com/cars/2013/dodge/charger
+Dodge,Charger,2015,,78,rated,,https://www.jdpower.com/cars/2015/dodge/charger
+Dodge,Charger,2016,,79,rated,,https://www.jdpower.com/cars/2016/dodge/charger
+Dodge,Charger,2017,79,74,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/dodge/charger
+Dodge,Charger,2018,,81,rated,,https://www.jdpower.com/cars/2018/dodge/charger
+Dodge,Charger,2019,,87,rated,,https://www.jdpower.com/cars/2019/dodge/charger
+Dodge,Charger,2020,79,,not_rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/dodge/charger
+Dodge,Charger,2021,81,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/dodge/charger
+Dodge,Charger,2022,83,89,rated,,https://www.jdpower.com/cars/2022/dodge/charger
+Dodge,Charger,2023,86,92,rated,,https://www.jdpower.com/cars/2023/dodge/charger
+Dodge,Challenger,2010,,81,rated,,https://www.jdpower.com/cars/2010/dodge/challenger
+Dodge,Challenger,2011,90,,not_found,90 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/dodge/challenger
+Dodge,Challenger,2012,,73,rated,,https://www.jdpower.com/cars/2012/dodge/challenger
+Dodge,Challenger,2014,,76,rated,,https://www.jdpower.com/cars/2014/dodge/challenger
+Dodge,Challenger,2015,,83,rated,,https://www.jdpower.com/cars/2015/dodge/challenger
+Dodge,Challenger,2017,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/dodge/challenger
+Dodge,Challenger,2019,,80,rated,,https://www.jdpower.com/cars/2019/dodge/challenger
+Dodge,Challenger,2020,85,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/dodge/challenger
+Dodge,Challenger,2021,87,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/dodge/challenger
+Dodge,Challenger,2023,85,85,rated,,https://www.jdpower.com/cars/2023/dodge/challenger
+Dodge,Durango,2011,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/dodge/durango
+Dodge,Durango,2012,80,77,rated,,https://www.jdpower.com/cars/2012/dodge/durango-v6
+Dodge,Durango,2013,,73,rated,,https://www.jdpower.com/cars/2013/dodge/durango
+Dodge,Durango,2014,,73,rated,,https://www.jdpower.com/cars/2014/dodge/durango
+Dodge,Durango,2015,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/dodge/durango
+Dodge,Durango,2016,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/dodge/durango
+Dodge,Durango,2017,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/dodge/durango
+Dodge,Durango,2018,,79,rated,,https://www.jdpower.com/cars/2018/dodge/durango
+Dodge,Durango,2019,82,,not_found,,https://www.jdpower.com/cars/2019/dodge/durango
+Dodge,Durango,2020,80,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/dodge/durango
+Dodge,Durango,2021,77,74,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/dodge/durango
+Dodge,Durango,2025,82,83,rated,,https://www.jdpower.com/cars/2025/dodge/durango
+Dodge,Journey,2009,68,,not_found,,https://www.jdpower.com/cars/2009/dodge/journey
+Dodge,Journey,2010,,59,rated,,https://www.jdpower.com/cars/2010/dodge/journey
+Dodge,Journey,2011,,74,rated,,https://www.jdpower.com/cars/2011/dodge/journey-4-cyl
+Dodge,Journey,2012,,70,rated,,https://www.jdpower.com/cars/2012/dodge/journey
+Dodge,Journey,2013,,74,rated,,https://www.jdpower.com/cars/2013/dodge/journey
+Dodge,Journey,2014,,79,rated,,https://www.jdpower.com/cars/2014/dodge/journey
+Dodge,Journey,2015,,75,rated,,https://www.jdpower.com/cars/2015/dodge/journey
+Dodge,Journey,2016,,72,rated,,https://www.jdpower.com/cars/2016/dodge/journey
+Dodge,Journey,2017,71,,not_found,,https://www.jdpower.com/cars/2017/dodge/journey
+Dodge,Journey,2018,,73,rated,,https://www.jdpower.com/cars/2018/dodge/journey
+Dodge,Grand Caravan,2007,75,71,rated,75 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2007/dodge/grand-caravan
+Dodge,Grand Caravan,2008,76,69,rated,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/dodge/grand-caravan
+Dodge,Grand Caravan,2009,74,,not_found,74 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/dodge/grand-caravan
+Dodge,Grand Caravan,2010,75,,not_found,75 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/dodge/grand-caravan
+Dodge,Grand Caravan,2011,74,,not_found,74 is J.D. Power's Best Vans ranking score,https://www.jdpower.com/cars/2011/dodge/grand-caravan
+Dodge,Grand Caravan,2012,76,,not_found,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/dodge/grand-caravan
+Dodge,Grand Caravan,2013,74,,not_found,74 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/dodge/grand-caravan
+Dodge,Grand Caravan,2016,73,74,rated,,https://www.jdpower.com/cars/2016/dodge/grand-caravan
+Dodge,Grand Caravan,2017,73,76,rated,73 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/dodge/grand-caravan
+Dodge,Grand Caravan,2018,74,75,rated,74 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/dodge/grand-caravan
+Dodge,Grand Caravan,2019,,81,rated,,https://www.jdpower.com/cars/2019/dodge/grand-caravan
+Dodge,Avenger,2008,77,69,rated,,https://www.jdpower.com/cars/2008/dodge/avenger
+Dodge,Avenger,2009,80,,not_found,,https://www.jdpower.com/cars/2009/dodge/avenger-4-cyl
+Dodge,Avenger,2010,,76,rated,,https://www.jdpower.com/cars/2010/dodge/avenger
+Dodge,Avenger,2013,,75,rated,,https://www.jdpower.com/cars/2013/dodge/avenger
+Dodge,Avenger,2014,,73,rated,,https://www.jdpower.com/cars/2014/dodge/avenger
+Dodge,Caliber,2007,,79,rated,,https://www.jdpower.com/cars/2007/dodge/caliber
+Dodge,Caliber,2009,,80,rated,,https://www.jdpower.com/cars/2009/dodge/caliber-4-cyl
+Dodge,Nitro,2007,,66,rated,,https://www.jdpower.com/cars/2007/dodge/nitro-v6
+Dodge,Nitro,2008,,80,rated,,https://www.jdpower.com/cars/2008/dodge/nitro
+Dodge,Nitro,2010,76,,not_found,,https://www.jdpower.com/cars/2010/dodge/nitro
+Dodge,Nitro,2011,,64,rated,,https://www.jdpower.com/cars/2011/dodge/nitro
+Dodge,Dart,2013,73,60,rated,,https://www.jdpower.com/cars/2013/dodge/dart
+Dodge,Dart,2014,79,67,rated,,https://www.jdpower.com/cars/2014/dodge/dart
+Dodge,Dart,2015,77,73,rated,,https://www.jdpower.com/cars/2015/dodge/dart
+Dodge,Dart,2016,75,,not_found,,https://www.jdpower.com/cars/2016/dodge/dart
+Dodge,Hornet,2024,76,66,rated,,https://www.jdpower.com/cars/2024/dodge/hornet
+Dodge,Magnum,2008,88,,not_found,88 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/dodge/magnum
+Dodge,Dakota,2007,80,86,rated,,https://www.jdpower.com/cars/2007/dodge/dakota
+Dodge,Dakota,2008,77,79,rated,,https://www.jdpower.com/cars/2008/dodge/dakota
+Dodge,Dakota,2010,80,87,rated,,https://www.jdpower.com/cars/2010/ram/dakota
+Dodge,Dakota,2011,81,82,rated,Sold as Ram Dakota for 2011,https://www.jdpower.com/cars/2011/ram/dakota
+Ram,1500,2007,78,79,rated,Sold as Dodge Ram before 2011; 78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2007/dodge/ram-1500
+Ram,1500,2008,80,83,rated,Sold as Dodge Ram before 2011,https://www.jdpower.com/cars/2008/dodge/ram-1500-pickup-1-2-ton-v8
+Ram,1500,2009,,76,rated,Sold as Dodge Ram before 2011,https://www.jdpower.com/cars/2009/dodge/ram-1500
+Ram,1500,2011,,77,rated,,https://www.jdpower.com/cars/2011/ram/1500
+Ram,1500,2012,,86,rated,,https://www.jdpower.com/cars/2012/ram/ram-1500-pickup-v8
+Ram,1500,2013,86,,not_found,86 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/ram/1500
+Ram,1500,2014,,78,rated,,https://www.jdpower.com/cars/2014/ram/ram-1500-pickup-v8
+Ram,1500,2015,81,79,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/ram/1500
+Ram,1500,2018,,81,rated,,https://www.jdpower.com/cars/2018/ram/1500
+Ram,1500,2019,,69,rated,,https://www.jdpower.com/cars/2019/ram/1500
+Ram,1500,2020,82,80,rated,,https://www.jdpower.com/cars/2020/ram/1500
+Ram,1500,2022,,78,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/ram/1500
+Ram,1500,2024,,89,rated,,https://www.jdpower.com/cars/2024/ram/1500
+Ram,1500,2025,76,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/ram/1500
+Ram,1500,2026,,73,rated,,https://www.jdpower.com/cars/2026/ram/1500
+Ram,1500 Classic,2021,82,,not_found,,https://www.jdpower.com/cars/2021/ram/1500-classic
+Ram,1500 Classic,2023,,80,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2023/ram/1500-classic
+Ram,2500,2007,79,,not_found,Sold as Dodge Ram before 2011,https://www.jdpower.com/cars/2007/dodge/ram-2500
+Ram,2500,2008,72,67,rated,Sold as Dodge Ram before 2011,https://www.jdpower.com/cars/2008/dodge/ram-2500
+Ram,2500,2011,,70,rated,,https://www.jdpower.com/cars/2011/ram/2500
+Ram,2500,2014,,68,rated,,https://www.jdpower.com/cars/2014/ram/2500
+Ram,2500,2015,75,72,rated,,https://www.jdpower.com/cars/2015/ram/2500
+Ram,2500,2016,,71,rated,,https://www.jdpower.com/cars/2016/ram/2500
+Ram,2500,2017,76,76,rated,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/ram/2500
+Ram,2500,2018,78,78,rated,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/ram/2500
+Ram,2500,2021,80,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/ram/2500
+Ram,2500,2022,76,72,rated,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2022/ram/2500
+Ram,2500,2024,76,81,rated,76 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2024/ram/2500
+Ram,1500 Classic,2019,,73,rated,Q&R from J.D. Power trim page (SLT 4x4 Crew Cab),https://www.jdpower.com/cars/2019/ram-truck/1500-classic/slt-4x4-crew-cab-64%22-box
+Ram,ProMaster City,2017,,79,rated,Q&R from J.D. Power trim page (Tradesman cargo van),https://www.jdpower.com/cars/2017/ram-truck/promaster-city-cargo-van/tradesman-van/consumer-reviews
+Hyundai,Elantra,2008,84,,not_found,,https://www.jdpower.com/cars/2008/hyundai/elantra
+Hyundai,Elantra,2010,,76,rated,,https://www.jdpower.com/cars/2010/hyundai/elantra-4-cyl
+Hyundai,Elantra,2011,77,72,rated,,https://www.jdpower.com/cars/2011/hyundai/elantra
+Hyundai,Elantra,2012,,73,rated,,https://www.jdpower.com/cars/2012/hyundai/elantra
+Hyundai,Elantra,2013,79,77,rated,,https://www.jdpower.com/cars/2013/hyundai/elantra-4-cyl
+Hyundai,Elantra,2014,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/hyundai/elantra-coupe
+Hyundai,Elantra,2017,82,,not_found,,https://www.jdpower.com/cars/2017/hyundai/elantra
+Hyundai,Elantra,2018,83,,not_found,,https://www.jdpower.com/cars/2018/hyundai/elantra
+Hyundai,Elantra,2019,85,,not_found,,https://www.jdpower.com/cars/2019/hyundai/elantra
+Hyundai,Elantra,2020,,84,rated,,https://www.jdpower.com/cars/2020/hyundai/elantra
+Hyundai,Elantra,2021,78,75,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/hyundai/elantra
+Hyundai,Elantra,2022,,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/hyundai/elantra
+Hyundai,Sonata,2007,84,,not_found,,https://www.jdpower.com/cars/2007/hyundai/sonata
+Hyundai,Sonata,2008,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/hyundai/sonata
+Hyundai,Sonata,2011,78,74,rated,,https://www.jdpower.com/cars/2011/hyundai/sonata
+Hyundai,Sonata,2012,,73,rated,,https://www.jdpower.com/cars/2012/hyundai/sonata
+Hyundai,Sonata,2014,85,,not_found,,https://www.jdpower.com/cars/2014/hyundai/sonata
+Hyundai,Sonata,2015,84,,not_found,,https://www.jdpower.com/cars/2015/hyundai/sonata
+Hyundai,Sonata,2016,83,85,rated,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/hyundai/sonata
+Hyundai,Sonata,2017,82,,not_found,,https://www.jdpower.com/cars/2017/hyundai/sonata
+Hyundai,Sonata,2018,85,,not_found,,https://www.jdpower.com/cars/2018/hyundai/sonata
+Hyundai,Sonata,2019,,89,rated,,https://www.jdpower.com/cars/2019/hyundai/sonata
+Hyundai,Sonata,2020,83,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/hyundai/sonata
+Hyundai,Sonata,2021,,82,rated,,https://www.jdpower.com/cars/2021/hyundai/sonata
+Hyundai,Sonata,2022,,83,rated,,https://www.jdpower.com/cars/2022/hyundai/sonata
+Hyundai,Sonata,2023,82,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/hyundai/sonata
+Hyundai,Tucson,2008,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/hyundai/tucson
+Hyundai,Tucson,2009,76,,not_found,,https://www.jdpower.com/cars/2009/hyundai/tucson
+Hyundai,Tucson,2011,,73,rated,,https://www.jdpower.com/cars/2011/hyundai/tucson
+Hyundai,Tucson,2013,,77,rated,,https://www.jdpower.com/cars/2013/hyundai/tucson
+Hyundai,Tucson,2015,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/hyundai/tucson
+Hyundai,Tucson,2016,,75,rated,,https://www.jdpower.com/cars/2016/hyundai/tucson
+Hyundai,Tucson,2018,85,,not_found,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/hyundai/tucson
+Hyundai,Tucson,2019,,87,rated,,https://www.jdpower.com/cars/2019/hyundai/tucson
+Hyundai,Tucson,2020,83,,not_found,J.D. Power: prior-year data used; 83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2020/hyundai/tucson
+Hyundai,Tucson,2021,,86,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/hyundai/tucson
+Hyundai,Santa Fe,2007,84,,not_found,,https://www.jdpower.com/cars/2007/hyundai/santa-fe
+Hyundai,Santa Fe,2008,85,87,rated,,https://www.jdpower.com/cars/2008/hyundai/santa-fe
+Hyundai,Santa Fe,2013,77,74,rated,,https://www.jdpower.com/cars/2013/hyundai/santa-fe
+Hyundai,Santa Fe,2014,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/hyundai/santa-fe
+Hyundai,Santa Fe,2015,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/hyundai/santa-fe
+Hyundai,Santa Fe,2016,83,85,rated,,https://www.jdpower.com/cars/2016/hyundai/santa-fe
+Hyundai,Santa Fe,2017,81,84,rated,,https://www.jdpower.com/cars/2017/hyundai/santa-fe
+Hyundai,Santa Fe,2018,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/hyundai/santa-fe
+Hyundai,Santa Fe,2019,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/hyundai/santa-fe
+Hyundai,Santa Fe,2020,84,86,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2020/hyundai/santa-fe
+Hyundai,Santa Fe,2022,79,78,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/hyundai/santa-fe
+Hyundai,Santa Fe,2023,81,83,rated,,https://www.jdpower.com/cars/2023/hyundai/santa-fe
+Hyundai,Accent,2010,78,,not_found,,https://www.jdpower.com/cars/2010/hyundai/accent
+Hyundai,Accent,2011,,74,rated,,https://www.jdpower.com/cars/2011/hyundai/accent
+Hyundai,Veloster,2012,,56,rated,,https://www.jdpower.com/cars/2012/hyundai/veloster
+Hyundai,Veloster,2013,,66,rated,,https://www.jdpower.com/cars/2013/hyundai/veloster
+Hyundai,Veloster,2015,,70,rated,,https://www.jdpower.com/cars/2015/hyundai/veloster
+Hyundai,Veloster,2016,,75,rated,,https://www.jdpower.com/cars/2016/hyundai/veloster
+Hyundai,Veloster,2019,,82,rated,,https://www.jdpower.com/cars/2019/hyundai/veloster
+Hyundai,Veloster,2020,,79,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/hyundai/veloster
+Hyundai,Kona,2021,,80,rated,,https://www.jdpower.com/cars/2021/hyundai/kona
+Hyundai,Kona,2022,,80,rated,,https://www.jdpower.com/cars/2022/hyundai/kona
+Hyundai,Kona,2024,,86,rated,,https://www.jdpower.com/cars/2024/hyundai/kona
+Hyundai,Kona,2026,83,89,rated,,https://www.jdpower.com/cars/2026/hyundai/kona
+Hyundai,Venue,2025,,86,rated,,https://www.jdpower.com/cars/2025/hyundai/venue
+Hyundai,Venue,2026,,90,rated,,https://www.jdpower.com/cars/2026/hyundai/venue
+Hyundai,Palisade,2021,,73,rated,,https://www.jdpower.com/cars/2021/hyundai/palisade
+Hyundai,Palisade,2022,,74,rated,,https://www.jdpower.com/cars/2022/hyundai/palisade
+Hyundai,Palisade,2026,,79,rated,,https://www.jdpower.com/cars/2026/hyundai/palisade
+Hyundai,Santa Cruz,2022,,77,rated,,https://www.jdpower.com/cars/2022/hyundai/santa-cruz
+Hyundai,Santa Cruz,2023,,85,rated,,https://www.jdpower.com/cars/2023/hyundai/santa-cruz
+Hyundai,Santa Cruz,2024,,87,rated,,https://www.jdpower.com/cars/2024/hyundai/santa-cruz
+Hyundai,Santa Cruz,2025,,88,rated,,https://www.jdpower.com/cars/2025/hyundai/santa-cruz
+Hyundai,Santa Cruz,2026,,89,rated,,https://www.jdpower.com/cars/2026/hyundai/santa-cruz
+Hyundai,Azera,2007,,86,rated,,https://www.jdpower.com/cars/2007/hyundai/azera
+Hyundai,Azera,2013,,78,rated,,https://www.jdpower.com/cars/2013/hyundai/azera
+Hyundai,Genesis,2009,,88,rated,,https://www.jdpower.com/cars/2009/hyundai/genesis
+Hyundai,Genesis,2013,,76,rated,,https://www.jdpower.com/cars/2013/hyundai/genesis
+Hyundai,Genesis,2016,,83,rated,Page data also labels it Genesis Coupe,https://www.jdpower.com/cars/2016/hyundai/genesis
+Hyundai,Genesis Coupe,2010,,67,rated,,https://www.jdpower.com/cars/2010/hyundai/genesis-coupe
+Hyundai,Veracruz,2008,81,77,rated,,https://www.jdpower.com/cars/2008/hyundai/veracruz-v6
+Hyundai,Veracruz,2010,78,,not_found,,https://www.jdpower.com/cars/2010/hyundai/veracruz
+Hyundai,Veracruz,2011,,75,rated,,https://www.jdpower.com/cars/2011/hyundai/veracruz
+Hyundai,Veracruz,2012,79,,not_rated,,https://www.jdpower.com/cars/2012/hyundai/veracruz
+Hyundai,Ioniq,2019,,82,rated,From J.D. Power's Ioniq Electric page,https://www.jdpower.com/cars/2019/hyundai/ioniq-electric
+Hyundai,Ioniq 5,2022,,74,rated,,https://www.jdpower.com/cars/2022/hyundai/ioniq-5
+Hyundai,Ioniq 5,2023,,69,rated,,https://www.jdpower.com/cars/2023/hyundai/ioniq-5
+Hyundai,Ioniq 5,2026,,78,rated,,https://www.jdpower.com/cars/2026/hyundai/ioniq-5
+Hyundai,Ioniq 6,2024,,76,rated,,https://www.jdpower.com/cars/2024/hyundai/ioniq-6
+Hyundai,Ioniq 6,2025,,72,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/hyundai/ioniq-6
+Kia,Optima / K5,2011,,72,rated,,https://www.jdpower.com/cars/2011/kia/optima-4-cyl
+Kia,Optima / K5,2013,81,79,rated,,https://www.jdpower.com/cars/2013/kia/optima
+Kia,Optima / K5,2014,83,,not_found,,https://www.jdpower.com/cars/2014/kia/optima
+Kia,Optima / K5,2015,82,83,rated,,https://www.jdpower.com/cars/2015/kia/optima
+Kia,Optima / K5,2016,,80,rated,,https://www.jdpower.com/cars/2016/kia/optima
+Kia,Optima / K5,2018,,86,rated,,https://www.jdpower.com/cars/2018/kia/optima
+Kia,Optima / K5,2020,,85,rated,,https://www.jdpower.com/cars/2020/kia/optima
+Kia,Optima / K5,2021,,78,rated,,https://www.jdpower.com/cars/2021/kia/k5
+Kia,Optima / K5,2022,,79,rated,,https://www.jdpower.com/cars/2022/kia/k5
+Kia,Optima / K5,2023,,81,rated,,https://www.jdpower.com/cars/2023/kia/k5
+Kia,Optima / K5,2024,,84,rated,,https://www.jdpower.com/cars/2024/kia/k5
+Kia,Sorento,2014,,81,rated,,https://www.jdpower.com/cars/2014/kia/sorento
+Kia,Sorento,2015,82,,not_found,,https://www.jdpower.com/cars/2015/kia/sorento
+Kia,Sorento,2016,80,79,rated,,https://www.jdpower.com/cars/2016/kia/sorento
+Kia,Sorento,2017,,87,rated,,https://www.jdpower.com/cars/2017/kia/sorento
+Kia,Sorento,2018,,86,rated,,https://www.jdpower.com/cars/2018/kia/sorento
+Kia,Sorento,2019,82,87,rated,,https://www.jdpower.com/cars/2019/kia/sorento
+Kia,Sorento,2020,80,85,rated,,https://www.jdpower.com/cars/2020/kia/sorento
+Kia,Sorento,2022,,75,rated,,https://www.jdpower.com/cars/2022/kia/sorento
+Kia,Sorento,2023,,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/kia/sorento
+Kia,Sorento,2024,,82,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/kia/sorento
+Kia,Sorento,2025,,74,rated,,https://www.jdpower.com/cars/2025/kia/sorento
+Kia,Sorento,2026,,83,rated,,https://www.jdpower.com/cars/2026/kia/sorento
+Kia,Sportage,2008,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/kia/sportage
+Kia,Sportage,2013,,79,rated,,https://www.jdpower.com/cars/2013/kia/sportage
+Kia,Sportage,2014,,80,rated,,https://www.jdpower.com/cars/2014/kia/sportage
+Kia,Sportage,2015,,81,rated,,https://www.jdpower.com/cars/2015/kia/sportage
+Kia,Sportage,2016,85,,not_found,,https://www.jdpower.com/cars/2016/kia/sportage
+Kia,Sportage,2018,86,87,rated,,https://www.jdpower.com/cars/2018/kia/sportage
+Kia,Sportage,2020,,89,rated,,https://www.jdpower.com/cars/2020/kia/sportage
+Kia,Sportage,2021,84,85,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/kia/sportage
+Kia,Sportage,2023,82,83,rated,,https://www.jdpower.com/cars/2023/kia/sportage
+Kia,Soul,2012,,77,rated,,https://www.jdpower.com/cars/2012/kia/soul-4-cyl
+Kia,Soul,2015,82,,not_found,,https://www.jdpower.com/cars/2015/kia/soul
+Kia,Soul,2016,83,87,rated,,https://www.jdpower.com/cars/2016/kia/soul
+Kia,Soul,2017,83,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2017/kia/soul
+Kia,Soul,2019,85,,not_found,,https://www.jdpower.com/cars/2019/kia/soul
+Kia,Soul,2020,84,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/kia/soul
+Kia,Soul,2021,87,,not_found,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2021/kia/soul
+Kia,Soul,2022,82,85,rated,,https://www.jdpower.com/cars/2022/kia/soul
+Kia,Soul,2023,81,84,rated,,https://www.jdpower.com/cars/2023/kia/soul
+Kia,Forte,2010,,80,rated,,https://www.jdpower.com/cars/2010/kia/forte
+Kia,Forte,2011,79,,not_found,,https://www.jdpower.com/cars/2011/kia/forte-5-door
+Kia,Forte,2014,,75,rated,,https://www.jdpower.com/cars/2014/kia/forte
+Kia,Forte,2016,82,,not_found,,https://www.jdpower.com/cars/2016/kia/forte
+Kia,Forte,2017,,71,rated,,https://www.jdpower.com/cars/2017/kia/forte
+Kia,Forte,2018,,78,rated,,https://www.jdpower.com/cars/2018/kia/forte
+Kia,Forte,2019,85,,not_found,,https://www.jdpower.com/cars/2019/kia/forte
+Kia,Rio,2013,,79,rated,,https://www.jdpower.com/cars/2013/kia/rio
+Kia,Rio,2018,86,,not_found,,https://www.jdpower.com/cars/2018/kia/rio
+Kia,Telluride,2020,82,,not_found,,https://www.jdpower.com/cars/2020/kia/telluride
+Kia,Telluride,2022,80,,not_found,,https://www.jdpower.com/cars/2022/kia/telluride
+Kia,Telluride,2024,,86,rated,,https://www.jdpower.com/cars/2024/kia/telluride
+Kia,Sedona / Carnival,2011,,71,rated,,https://www.jdpower.com/cars/2011/kia/sedona
+Kia,Sedona / Carnival,2012,,73,rated,,https://www.jdpower.com/cars/2012/kia/sedona
+Kia,Sedona / Carnival,2016,,77,rated,,https://www.jdpower.com/cars/2016/kia/sedona
+Kia,Sedona / Carnival,2020,,81,rated,,https://www.jdpower.com/cars/2020/kia/sedona
+Kia,Sedona / Carnival,2021,,79,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/kia/sedona
+Kia,Sedona / Carnival,2025,,76,rated,,https://www.jdpower.com/cars/2025/kia/carnival
+Kia,Niro,2017,83,83,rated,,https://www.jdpower.com/cars/2017/kia/niro
+Kia,Niro,2018,,80,rated,,https://www.jdpower.com/cars/2018/kia/niro
+Kia,Niro,2022,,78,rated,,https://www.jdpower.com/cars/2022/kia/niro
+Kia,Niro,2024,,77,rated,,https://www.jdpower.com/cars/2024/kia/niro
+Kia,Niro,2025,,74,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/kia/niro
+Kia,Seltos,2026,,86,rated,,https://www.jdpower.com/cars/2026/kia/seltos
+Kia,EV6,2024,,76,rated,,https://www.jdpower.com/cars/2024/kia/ev6
+Kia,EV9,2024,,70,rated,,https://www.jdpower.com/cars/2024/kia/ev9
+Kia,EV9,2025,,67,rated,,https://www.jdpower.com/cars/2025/kia/ev9
+Kia,EV9,2026,,64,rated,,https://www.jdpower.com/cars/2026/kia/ev9
+Kia,Cadenza,2014,,86,rated,,https://www.jdpower.com/cars/2014/kia/cadenza
+Kia,Cadenza,2015,80,,not_rated,,https://www.jdpower.com/cars/2015/kia/cadenza
+Kia,Stinger,2018,,70,rated,,https://www.jdpower.com/cars/2018/kia/stinger
+Kia,Stinger,2019,83,,not_found,,https://www.jdpower.com/cars/2019/kia/stinger
+Kia,Stinger,2020,82,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/kia/stinger
+Kia,Stinger,2021,,74,rated,,https://www.jdpower.com/cars/2021/kia/stinger
+Kia,Stinger,2022,,76,rated,,https://www.jdpower.com/cars/2022/kia/stinger
+Kia,Stinger,2023,76,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/kia/stinger
+Kia,Spectra,2008,,82,rated,,https://www.jdpower.com/cars/2008/kia/spectra
+Kia,Spectra,2009,,77,rated,,https://www.jdpower.com/cars/2009/kia/spectra
+Kia,Rondo,2007,,83,rated,,https://www.jdpower.com/cars/2007/kia/rondo
+Kia,Borrego,2009,,78,rated,,https://www.jdpower.com/cars/2009/kia/borrego
+Jeep,Wrangler,2008,,63,rated,,https://www.jdpower.com/cars/2008/jeep/wrangler-v6-6-spd-4wd
+Jeep,Wrangler,2013,,72,rated,,https://www.jdpower.com/cars/2013/jeep/wrangler
+Jeep,Wrangler,2017,74,71,rated,,https://www.jdpower.com/cars/2017/jeep/wrangler
+Jeep,Wrangler,2018,,76,rated,,https://www.jdpower.com/cars/2018/jeep/wrangler
+Jeep,Wrangler,2019,,69,rated,,https://www.jdpower.com/cars/2019/jeep/wrangler
+Jeep,Wrangler,2022,,79,rated,,https://www.jdpower.com/cars/2022/jeep/wrangler
+Jeep,Wrangler,2024,,80,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2024/jeep/wrangler
+Jeep,Wrangler,2025,,85,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/jeep/wrangler
+Jeep,Grand Cherokee,2007,78,,not_found,,https://www.jdpower.com/cars/2007/jeep/grand-cherokee
+Jeep,Grand Cherokee,2013,,78,rated,,https://www.jdpower.com/cars/2013/jeep/grand-cherokee
+Jeep,Grand Cherokee,2015,,74,rated,,https://www.jdpower.com/cars/2015/jeep/grand-cherokee
+Jeep,Grand Cherokee,2016,81,,not_found,,https://www.jdpower.com/cars/2016/jeep/grand-cherokee
+Jeep,Grand Cherokee,2017,80,,not_found,,https://www.jdpower.com/cars/2017/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,,77,rated,,https://www.jdpower.com/cars/2018/jeep/grand-cherokee
+Jeep,Grand Cherokee,2019,,79,rated,,https://www.jdpower.com/cars/2019/jeep/grand-cherokee
+Jeep,Grand Cherokee,2020,,82,rated,,https://www.jdpower.com/cars/2020/jeep/grand-cherokee
+Jeep,Grand Cherokee,2021,,85,rated,,https://www.jdpower.com/cars/2021/jeep/grand-cherokee
+Jeep,Grand Cherokee,2022,,72,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/jeep/grand-cherokee
+Jeep,Grand Cherokee,2024,,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/jeep/grand-cherokee
+Jeep,Liberty,2006,,75,rated,,https://www.jdpower.com/cars/2006/jeep/liberty
+Jeep,Liberty,2007,,74,rated,,https://www.jdpower.com/cars/2007/jeep/liberty
+Jeep,Liberty,2008,,73,rated,,https://www.jdpower.com/cars/2008/jeep/liberty
+Jeep,Liberty,2009,,71,rated,,https://www.jdpower.com/cars/2009/jeep/liberty
+Jeep,Liberty,2012,,77,rated,,https://www.jdpower.com/cars/2012/jeep/liberty
+Jeep,Cherokee,2017,78,,not_found,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/jeep/cherokee
+Jeep,Cherokee,2018,,84,rated,,https://www.jdpower.com/cars/2018/jeep/cherokee
+Jeep,Cherokee,2019,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/jeep/cherokee
+Jeep,Compass,2009,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/jeep/compass
+Jeep,Compass,2011,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/jeep/compass
+Jeep,Compass,2012,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/jeep/compass
+Jeep,Compass,2014,74,73,rated,,https://www.jdpower.com/cars/2014/jeep/compass
+Jeep,Compass,2015,76,,not_found,,https://www.jdpower.com/cars/2015/jeep/compass
+Jeep,Compass,2016,,75,rated,,https://www.jdpower.com/cars/2016/jeep/compass-4-cyl
+Jeep,Compass,2017,,76,rated,,https://www.jdpower.com/cars/2017/jeep/compass
+Jeep,Compass,2019,,78,rated,,https://www.jdpower.com/cars/2019/jeep/compass
+Jeep,Compass,2022,,71,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/jeep/compass
+Jeep,Compass,2024,80,,not_found,,https://www.jdpower.com/cars/2024/jeep/compass
+Jeep,Compass,2025,,80,rated,,https://www.jdpower.com/cars/2025/jeep/compass
+Jeep,Patriot,2009,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/jeep/patriot
+Jeep,Patriot,2011,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/jeep/patriot
+Jeep,Patriot,2012,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/jeep/patriot
+Jeep,Patriot,2013,78,,not_found,,https://www.jdpower.com/cars/2013/jeep/patriot
+Jeep,Patriot,2016,76,,not_found,,https://www.jdpower.com/cars/2016/jeep/patriot
+Jeep,Patriot,2017,77,78,rated,,https://www.jdpower.com/cars/2017/jeep/patriot
+Jeep,Gladiator,2020,,72,rated,,https://www.jdpower.com/cars/2020/jeep/gladiator
+Jeep,Gladiator,2021,,84,rated,J.D. Power Quality Award winner,https://www.jdpower.com/cars/2021/jeep/gladiator
+Jeep,Gladiator,2022,,81,rated,,https://www.jdpower.com/cars/2022/jeep/gladiator
+Jeep,Gladiator,2023,,78,rated,,https://www.jdpower.com/cars/2023/jeep/gladiator
+Jeep,Wagoneer,2022,,59,rated,,https://www.jdpower.com/cars/2022/jeep/wagoneer
+Jeep,Wagoneer,2024,,74,rated,,https://www.jdpower.com/cars/2024/jeep/wagoneer
+Jeep,Renegade,2016,,70,rated,,https://www.jdpower.com/cars/2016/jeep/renegade
+Jeep,Renegade,2017,,68,rated,,https://www.jdpower.com/cars/2017/jeep/renegade
+Jeep,Renegade,2020,76,,not_found,,https://www.jdpower.com/cars/2020/jeep/renegade
+Jeep,Renegade,2021,,79,rated,,https://www.jdpower.com/cars/2021/jeep/renegade
+Jeep,Commander,2007,78,,not_found,,https://www.jdpower.com/cars/2007/jeep/commander
+Jeep,Commander,2008,77,77,rated,,https://www.jdpower.com/cars/2008/jeep/commander
+Subaru,Outback,2008,78,,not_found,,https://www.jdpower.com/cars/2008/subaru/outback
+Subaru,Outback,2010,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2010/subaru/outback
+Subaru,Outback,2011,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/subaru/outback
+Subaru,Outback,2012,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2012/subaru/outback
+Subaru,Outback,2014,,82,rated,,https://www.jdpower.com/cars/2014/subaru/outback
+Subaru,Outback,2016,,79,rated,,https://www.jdpower.com/cars/2016/subaru/outback
+Subaru,Outback,2017,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/subaru/outback
+Subaru,Outback,2018,80,,not_found,,https://www.jdpower.com/cars/2018/subaru/outback
+Subaru,Outback,2020,74,71,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2020/subaru/outback
+Subaru,Outback,2022,,74,rated,,https://www.jdpower.com/cars/2022/subaru/outback
+Subaru,Outback,2023,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/subaru/outback
+Subaru,Forester,2007,80,,not_found,,https://www.jdpower.com/cars/2007/subaru/forester-4-cyl-awd
+Subaru,Forester,2009,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/subaru/forester
+Subaru,Forester,2010,82,,not_found,,https://www.jdpower.com/cars/2010/subaru/forester
+Subaru,Forester,2011,,82,rated,,https://www.jdpower.com/cars/2011/subaru/forester
+Subaru,Forester,2012,,80,rated,,https://www.jdpower.com/cars/2012/subaru/forester
+Subaru,Forester,2013,,77,rated,,https://www.jdpower.com/cars/2013/subaru/forester
+Subaru,Forester,2014,,75,rated,,https://www.jdpower.com/cars/2014/subaru/forester
+Subaru,Forester,2015,79,,not_found,,https://www.jdpower.com/cars/2015/subaru/forester
+Subaru,Forester,2017,,76,rated,,https://www.jdpower.com/cars/2017/subaru/forester
+Subaru,Forester,2018,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/subaru/forester
+Subaru,Forester,2019,,72,rated,,https://www.jdpower.com/cars/2019/subaru/forester
+Subaru,Forester,2021,81,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/subaru/forester
+Subaru,Forester,2022,84,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/subaru/forester
+Subaru,Forester,2023,,85,rated,,https://www.jdpower.com/cars/2023/subaru/forester
+Subaru,Forester,2024,,83,rated,,https://www.jdpower.com/cars/2024/subaru/forester
+Subaru,Impreza,2007,79,81,rated,,https://www.jdpower.com/cars/2007/subaru/impreza-sedan
+Subaru,Impreza,2008,76,72,rated,,https://www.jdpower.com/cars/2008/subaru/impreza
+Subaru,Impreza,2009,,76,rated,,https://www.jdpower.com/cars/2009/subaru/impreza-wagon
+Subaru,Impreza,2011,,78,rated,From J.D. Power's Impreza wagon page,https://www.jdpower.com/cars/2011/subaru/impreza-wagon
+Subaru,Impreza,2012,,67,rated,From J.D. Power's Impreza wagon page,https://www.jdpower.com/cars/2012/subaru/impreza-wagon
+Subaru,Impreza,2013,,73,rated,,https://www.jdpower.com/cars/2013/subaru/impreza
+Subaru,Impreza,2016,,80,rated,,https://www.jdpower.com/cars/2016/subaru/impreza
+Subaru,Impreza,2017,,71,rated,,https://www.jdpower.com/cars/2017/subaru/impreza
+Subaru,Impreza,2021,,79,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/subaru/impreza
+Subaru,Impreza,2025,,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/subaru/impreza
+Subaru,Legacy,2007,75,,not_rated,,https://www.jdpower.com/cars/2007/subaru/legacy-6-cyl
+Subaru,Legacy,2009,79,,not_found,,https://www.jdpower.com/cars/2009/subaru/legacy
+Subaru,Legacy,2012,80,,not_found,,https://www.jdpower.com/cars/2012/subaru/legacy-4-cyl
+Subaru,Legacy,2013,82,83,rated,,https://www.jdpower.com/cars/2013/subaru/legacy-6-cyl
+Subaru,Legacy,2015,77,75,rated,,https://www.jdpower.com/cars/2015/subaru/legacy
+Subaru,Legacy,2016,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/subaru/legacy
+Subaru,Legacy,2017,81,79,rated,,https://www.jdpower.com/cars/2017/subaru/legacy
+Subaru,Legacy,2020,76,74,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/subaru/legacy
+Subaru,Legacy,2021,78,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/subaru/legacy
+Subaru,Crosstrek,2016,83,,not_found,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2016/subaru/crosstrek
+Subaru,Crosstrek,2017,78,75,rated,78 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/subaru/crosstrek
+Subaru,Crosstrek,2018,79,75,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/subaru/crosstrek
+Subaru,Crosstrek,2019,,79,rated,,https://www.jdpower.com/cars/2019/subaru/crosstrek
+Subaru,Crosstrek,2023,84,86,rated,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2023/subaru/crosstrek
+Subaru,Crosstrek,2024,,83,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2024/subaru/crosstrek
+Subaru,Ascent,2019,71,62,rated,,https://www.jdpower.com/cars/2019/subaru/ascent
+Subaru,Ascent,2020,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2020/subaru/ascent
+Subaru,Ascent,2021,79,,not_found,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2021/subaru/ascent
+Subaru,Ascent,2022,82,76,rated,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2022/subaru/ascent
+Subaru,Ascent,2023,81,77,rated,,https://www.jdpower.com/cars/2023/subaru/ascent
+Subaru,Ascent,2024,84,82,rated,,https://www.jdpower.com/cars/2024/subaru/ascent
+Subaru,WRX,2018,74,,not_found,,https://www.jdpower.com/cars/2018/subaru/wrx
+Subaru,WRX,2019,,69,rated,,https://www.jdpower.com/cars/2019/subaru/wrx
+Subaru,WRX,2020,83,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/subaru/wrx
+Subaru,BRZ,2013,75,,not_found,75 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/subaru/brz
+Subaru,BRZ,2022,84,,not_found,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/subaru/brz
+Subaru,BRZ,2023,80,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/subaru/brz
+Subaru,Tribeca,2008,79,79,rated,,https://www.jdpower.com/cars/2008/subaru/tribeca
+Subaru,Tribeca,2009,82,,not_found,,https://www.jdpower.com/cars/2009/subaru/tribeca
+Subaru,Solterra,2023,83,,not_found,,https://www.jdpower.com/cars/2023/subaru/solterra
+Subaru,Solterra,2026,,68,rated,,https://www.jdpower.com/cars/2026/subaru/solterra
+Mazda,Mazda3,2007,77,,not_found,,https://www.jdpower.com/cars/2007/mazda/mazda3-4-cyl
+Mazda,Mazda3,2008,77,,not_found,,https://www.jdpower.com/cars/2008/mazda/mazda3-4-cyl
+Mazda,Mazda3,2009,78,76,rated,,https://www.jdpower.com/cars/2009/mazda/mazda3
+Mazda,Mazda3,2010,,83,rated,,https://www.jdpower.com/cars/2010/mazda/mazda3
+Mazda,Mazda3,2011,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/mazda/mazda3
+Mazda,Mazda3,2014,,78,rated,,https://www.jdpower.com/cars/2014/mazda/mazda3
+Mazda,Mazda3,2016,81,,not_found,,https://www.jdpower.com/cars/2016/mazda/mazda3
+Mazda,Mazda3,2017,82,,not_found,,https://www.jdpower.com/cars/2017/mazda/mazda3
+Mazda,Mazda3,2018,81,,not_found,,https://www.jdpower.com/cars/2018/mazda/mazda3-4-door
+Mazda,Mazda3,2020,82,82,rated,,https://www.jdpower.com/cars/2020/mazda/mazda3
+Mazda,Mazda3,2021,80,,not_found,,https://www.jdpower.com/cars/2021/mazda/mazda3-hatchback
+Mazda,Mazda3,2022,82,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/mazda/mazda3
+Mazda,Mazda3,2023,,74,rated,,https://www.jdpower.com/cars/2023/mazda/mazda3
+Mazda,Mazda3,2024,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/mazda/mazda3
+Mazda,Mazda3,2026,,79,rated,,https://www.jdpower.com/cars/2026/mazda/mazda3
+Mazda,CX-5,2013,,75,rated,,https://www.jdpower.com/cars/2013/mazda/cx-5
+Mazda,CX-5,2014,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/mazda/cx-5
+Mazda,CX-5,2015,,80,rated,,https://www.jdpower.com/cars/2015/mazda/cx-5
+Mazda,CX-5,2016,,74,rated,,https://www.jdpower.com/cars/2016/mazda/cx-5
+Mazda,CX-5,2019,,81,rated,,https://www.jdpower.com/cars/2019/mazda/cx-5
+Mazda,CX-5,2020,,85,rated,,https://www.jdpower.com/cars/2020/mazda/cx-5
+Mazda,CX-5,2021,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2021/mazda/cx-5
+Mazda,CX-5,2023,83,83,rated,,https://www.jdpower.com/cars/2023/mazda/cx-5
+Mazda,CX-5,2024,83,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/mazda/cx-5
+Mazda,CX-5,2025,82,82,rated,,https://www.jdpower.com/cars/2025/mazda/cx-5
+Mazda,Mazda6,2008,,84,rated,,https://www.jdpower.com/cars/2008/mazda/mazda6
+Mazda,Mazda6,2009,,79,rated,,https://www.jdpower.com/cars/2009/mazda/mazda6
+Mazda,Mazda6,2010,81,83,rated,,https://www.jdpower.com/cars/2010/mazda/mazda6
+Mazda,Mazda6,2011,,76,rated,,https://www.jdpower.com/cars/2011/mazda/mazda6
+Mazda,Mazda6,2012,,77,rated,,https://www.jdpower.com/cars/2012/mazda/mazda6
+Mazda,Mazda6,2013,,80,rated,,https://www.jdpower.com/cars/2013/mazda/mazda6
+Mazda,Mazda6,2014,,71,rated,,https://www.jdpower.com/cars/2014/mazda/mazda6
+Mazda,Mazda6,2015,,80,rated,,https://www.jdpower.com/cars/2015/mazda/mazda6
+Mazda,Mazda6,2016,,81,rated,,https://www.jdpower.com/cars/2016/mazda/mazda6
+Mazda,Mazda6,2017,,84,rated,,https://www.jdpower.com/cars/2017/mazda/mazda6
+Mazda,Mazda6,2020,82,,not_found,,https://www.jdpower.com/cars/2020/mazda/mazda6
+Mazda,Mazda6,2021,81,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/mazda/mazda6
+Mazda,CX-9,2010,82,,not_found,,https://www.jdpower.com/cars/2010/mazda/cx-9
+Mazda,CX-9,2011,80,,not_found,,https://www.jdpower.com/cars/2011/mazda/cx-9
+Mazda,CX-9,2014,75,69,rated,,https://www.jdpower.com/cars/2014/mazda/cx-9
+Mazda,CX-9,2015,79,,not_found,,https://www.jdpower.com/cars/2015/mazda/cx-9
+Mazda,CX-9,2019,,77,rated,,https://www.jdpower.com/cars/2019/mazda/cx-9
+Mazda,CX-9,2020,76,72,rated,,https://www.jdpower.com/cars/2020/mazda/cx-9
+Mazda,CX-9,2021,81,79,rated,,https://www.jdpower.com/cars/2021/mazda/cx-9
+Mazda,CX-9,2022,,84,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/mazda/cx-9
+Mazda,CX-9,2023,82,83,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2023/mazda/cx-9
+Mazda,CX-90,2025,77,70,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/mazda/cx-90
+Mazda,CX-90,2026,78,74,rated,,https://www.jdpower.com/cars/2026/mazda/cx-90
+Mazda,CX-30,2022,,,not_rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2022/mazda/cx-30
+Mazda,CX-30,2025,,80,rated,,https://www.jdpower.com/cars/2025/mazda/cx-30
+Mazda,CX-30,2026,80,79,rated,,https://www.jdpower.com/cars/2026/mazda/cx-30
+Mazda,CX-50,2023,,71,rated,,https://www.jdpower.com/cars/2023/mazda/cx-50
+Mazda,CX-50,2024,,72,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/mazda/cx-50
+Mazda,CX-50,2026,,74,rated,,https://www.jdpower.com/cars/2026/mazda/cx-50
+Mazda,CX-3,2017,76,,not_found,,https://www.jdpower.com/cars/2017/mazda/cx-3
+Mazda,CX-3,2021,74,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/mazda/cx-3
+Mazda,MX-5 Miata,2008,83,86,rated,,https://www.jdpower.com/cars/2008/mazda/mx-5-miata
+Mazda,MX-5 Miata,2011,81,,not_found,,https://www.jdpower.com/cars/2011/mazda/mx-5-miata
+Mazda,MX-5 Miata,2014,78,,not_found,,https://www.jdpower.com/cars/2014/mazda/mx-5-miata
+Mazda,MX-5 Miata,2015,85,,not_found,,https://www.jdpower.com/cars/2015/mazda/mx-5-miata
+Mazda,MX-5 Miata,2017,86,85,rated,,https://www.jdpower.com/cars/2017/mazda/mx-5-miata
+Mazda,MX-5 Miata,2019,84,,not_found,,https://www.jdpower.com/cars/2019/mazda/mx-5-miata
+Mazda,MX-5 Miata,2023,79,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/mazda/mx-5-miata
+Mazda,CX-7,2007,75,72,rated,,https://www.jdpower.com/cars/2007/mazda/cx-7
+Mazda,Tribute,2008,,75,rated,,https://www.jdpower.com/cars/2008/mazda/tribute
+Mazda,Tribute,2009,77,,not_found,,https://www.jdpower.com/cars/2009/mazda/tribute
+GMC,Sierra 1500,2008,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/gmc/sierra-1500
+GMC,Sierra 1500,2009,,79,rated,,https://www.jdpower.com/cars/2009/gmc/sierra-1500
+GMC,Sierra 1500,2011,,84,rated,J.D. Power Dependability Award winner,https://www.jdpower.com/cars/2011/gmc/sierra-1500-pickup-v8
+GMC,Sierra 1500,2012,86,89,rated,,https://www.jdpower.com/cars/2012/gmc/sierra-1500
+GMC,Sierra 1500,2013,,86,rated,,https://www.jdpower.com/cars/2013/gmc/sierra-1500
+GMC,Sierra 1500,2014,,75,rated,,https://www.jdpower.com/cars/2014/gmc/sierra-1500
+GMC,Sierra 1500,2015,81,78,rated,,https://www.jdpower.com/cars/2015/gmc/sierra-1500
+GMC,Sierra 1500,2017,74,66,rated,,https://www.jdpower.com/cars/2017/gmc/sierra-1500
+GMC,Sierra 1500,2018,77,74,rated,,https://www.jdpower.com/cars/2018/gmc/sierra-1500
+GMC,Sierra 1500,2019,,76,rated,,https://www.jdpower.com/cars/2019/gmc/sierra-1500
+GMC,Sierra 1500,2020,84,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/gmc/sierra-1500
+GMC,Sierra 1500,2021,,81,rated,,https://www.jdpower.com/cars/2021/gmc/sierra-1500
+GMC,Sierra 1500,2023,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/gmc/sierra-1500
+GMC,Sierra 1500,2024,,83,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2024/gmc/sierra-1500
+GMC,Sierra 1500,2025,80,82,rated,,https://www.jdpower.com/cars/2025/gmc/sierra-1500
+GMC,Sierra 2500HD,2010,87,89,rated,,https://www.jdpower.com/cars/2010/gmc/sierra-2500-hd-pickup-v8
+GMC,Sierra 2500HD,2012,83,,not_found,,https://www.jdpower.com/cars/2012/gmc/sierra-2500-hd-pickup-v8
+GMC,Sierra 2500HD,2013,,83,rated,,https://www.jdpower.com/cars/2013/gmc/sierra-2500hd
+GMC,Sierra 2500HD,2018,,74,rated,,https://www.jdpower.com/cars/2018/gmc/sierra-2500-hd
+GMC,Sierra 2500HD,2019,76,,not_found,,https://www.jdpower.com/cars/2019/gmc/sierra-2500hd
+GMC,Sierra 2500HD,2020,,76,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/gmc/sierra-2500hd
+GMC,Sierra 2500HD,2021,,79,rated,,https://www.jdpower.com/cars/2021/gmc/sierra-2500hd
+GMC,Sierra 2500HD,2023,,87,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2023/gmc/sierra-2500hd
+GMC,Acadia,2008,78,68,rated,,https://www.jdpower.com/cars/2008/gmc/acadia
+GMC,Acadia,2010,84,,not_found,,https://www.jdpower.com/cars/2010/gmc/acadia
+GMC,Acadia,2012,79,73,rated,,https://www.jdpower.com/cars/2012/gmc/acadia
+GMC,Acadia,2013,83,,not_found,,https://www.jdpower.com/cars/2013/gmc/acadia
+GMC,Acadia,2014,81,,not_found,,https://www.jdpower.com/cars/2014/gmc/acadia
+GMC,Acadia,2016,75,,not_found,,https://www.jdpower.com/cars/2016/gmc/acadia
+GMC,Acadia,2017,76,74,rated,,https://www.jdpower.com/cars/2017/gmc/acadia
+GMC,Acadia,2018,,71,rated,,https://www.jdpower.com/cars/2018/gmc/acadia
+GMC,Acadia,2019,,78,rated,,https://www.jdpower.com/cars/2019/gmc/acadia
+GMC,Acadia,2020,,80,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/gmc/acadia
+GMC,Terrain,2010,,77,rated,,https://www.jdpower.com/cars/2010/gmc/terrain
+GMC,Terrain,2013,85,,not_found,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2013/gmc/terrain
+GMC,Terrain,2014,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2014/gmc/terrain
+GMC,Terrain,2016,83,,not_found,,https://www.jdpower.com/cars/2016/gmc/terrain
+GMC,Terrain,2017,83,,not_found,,https://www.jdpower.com/cars/2017/gmc/terrain
+GMC,Terrain,2018,,78,rated,,https://www.jdpower.com/cars/2018/gmc/terrain
+GMC,Terrain,2019,84,,not_found,84 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/gmc/terrain
+GMC,Terrain,2020,83,,not_found,,https://www.jdpower.com/cars/2020/gmc/terrain
+GMC,Terrain,2023,,84,rated,,https://www.jdpower.com/cars/2023/gmc/terrain
+GMC,Yukon,2007,83,,not_found,,https://www.jdpower.com/cars/2007/gmc/yukon
+GMC,Yukon,2011,85,86,rated,85 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/gmc/yukon
+GMC,Yukon,2013,84,,not_found,,https://www.jdpower.com/cars/2013/gmc/yukon-v8
+GMC,Yukon,2016,76,,not_found,,https://www.jdpower.com/cars/2016/gmc/yukon
+GMC,Yukon,2018,81,79,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/gmc/yukon
+GMC,Yukon,2019,78,,not_found,,https://www.jdpower.com/cars/2019/gmc/yukon
+GMC,Yukon,2021,,69,rated,Redesign year: J.D. Power applied prior model year's rating,https://www.jdpower.com/cars/2021/gmc/yukon
+GMC,Yukon,2022,,74,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2022/gmc/yukon
+GMC,Yukon,2026,81,77,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2026/gmc/yukon
+GMC,Canyon,2007,78,,not_found,,https://www.jdpower.com/cars/2007/gmc/canyon
+GMC,Canyon,2008,79,78,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/gmc/canyon
+GMC,Canyon,2009,82,,not_found,,https://www.jdpower.com/cars/2009/gmc/canyon-pickup-1-2-ton-5-cyl
+GMC,Canyon,2011,83,85,rated,83 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2011/gmc/canyon
+GMC,Canyon,2015,80,74,rated,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2015/gmc/canyon
+GMC,Canyon,2017,80,75,rated,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2017/gmc/canyon
+GMC,Canyon,2018,81,77,rated,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2018/gmc/canyon
+GMC,Canyon,2019,79,76,rated,79 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2019/gmc/canyon
+GMC,Canyon,2020,82,,not_found,82 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2020/gmc/canyon
+GMC,Canyon,2021,,81,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2021/gmc/canyon
+Volkswagen,Jetta,2007,,73,rated,,https://www.jdpower.com/cars/2007/volkswagen/jetta
+Volkswagen,Jetta,2008,81,,not_found,,https://www.jdpower.com/cars/2008/volkswagen/jetta-sedan
+Volkswagen,Jetta,2015,,78,rated,,https://www.jdpower.com/cars/2015/volkswagen/jetta
+Volkswagen,Jetta,2016,83,,not_found,,https://www.jdpower.com/cars/2016/volkswagen/jetta
+Volkswagen,Jetta,2017,,86,rated,,https://www.jdpower.com/cars/2017/volkswagen/jetta
+Volkswagen,Jetta,2018,87,,not_found,,https://www.jdpower.com/cars/2018/volkswagen/jetta
+Volkswagen,Jetta,2019,,76,rated,,https://www.jdpower.com/cars/2019/volkswagen/jetta
+Volkswagen,Jetta,2020,86,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2020/volkswagen/jetta
+Volkswagen,Jetta,2023,78,81,rated,,https://www.jdpower.com/cars/2023/volkswagen/jetta
+Volkswagen,Passat,2007,80,70,rated,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2007/volkswagen/passat
+Volkswagen,Passat,2008,81,,not_found,81 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2008/volkswagen/passat-wagon
+Volkswagen,Passat,2009,80,,not_found,80 is J.D. Power's segment ranking score,https://www.jdpower.com/cars/2009/volkswagen/passat
+Volkswagen,Passat,2012,,77,rated,,https://www.jdpower.com/cars/2012/volkswagen/passat
+Volkswagen,Passat,2013,78,76,rated,,https://www.jdpower.com/cars/2013/volkswagen/passat
+Volkswagen,Passat,2015,79,78,rated,,https://www.jdpower.com/cars/2015/volkswagen/passat
+Volkswagen,Passat,2016,84,86,rated,,https://www.jdpower.com/cars/2016/volkswagen/passat
+Volkswagen,Passat,2017,87,88,rated,,https://www.jdpower.com/cars/2017/volkswagen/passat
+Volkswagen,Passat,2018,82,81,rated,,https://www.jdpower.com/cars/2018/volkswagen/passat
+Volkswagen,Passat,2019,86,,not_rated,,https://www.jdpower.com/cars/2019/volkswagen/passat
+Volkswagen,Tiguan,2009,80,,not_found,,https://www.jdpower.com/cars/2009/volkswagen/tiguan
+Volkswagen,Tiguan,2010,79,,not_found,,https://www.jdpower.com/cars/2010/volkswagen/tiguan
+Volkswagen,Tiguan,2011,,74,rated,,https://www.jdpower.com/cars/2011/volkswagen/tiguan
+Volkswagen,Tiguan,2012,80,,not_found,,https://www.jdpower.com/cars/2012/volkswagen/tiguan
+Volkswagen,Tiguan,2013,82,83,rated,,https://www.jdpower.com/cars/2013/volkswagen/tiguan
+Volkswagen,Tiguan,2014,83,84,rated,J.D. Power Dependability Award winner,https://www.jdpower.com/cars/2014/volkswagen/tiguan
+Volkswagen,Tiguan,2015,83,,not_found,,https://www.jdpower.com/cars/2015/volkswagen/tiguan
+Volkswagen,Tiguan,2016,86,,not_found,J.D. Power Dependability Award winner,https://www.jdpower.com/cars/2016/volkswagen/tiguan
+Volkswagen,Tiguan,2019,81,77,rated,,https://www.jdpower.com/cars/2019/volkswagen/tiguan
+Volkswagen,Tiguan,2021,,76,rated,,https://www.jdpower.com/cars/2021/volkswagen/tiguan
+Volkswagen,Tiguan,2022,,75,rated,,https://www.jdpower.com/cars/2022/volkswagen/tiguan
+Volkswagen,Tiguan,2023,,71,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/volkswagen/tiguan
+Volkswagen,Tiguan,2024,,81,rated,,https://www.jdpower.com/cars/2024/volkswagen/tiguan
+Volkswagen,Atlas,2018,,66,rated,,https://www.jdpower.com/cars/2018/volkswagen/atlas
+Volkswagen,Atlas,2019,75,,not_found,,https://www.jdpower.com/cars/2019/volkswagen/atlas
+Volkswagen,Atlas,2021,,68,rated,,https://www.jdpower.com/cars/2021/volkswagen/atlas
+Volkswagen,Atlas,2022,,65,rated,,https://www.jdpower.com/cars/2022/volkswagen/atlas
+Volkswagen,Atlas,2023,,75,rated,,https://www.jdpower.com/cars/2023/volkswagen/atlas
+Volkswagen,Atlas,2024,75,,not_found,,https://www.jdpower.com/cars/2024/volkswagen/atlas
+Volkswagen,Atlas,2025,,71,rated,,https://www.jdpower.com/cars/2025/volkswagen/atlas
+Volkswagen,Atlas,2026,,70,rated,,https://www.jdpower.com/cars/2026/volkswagen/atlas
+Volkswagen,Taos,2022,,72,rated,,https://www.jdpower.com/cars/2022/volkswagen/taos
+Volkswagen,Taos,2024,,80,rated,,https://www.jdpower.com/cars/2024/volkswagen/taos
+Volkswagen,Taos,2025,,77,rated,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2025/volkswagen/taos
+Volkswagen,ID.4,2023,68,54,rated,,https://www.jdpower.com/cars/2023/volkswagen/id-4
+Volkswagen,Rabbit / Golf,2007,,71,rated,Sold as Rabbit,https://www.jdpower.com/cars/2007/volkswagen/rabbit
+Volkswagen,Rabbit / Golf,2008,,78,rated,Sold as Rabbit,https://www.jdpower.com/cars/2008/volkswagen/rabbit
+Volkswagen,Rabbit / Golf,2021,78,,not_rated,,https://www.jdpower.com/cars/2021/volkswagen/golf
+Volkswagen,GTI,2007,,67,rated,,https://www.jdpower.com/cars/2007/volkswagen/gti
+Volkswagen,GTI,2009,,72,rated,,https://www.jdpower.com/cars/2009/volkswagen/gti-4-cyl
+Volkswagen,GTI,2013,,77,rated,,https://www.jdpower.com/cars/2013/volkswagen/gti
+Volkswagen,GTI,2014,87,,not_rated,,https://www.jdpower.com/cars/2014/volkswagen/gti
+Volkswagen,GTI,2023,80,,not_found,J.D. Power: prior-year data used,https://www.jdpower.com/cars/2023/volkswagen/golf-gti
+Volkswagen,GTI,2024,,70,rated,,https://www.jdpower.com/cars/2024/volkswagen/golf-gti
+Volkswagen,Beetle,2013,,76,rated,From J.D. Power's Beetle Convertible page,https://www.jdpower.com/cars/2013/volkswagen/beetle-convertible
+Volkswagen,Beetle,2014,,78,rated,,https://www.jdpower.com/cars/2014/volkswagen/beetle
+Volkswagen,Beetle,2016,,85,rated,,https://www.jdpower.com/cars/2016/volkswagen/beetle
+Volkswagen,Beetle,2018,,89,rated,,https://www.jdpower.com/cars/2018/volkswagen/beetle
+Volkswagen,CC,2009,,79,rated,Sold as Passat CC in 2009,https://www.jdpower.com/cars/2009/volkswagen/passat-cc-v6
+Volkswagen,Touareg,2013,,80,rated,,https://www.jdpower.com/cars/2013/volkswagen/touareg-v6-awd
+Volkswagen,Routan,2009,,49,rated,,https://www.jdpower.com/cars/2009/volkswagen/routan
